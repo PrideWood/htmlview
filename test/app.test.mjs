@@ -67,7 +67,7 @@ test('主谓一致同步练习通过内置资料接口完整读取并提供逐�
 test('句子的种类与复合句补充题通过内置接口读取，保留原题号及多解标记',async()=>{
  const cases=[
   ['builtin-sentence-types-supplement','14 句子的种类',['D','C','D','C','A','B','B','A','C','C','D','A','B','D','C','A','A','A','A','D'],['12']],
-  ['builtin-complex-sentences-supplement','复合句',['B','B','D','A','A','C','C','B','B','B','A','D','B','B','A','B','A','A','C','B','A'],['8','12','14']]
+  ['builtin-complex-sentences-supplement','16 复合句',['B','B','D','A','A','C','C','B','B','B','A','D','B','B','A','B','A','A','C','B','A'],['8','12','14']]
  ];
  for(const [id,topic,answers,pending] of cases){
   const response=await call('/lessons/'+id);

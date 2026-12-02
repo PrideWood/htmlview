@@ -10,7 +10,7 @@ test('五篇同步完形按教材原题号接入内置题库，跨页材料在�
  const endings=['findings were similar.','the next morning.','a child-like parent?','leads to the fatness.','she said.'];
  for(const [i,source] of docs.entries()){
   assert.equal(source.id,'builtin-cloze-sync-'+(i+1));
-  assert.equal(builtins.get(source.id).topic,'完形填空');
+  assert.equal(builtins.get(source.id).topic,'20 完形填空');
   const doc=validateLesson(publicLesson(builtins.get(source.id)));
   const presented=presentationMaterials(doc);
   assert.equal(doc.questions.length,10);

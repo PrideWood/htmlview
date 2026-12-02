@@ -1,0 +1,332 @@
+[
+  {
+    "topic": "01 字母与语音",
+    "lessonIds": [
+      "builtin-77cad0200198b51c",
+      "builtin-b69d579ac582890d"
+    ]
+  },
+  {
+    "topic": "02 构词法",
+    "lessonIds": [
+      "builtin-8028bfa3d7e1d6e2"
+    ]
+  },
+  {
+    "topic": "03 名词",
+    "lessonIds": [
+      "builtin-71ac3e46734e3665",
+      "builtin-63344d8cd215cf5a",
+      "builtin-0d18b69d0a62662c",
+      "builtin-danzhao2025-grammar-02",
+      "builtin-selected-papers-nouns"
+    ]
+  },
+  {
+    "topic": "04 代词",
+    "lessonIds": [
+      "builtin-0fbbfdedc8dda503",
+      "builtin-299a30abb671b3f6",
+      "builtin-e923f4bd1d468998",
+      "builtin-1e21c2c4ccde457f",
+      "builtin-74d7af69a6b4b6ce",
+      "builtin-f5c1a943bd148587",
+      "builtin-danzhao2025-grammar-05",
+      "builtin-selected-papers-pronouns"
+    ]
+  },
+  {
+    "topic": "05 数词",
+    "lessonIds": [
+      "builtin-ec5eac72e19205db",
+      "builtin-175adc1776ea8bfe",
+      "builtin-0be3ed23872ab8a5",
+      "builtin-448570908d39974e",
+      "builtin-d9a90d515f51fd1d",
+      "builtin-ad55794e61d684ed",
+      "builtin-81e30e381d884d24",
+      "builtin-danzhao2025-grammar-04",
+      "builtin-selected-papers-numbers"
+    ]
+  },
+  {
+    "topic": "06 冠词",
+    "lessonIds": [
+      "builtin-dbe9fbcce74d5e0b",
+      "builtin-ed5e179afbec29a3",
+      "builtin-feb145d1a07c9139",
+      "builtin-7546ae71200e8169",
+      "builtin-330c6468a4bebfae",
+      "builtin-73a337eb6e888cbb",
+      "builtin-danzhao2025-grammar-01",
+      "builtin-selected-papers-articles"
+    ]
+  },
+  {
+    "topic": "07 介词",
+    "lessonIds": [
+      "builtin-17a19912589b588f",
+      "builtin-5a4b49fb6ecc6fb8",
+      "builtin-107cfe26e15d1d5d",
+      "builtin-8571e8d0e6d7ec03",
+      "builtin-cbab3d5edc72341e",
+      "builtin-danzhao2025-grammar-03",
+      "builtin-selected-papers-prepositions"
+    ]
+  },
+  {
+    "topic": "08 连词",
+    "lessonIds": [
+      "builtin-c94ec63044f91e4c",
+      "builtin-4ff84eef5aee2dcc",
+      "builtin-66bb145e88fb69d7",
+      "builtin-ed2d32bbf72501c2",
+      "builtin-danzhao2025-grammar-12",
+      "builtin-selected-papers-conjunctions"
+    ]
+  },
+  {
+    "topic": "09 形容词和副词",
+    "lessonIds": [
+      "builtin-5fb6f9cffe63b4ed",
+      "builtin-5893d78aa8979e32",
+      "builtin-danzhao2025-grammar-06",
+      "builtin-selected-papers-adjectives"
+    ]
+  },
+  {
+    "topic": "10 动词与短语",
+    "lessonIds": [
+      "builtin-17ee15fb2ec56182",
+      "builtin-selected-papers-verbs"
+    ]
+  },
+  {
+    "topic": "11 情态动词",
+    "lessonIds": [
+      "builtin-a324b7fcb9d5a883",
+      "builtin-3622b512096493b5",
+      "builtin-danzhao2025-grammar-07"
+    ]
+  },
+  {
+    "topic": "12 时态和语态",
+    "lessonIds": [
+      "builtin-c1c54fc8097a54e4",
+      "builtin-00cf5990a500e709",
+      "builtin-danzhao2025-grammar-09",
+      "builtin-danzhao2025-grammar-10"
+    ]
+  },
+  {
+    "topic": "13 非谓语动词",
+    "lessonIds": [
+      "builtin-897f9b502649d69a",
+      "builtin-danzhao2025-grammar-08",
+      "builtin-selected-papers-nonfinite",
+      "builtin-nonfinite-supplement"
+    ]
+  },
+  {
+    "topic": "14 句子的种类",
+    "lessonIds": [
+      "builtin-f4695babff25647e",
+      "builtin-danzhao2025-grammar-11",
+      "builtin-selected-papers-sentence-types",
+      "builtin-sentence-types-supplement"
+    ]
+  },
+  {
+    "topic": "15 主谓一致",
+    "lessonIds": [
+      "builtin-b793868f63220692",
+      "builtin-selected-papers-agreement",
+      "builtin-agreement-supplement"
+    ]
+  },
+  {
+    "topic": "16 复合句",
+    "lessonIds": [
+      "builtin-danzhao2025-grammar-13",
+      "builtin-danzhao2025-grammar-14",
+      "builtin-selected-papers-complex-sentences",
+      "builtin-complex-sentences-supplement"
+    ]
+  },
+  {
+    "topic": "17 虚拟语气",
+    "lessonIds": [
+      "builtin-selected-papers-subjunctive"
+    ]
+  },
+  {
+    "topic": "18 倒装",
+    "lessonIds": [
+      "builtin-selected-papers-inversion"
+    ]
+  },
+  {
+    "topic": "19 情景交际",
+    "lessonIds": [
+      "builtin-f6fb5cba7c7803a8",
+      "builtin-selected-papers-communication"
+    ]
+  },
+  {
+    "topic": "20 完形填空",
+    "lessonIds": [
+      "builtin-5ff4a9200a06e034",
+      "builtin-selected-papers-cloze-2024",
+      "builtin-selected-papers-cloze-2023",
+      "builtin-selected-papers-cloze-2022",
+      "builtin-cloze-sync-1",
+      "builtin-cloze-sync-2",
+      "builtin-cloze-sync-3",
+      "builtin-cloze-sync-4",
+      "builtin-cloze-sync-5"
+    ]
+  },
+  {
+    "topic": "21 阅读理解",
+    "lessonIds": [
+      "builtin-danzhao2025-reading-01",
+      "builtin-danzhao2025-reading-02",
+      "builtin-danzhao2025-reading-03",
+      "builtin-danzhao2025-reading-04",
+      "builtin-danzhao2025-reading-05",
+      "builtin-danzhao2025-reading-06",
+      "builtin-danzhao2025-reading-07",
+      "builtin-danzhao2025-reading-08",
+      "builtin-danzhao2025-reading-09",
+      "builtin-danzhao2025-reading-10",
+      "builtin-danzhao2025-reading-11",
+      "builtin-danzhao2025-reading-12",
+      "builtin-danzhao2025-reading-13",
+      "builtin-danzhao2025-reading-14",
+      "builtin-danzhao2025-reading-15",
+      "builtin-danzhao2025-reading-16",
+      "builtin-danzhao2025-reading-17",
+      "builtin-danzhao2025-reading-18",
+      "builtin-danzhao2025-reading-19",
+      "builtin-danzhao2025-reading-20",
+      "builtin-danzhao2025-reading-21",
+      "builtin-danzhao2025-reading-22",
+      "builtin-danzhao2025-reading-23",
+      "builtin-danzhao2025-reading-24",
+      "builtin-danzhao2025-reading-25",
+      "builtin-danzhao2025-reading-26",
+      "builtin-danzhao2025-reading-27",
+      "builtin-danzhao2025-reading-28",
+      "builtin-danzhao2025-reading-29",
+      "builtin-danzhao2025-reading-30",
+      "builtin-danzhao2025-reading-31",
+      "builtin-danzhao2025-reading-32",
+      "builtin-danzhao2025-reading-33",
+      "builtin-danzhao2025-reading-34",
+      "builtin-danzhao2025-reading-35",
+      "builtin-danzhao2025-reading-36",
+      "builtin-danzhao2025-reading-37",
+      "builtin-danzhao2025-reading-38",
+      "builtin-danzhao2025-reading-39",
+      "builtin-danzhao2025-reading-40",
+      "builtin-danzhao2025-reading-41",
+      "builtin-danzhao2025-reading-42",
+      "builtin-danzhao2025-reading-43",
+      "builtin-danzhao2025-reading-44",
+      "builtin-danzhao2025-reading-45",
+      "builtin-danzhao2025-reading-46",
+      "builtin-danzhao2025-reading-47",
+      "builtin-danzhao2025-reading-48",
+      "builtin-danzhao2025-reading-49",
+      "builtin-danzhao2025-reading-50",
+      "builtin-selected-papers-reading-2024-1",
+      "builtin-selected-papers-reading-2024-2",
+      "builtin-selected-papers-reading-2024-3",
+      "builtin-selected-papers-reading-2024-4",
+      "builtin-selected-papers-reading-2023-1",
+      "builtin-selected-papers-reading-2023-2",
+      "builtin-selected-papers-reading-2023-3",
+      "builtin-selected-papers-reading-2023-4"
+    ]
+  },
+  {
+    "topic": "22 阅读翻译",
+    "lessonIds": [
+      "builtin-danzhao2025-translation-01",
+      "builtin-danzhao2025-translation-02",
+      "builtin-danzhao2025-translation-03",
+      "builtin-danzhao2025-translation-04",
+      "builtin-danzhao2025-translation-05",
+      "builtin-danzhao2025-translation-06",
+      "builtin-danzhao2025-translation-07",
+      "builtin-danzhao2025-translation-08",
+      "builtin-danzhao2025-translation-09",
+      "builtin-danzhao2025-translation-10",
+      "builtin-danzhao2025-translation-11",
+      "builtin-danzhao2025-translation-12",
+      "builtin-danzhao2025-translation-13",
+      "builtin-danzhao2025-translation-14",
+      "builtin-danzhao2025-translation-15",
+      "builtin-danzhao2025-translation-16",
+      "builtin-danzhao2025-translation-17",
+      "builtin-danzhao2025-translation-18",
+      "builtin-danzhao2025-translation-19",
+      "builtin-danzhao2025-translation-20",
+      "builtin-danzhao2025-translation-21",
+      "builtin-danzhao2025-translation-22",
+      "builtin-danzhao2025-translation-23",
+      "builtin-danzhao2025-translation-24",
+      "builtin-danzhao2025-translation-25",
+      "builtin-danzhao2025-translation-26",
+      "builtin-danzhao2025-translation-27",
+      "builtin-danzhao2025-translation-28",
+      "builtin-danzhao2025-translation-29",
+      "builtin-danzhao2025-translation-30"
+    ]
+  },
+  {
+    "topic": "23 短文改错",
+    "lessonIds": [
+      "builtin-selected-papers-correction-2024",
+      "builtin-selected-papers-correction-2023",
+      "builtin-selected-papers-correction-2022",
+      "builtin-selected-papers-correction-2021"
+    ]
+  },
+  {
+    "topic": "24 书面表达",
+    "lessonIds": [
+      "builtin-selected-papers-writing-2024",
+      "builtin-selected-papers-writing-2023",
+      "builtin-selected-papers-writing-2022"
+    ]
+  },
+  {
+    "topic": "25 综合练习",
+    "lessonIds": [
+      "builtin-fe5a811f51945646"
+    ]
+  },
+  {
+    "topic": "26 历年真题",
+    "lessonIds": [
+      "builtin-59026736234c6f7c",
+      "builtin-9fbaa83333a55ec7",
+      "builtin-ae0e011eba3bb19f"
+    ]
+  },
+  {
+    "topic": "27 模拟试卷",
+    "lessonIds": [
+      "builtin-0a1141925f00d9bc",
+      "builtin-mock2027-first-b"
+    ]
+  },
+  {
+    "topic": "28 月考试题",
+    "lessonIds": [
+      "builtin-25-class-english-monthly-exam",
+      "builtin-24-class-english-monthly-exam"
+    ]
+  }
+]

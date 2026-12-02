@@ -15,3 +15,5 @@ await access(new URL('../seed/sentence-types-supplement.json',import.meta.url));
 await access(new URL('../seed/complex-sentences-supplement.json',import.meta.url));
 
 await access(new URL('../seed/cloze-sync-supplement.json',import.meta.url));
+
+await access(new URL('../seed/builtin-catalog.json',import.meta.url));
