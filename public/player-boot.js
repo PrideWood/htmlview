@@ -15,6 +15,8 @@ try{
  const presentation=presentationMaterials(orderedLesson(data.lesson));
  document.getElementById('lesson-data').textContent=JSON.stringify({...presentation,classId,resumeQuestion,home:'/#dashboard',questionTypeLabels:Object.fromEntries(Object.entries(QUESTION_TYPES).map(([k,v])=>[k,v.label])),presentationPages:buildPresentationPages(presentation.questions)});document.title=data.lesson.title+' · 课堂演示';
  for(const file of ['/legacy/player.js','/legacy/revision.js'])await new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=file;s.onload=resolve;s.onerror=reject;document.body.append(s);});
+ const answerKeyFiles={'builtin-24-class-english-monthly-exam':'english-monthly-exam-2024','builtin-mock2027-first-b':'mock2027-first-b'};
+ if(answerKeyFiles[id]){const link=document.createElement('a');link.href='/answer-keys/'+answerKeyFiles[id]+'.html';link.textContent='答案速查';link.target='_blank';link.rel='noopener';link.className='answer-key-link';document.querySelector('.lesson-tools').append(link);}
  if(className){const classBadge=document.createElement('span');classBadge.className='study-class-name';classBadge.textContent=className;document.querySelector('.question-meta>div').prepend(classBadge);}
  trackStudySession(data.lesson,classId);
  await import('./dictionary.js');
