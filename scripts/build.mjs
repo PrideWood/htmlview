@@ -13,3 +13,5 @@ await access(new URL('../seed/nonfinite-supplement.json',import.meta.url));
 await access(new URL('../seed/agreement-supplement.json',import.meta.url));
 await access(new URL('../seed/sentence-types-supplement.json',import.meta.url));
 await access(new URL('../seed/complex-sentences-supplement.json',import.meta.url));
+
+await access(new URL('../seed/cloze-sync-supplement.json',import.meta.url));

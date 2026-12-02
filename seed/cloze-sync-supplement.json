@@ -1,0 +1,2463 @@
+[
+  {
+    "id": "builtin-cloze-sync-1",
+    "title": "完形填空同步练 Cloze 1 · YOLO与珍惜生活",
+    "topic": "完形填空",
+    "source": "《陕西省职教高考总复习指导与同步练：英语》同步练（用户提供教材照片，第255—259页）",
+    "sourceType": "builtin",
+    "status": "ready",
+    "version": 1,
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "home": "/",
+    "questionOrder": "manual",
+    "notes": [
+      "教材同步练Cloze 1，第255、256页；完整保留原文和10道选项题。",
+      "原照片未附答案，参考答案与解析依据篇章、选项逐题编写；不采纳学生笔迹。"
+    ],
+    "reference": [],
+    "materials": [
+      {
+        "id": "cloze",
+        "title": "Cloze 1 · YOLO与珍惜生活",
+        "questionLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "context": [
+          {
+            "type": "p",
+            "text": "Life is short, so you have to make good ____(1) of it every day. Has anybody ever told you that we should value our life? Maybe they just said “YOLO” to you instead. YOLO stands ____(2) “You Only Live Once” and is a very popular saying on social media."
+          },
+          {
+            "type": "p",
+            "text": "Having a YOLO lifestyle means that you make the most of every day. It means you should enjoy your life ____(3) everybody gets only one life. Someone ____(4) has a YOLO lifestyle is always open to doing new, fun activities."
+          },
+          {
+            "type": "p",
+            "text": "Now, thanks to a study, YOLO might be more than just a popular ____(5). A study found it might be healthier to have a YOLO lifestyle."
+          },
+          {
+            "type": "p",
+            "text": "A research team did a(n) ____(6) with two groups of students from different universities. One group pretended they only had 30 days left before moving to a new city. They did lots of activities and spent time with people they loved. ____(7) other words, they had a YOLO lifestyle. The other group continued living their normal lives."
+          },
+          {
+            "type": "p",
+            "text": "At the end of the experiment the students did a survey to find out how happy they were. It showed that the ____(8) group was much happier."
+          },
+          {
+            "type": "p",
+            "text": "“The study shows that being active and making close friendships are important to ____(9) life,” the research group told the Washington Post. They ____(10) called on others to do experiments with different groups of people and see if their findings were similar."
+          }
+        ]
+      }
+    ],
+    "images": [],
+    "documents": [],
+    "ocrText": "",
+    "questions": [
+      {
+        "label": "1",
+        "stem": "选择填入第1空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "use"
+          },
+          {
+            "key": "B",
+            "text": "fun"
+          },
+          {
+            "key": "C",
+            "text": "trouble"
+          },
+          {
+            "key": "D",
+            "text": "care"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "1",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "make good use of是固定搭配，意为好好利用。前文说生命短暂，后文强调珍惜每一天，故填use。make fun of表示取笑，与珍惜生命的主题不符；trouble和care不能构成此处所需的搭配。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "2",
+        "stem": "选择填入第2空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "as"
+          },
+          {
+            "key": "B",
+            "text": "for"
+          },
+          {
+            "key": "C",
+            "text": "against"
+          },
+          {
+            "key": "D",
+            "text": "in"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "2",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "stand for表示代表、是……的缩写，后面的You Only Live Once解释YOLO各字母的含义，因此填for。stand against意为反对，其他选项不能表达缩写所代表的完整说法。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "3",
+        "stem": "选择填入第3空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "if"
+          },
+          {
+            "key": "B",
+            "text": "because"
+          },
+          {
+            "key": "C",
+            "text": "until"
+          },
+          {
+            "key": "D",
+            "text": "unless"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "3",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "everybody gets only one life说明应该享受生活的原因，因此用because连接原因状语从句。if和unless引出条件，until表示直到，都不符合前后句的因果关系。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "4",
+        "stem": "选择填入第4空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "whom"
+          },
+          {
+            "key": "B",
+            "text": "what"
+          },
+          {
+            "key": "C",
+            "text": "who"
+          },
+          {
+            "key": "D",
+            "text": "which"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "4",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "先行词Someone指人，空后has缺主语，需要用who引导定语从句并在从句中作主语。whom作宾语，which通常指物，what不能在这里引导修饰Someone的定语从句。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "5",
+        "stem": "选择填入第5空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "saying"
+          },
+          {
+            "key": "B",
+            "text": "letter"
+          },
+          {
+            "key": "C",
+            "text": "book"
+          },
+          {
+            "key": "D",
+            "text": "poem"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "5",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "前文已经说YOLO is a very popular saying，意为流行说法。此处more than just说明研究发现它不只是流行说法，还可能与更健康的生活方式有关。letter、book和poem均无前文依据。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "6",
+        "stem": "选择填入第6空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "advertisement"
+          },
+          {
+            "key": "B",
+            "text": "operation"
+          },
+          {
+            "key": "C",
+            "text": "experiment"
+          },
+          {
+            "key": "D",
+            "text": "treatment"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "6",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "研究团队将学生分成两组，对其中一组设置假想情境，后文又明确出现At the end of the experiment，所以此处填experiment，表示实验。advertisement是广告，operation是手术或操作，treatment是治疗。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "7",
+        "stem": "选择填入第7空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "On"
+          },
+          {
+            "key": "B",
+            "text": "From"
+          },
+          {
+            "key": "C",
+            "text": "To"
+          },
+          {
+            "key": "D",
+            "text": "In"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "7",
+        "context": [],
+        "answer": "D",
+        "accepted": [
+          "D"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "in other words是固定短语，意为换句话说。前一句描述参与活动、陪伴所爱的人，后一句用YOLO lifestyle概括这些行为，因此用In引出换一种说法。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "8",
+        "stem": "选择填入第8空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "first"
+          },
+          {
+            "key": "B",
+            "text": "second"
+          },
+          {
+            "key": "C",
+            "text": "third"
+          },
+          {
+            "key": "D",
+            "text": "last"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "8",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "第一组学生积极参加活动并与亲近的人相处，第二组继续平常的生活。研究结论强调积极活动和亲密友谊的作用，因此更快乐的是第一组，填first。文中只有两组，不能选third。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "9",
+        "stem": "选择填入第9空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "losing"
+          },
+          {
+            "key": "B",
+            "text": "enjoying"
+          },
+          {
+            "key": "C",
+            "text": "saving"
+          },
+          {
+            "key": "D",
+            "text": "killing"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "9",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "全文围绕珍惜、充分享受生命展开，积极生活和建立亲密友谊有助于enjoying life。be important to中的to是介词，后接动名词；其他选项分别表示失去、挽救、结束生命，均偏离此处主题。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      },
+      {
+        "label": "10",
+        "stem": "选择填入第10空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "also"
+          },
+          {
+            "key": "B",
+            "text": "instead"
+          },
+          {
+            "key": "C",
+            "text": "never"
+          },
+          {
+            "key": "D",
+            "text": "though"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 1",
+        "groupId": "cloze",
+        "blankLabel": "10",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "研究团队说明本次发现后，还呼吁其他人对不同人群做实验，以检验结果是否相似。这是补充行动，用also表示也、还。instead表示替代，never是否定，though表示让步，均不符合这层递进关系。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          255,
+          256
+        ]
+      }
+    ]
+  },
+  {
+    "id": "builtin-cloze-sync-2",
+    "title": "完形填空同步练 Cloze 2 · 被改短三次的裤子",
+    "topic": "完形填空",
+    "source": "《陕西省职教高考总复习指导与同步练：英语》同步练（用户提供教材照片，第255—259页）",
+    "sourceType": "builtin",
+    "status": "ready",
+    "version": 1,
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "home": "/",
+    "questionOrder": "manual",
+    "notes": [
+      "教材同步练Cloze 2，第256、257页；完整保留原文和10道选项题。",
+      "原照片未附答案，参考答案与解析依据篇章、选项逐题编写；不采纳学生笔迹。",
+      "原文about two inches long按照片保留；结合下文too long及改短情节，应理解为长了约两英寸。"
+    ],
+    "reference": [],
+    "materials": [
+      {
+        "id": "cloze",
+        "title": "Cloze 2 · 被改短三次的裤子",
+        "questionLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "context": [
+          {
+            "type": "p",
+            "text": "A young man once went into town and ____(1) himself a pair of trousers. When he got home, he went upstairs to his bedroom and ____(2). He found that they were about two inches long."
+          },
+          {
+            "type": "p",
+            "text": "He went downstairs to the kitchen. His mother and two sisters were washing the tea-things there. “The new trousers are too long,” he said. “They need ____(3) by about two inches. Could one of you do it for me, please?” His mother and sisters were busy and ____(4) them said anything."
+          },
+          {
+            "type": "p",
+            "text": "But ____(5) his mother had finished washing up, she went quietly upstairs to her son’s bedroom and shortened the trousers ____(6) two inches. She came downstairs without saying anything to her daughters."
+          },
+          {
+            "type": "p",
+            "text": "____(7) on, after supper, the elder sister remembered her brother’s trousers. She was a ____(8) girl, so she went quietly upstairs without saying anything to anyone, and shortened the trousers by two inches."
+          },
+          {
+            "type": "p",
+            "text": "The younger sister went to the cinema, but when she came home, she remembered her brother’s trousers. So she ran upstairs and did ____(9) her mother and sister had done."
+          },
+          {
+            "type": "p",
+            "text": "You can ____(10) the look on the young man’s face when he put the trousers on the next morning."
+          }
+        ]
+      }
+    ],
+    "images": [],
+    "documents": [],
+    "ocrText": "",
+    "questions": [
+      {
+        "label": "1",
+        "stem": "选择填入第1空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "to buy"
+          },
+          {
+            "key": "B",
+            "text": "bought"
+          },
+          {
+            "key": "C",
+            "text": "buying"
+          },
+          {
+            "key": "D",
+            "text": "buy"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "1",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "and连接两个并列谓语，前面went表明故事发生在过去，因此后面也用过去式bought。buy oneself something表示给自己买某物；其余三项不能直接与went构成这里的并列谓语。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "2",
+        "stem": "选择填入第2空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "put them up"
+          },
+          {
+            "key": "B",
+            "text": "put them off"
+          },
+          {
+            "key": "C",
+            "text": "put them on"
+          },
+          {
+            "key": "D",
+            "text": "put them in"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "2",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "他上楼回到卧室，随后发现裤子太长，说明他试穿了裤子。put on表示穿上，宾语them是代词，放在put和on之间。put up表示举起、张贴，put off表示推迟，均不合语境。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "3",
+        "stem": "选择填入第3空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "shortening"
+          },
+          {
+            "key": "B",
+            "text": "to shorten"
+          },
+          {
+            "key": "C",
+            "text": "shorten"
+          },
+          {
+            "key": "D",
+            "text": "shortened"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "3",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "裤子需要被改短，need doing可用主动形式表达被动意义，need shortening相当于need to be shortened。主语They指裤子，不能说裤子主动去改短；to shorten少了被动结构，shortened也不能直接接在need后。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "4",
+        "stem": "选择填入第4空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "no one"
+          },
+          {
+            "key": "B",
+            "text": "none of"
+          },
+          {
+            "key": "C",
+            "text": "some of"
+          },
+          {
+            "key": "D",
+            "text": "neither of"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "4",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "母亲和两个姐妹共三个人都忙，没有一人回应。空后已有them，所以用none of组成none of them。no one后不能直接接them；neither of只用于两者，some of不符合无人回应的情节。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "5",
+        "stem": "选择填入第5空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "since"
+          },
+          {
+            "key": "B",
+            "text": "because"
+          },
+          {
+            "key": "C",
+            "text": "before"
+          },
+          {
+            "key": "D",
+            "text": "as soon as"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "5",
+        "context": [],
+        "answer": "D",
+        "accepted": [
+          "D"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "母亲一洗完茶具，就悄悄上楼改裤子，as soon as表示一……就……，符合随后立即行动的叙事顺序。before表示在完成洗涤之前，与此处先做完再帮忙的情节不符；since和because侧重原因。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "6",
+        "stem": "选择填入第6空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "by"
+          },
+          {
+            "key": "B",
+            "text": "for"
+          },
+          {
+            "key": "C",
+            "text": "with"
+          },
+          {
+            "key": "D",
+            "text": "to"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "6",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "shorten by two inches表示缩短了两英寸，by引出变化幅度。to two inches表示缩短到两英寸，会变成裤子最终只有两英寸长；for、with不能表示此处缩短的幅度。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "7",
+        "stem": "选择填入第7空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "Late"
+          },
+          {
+            "key": "B",
+            "text": "Later"
+          },
+          {
+            "key": "C",
+            "text": "Lately"
+          },
+          {
+            "key": "D",
+            "text": "Latest"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "7",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "later on是固定短语，意为后来。下文after supper进一步说明姐姐想起裤子的时间。late表示迟的、迟地，lately表示最近，latest意为最新的，都不能组成此处表示后来发生的later on。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "8",
+        "stem": "选择填入第8空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "cruel"
+          },
+          {
+            "key": "B",
+            "text": "kind-hearted"
+          },
+          {
+            "key": "C",
+            "text": "careless"
+          },
+          {
+            "key": "D",
+            "text": "patient"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "8",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "姐姐主动、悄悄地帮弟弟改裤子，体现她心地善良，因此选kind-hearted。cruel意为残忍的，与行为相反；careless是粗心的，patient是有耐心的，都不如善良切合主动帮助家人的动机。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "9",
+        "stem": "选择填入第9空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "where"
+          },
+          {
+            "key": "B",
+            "text": "that"
+          },
+          {
+            "key": "C",
+            "text": "what"
+          },
+          {
+            "key": "D",
+            "text": "which"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "9",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "did后需要宾语，what her mother and sister had done表示母亲和姐姐已经做过的事；what同时引导宾语从句并在从句中作done的宾语。that不能补足从句中缺失的宾语，where表示地点，which通常需要限定的选择范围。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      },
+      {
+        "label": "10",
+        "stem": "选择填入第10空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "affect"
+          },
+          {
+            "key": "B",
+            "text": "impress"
+          },
+          {
+            "key": "C",
+            "text": "satisfy"
+          },
+          {
+            "key": "D",
+            "text": "imagine"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 2",
+        "groupId": "cloze",
+        "blankLabel": "10",
+        "context": [],
+        "answer": "D",
+        "accepted": [
+          "D"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "母亲、姐姐和妹妹分别改短两英寸，裤子总共被改短六英寸，因此读者可以想象年轻人次日穿裤子时的表情。imagine意为想象；affect影响、impress给……留下深刻印象、satisfy使满意，均不符合这里对滑稽结局的邀请想象。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          256,
+          257
+        ]
+      }
+    ]
+  },
+  {
+    "id": "builtin-cloze-sync-3",
+    "title": "完形填空同步练 Cloze 3 · 照顾像孩子一样的父亲",
+    "topic": "完形填空",
+    "source": "《陕西省职教高考总复习指导与同步练：英语》同步练（用户提供教材照片，第255—259页）",
+    "sourceType": "builtin",
+    "status": "ready",
+    "version": 1,
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "home": "/",
+    "questionOrder": "manual",
+    "notes": [
+      "教材同步练Cloze 3，第257、258页；完整保留原文和10道选项题。",
+      "原照片未附答案，参考答案与解析依据篇章、选项逐题编写；不采纳学生笔迹。",
+      "原文He would happily, share中的逗号按照片保留；理解句法时happily修饰share。"
+    ],
+    "reference": [],
+    "materials": [
+      {
+        "id": "cloze",
+        "title": "Cloze 3 · 照顾像孩子一样的父亲",
+        "questionLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "context": [
+          {
+            "type": "p",
+            "text": "At the age of 60, my father was ____(1) by a car when he walked to a nearby supermarket to buy vegetables. After ____(2) for two months in hospital, he finally woke up. His waking up ____(3) all our family. ____(4), he didn’t know any of us. Doctors said his brain was hurt so ____(5) that he had lost all his memory. And his mental age was only five. We were sorry to hear about the bad news."
+          },
+          {
+            "type": "p",
+            "text": "Since I was his only child, it was my duty to look after him. He forgot almost everything, but he did remember he liked sweets. I used the sweets as a way of ____(6) bad behaviors. I would give him one sweet ____(7) he didn’t sit on the ground, a second for stopping painting on the wall, and another for not trying to put clothes on the dog."
+          },
+          {
+            "type": "p",
+            "text": "Dad became the oldest child in town. He climbed up the tree to catch a bird and couldn’t get down after it ____(8) away. He broke my window with a ball and cleaned our telephone in water like washing clothes. When I told him he was doing wrong things, he would answer smilingly, “I like that!” My son, then aged five, and two eight-year-old daughters, welcomed their big playmate. He would happily, ____(9) his sweets with them, and carry them high in the apple tree to pick apples."
+          },
+          {
+            "type": "p",
+            "text": "Though it is tiring to take care of him, he brings us a lot of fun. In some way, I think it is a(n) ____(10) thing to look after dad like looking after a child. How many people can have the chance to care for a child-like parent?"
+          }
+        ]
+      }
+    ],
+    "images": [],
+    "documents": [],
+    "ocrText": "",
+    "questions": [
+      {
+        "label": "1",
+        "stem": "选择填入第1空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "hit"
+          },
+          {
+            "key": "B",
+            "text": "knocked"
+          },
+          {
+            "key": "C",
+            "text": "stricken"
+          },
+          {
+            "key": "D",
+            "text": "beaten"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "1",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "be hit by a car表示被汽车撞了。父亲在去超市买菜的路上发生车祸，之后住院昏迷，与hit相符。knock常需结合down或over表达撞倒；stricken多指遭疾病等侵袭，beaten常表示被殴打，均不是此处最合适的说法。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "2",
+        "stem": "选择填入第2空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "lying"
+          },
+          {
+            "key": "B",
+            "text": "waiting"
+          },
+          {
+            "key": "C",
+            "text": "sleeping"
+          },
+          {
+            "key": "D",
+            "text": "staying"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "2",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "后文finally woke up以及严重脑损伤表明父亲此前一直躺在医院里未醒来，lying最贴合这一状态。lie表示躺时，其现在分词为lying；waiting是等候，sleeping容易误解为普通睡眠，staying只泛指停留，不能像lying一样突出卧床状态。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "3",
+        "stem": "选择填入第3空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "excited"
+          },
+          {
+            "key": "B",
+            "text": "calmed"
+          },
+          {
+            "key": "C",
+            "text": "hurt"
+          },
+          {
+            "key": "D",
+            "text": "protected"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "3",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "昏迷两个月后终于醒来，起初令全家兴奋，因此用excited作过去式谓语，表示使……兴奋。下一句转折说明醒来后的失忆令人难过；不能把后面的坏消息误当作此处醒来本身带来的心情。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "4",
+        "stem": "选择填入第4空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "Unluckily"
+          },
+          {
+            "key": "B",
+            "text": "Amazingly"
+          },
+          {
+            "key": "C",
+            "text": "Luckily"
+          },
+          {
+            "key": "D",
+            "text": "Regularly"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "4",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "醒来本来令人高兴，但他不认识任何家人，这是不幸的情况，用Unluckily承接转折。Luckily表示幸运地，与坏消息相反；Amazingly强调惊奇，Regularly表示有规律地，都不如不幸地贴合此处情感。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "5",
+        "stem": "选择填入第5空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "slowly"
+          },
+          {
+            "key": "B",
+            "text": "seriously"
+          },
+          {
+            "key": "C",
+            "text": "lightly"
+          },
+          {
+            "key": "D",
+            "text": "strangely"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "5",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "so seriously that表示如此严重，以至于……。父亲失去了全部记忆，心智年龄只有五岁，说明脑部伤势严重。slowly表示缓慢地，lightly表示轻微地，strangely表示奇怪地，均不符合损伤程度和结果。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "6",
+        "stem": "选择填入第6空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "stopping"
+          },
+          {
+            "key": "B",
+            "text": "performing"
+          },
+          {
+            "key": "C",
+            "text": "accepting"
+          },
+          {
+            "key": "D",
+            "text": "planning"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "6",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "作者用糖果奖励父亲不再坐地上、不在墙上乱画等行为，目的是制止不良行为，因此填stopping。as a way of中的of后接动名词；performing、accepting、planning分别表示实施、接受、计划，与纠正行为的目的不符。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "7",
+        "stem": "选择填入第7空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "so"
+          },
+          {
+            "key": "B",
+            "text": "though"
+          },
+          {
+            "key": "C",
+            "text": "if"
+          },
+          {
+            "key": "D",
+            "text": "before"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "7",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "如果父亲不坐在地上，作者就奖励一颗糖，if引导获得奖励的条件。so表示结果，though表示让步，before表示在……之前，都不能准确表达遵守行为要求才得到奖励的关系。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "8",
+        "stem": "选择填入第8空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "flew"
+          },
+          {
+            "key": "B",
+            "text": "jumped"
+          },
+          {
+            "key": "C",
+            "text": "drove"
+          },
+          {
+            "key": "D",
+            "text": "walked"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "8",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "it指前面的a bird，父亲爬树捉鸟，鸟飞走以后他却下不来。fly away表示飞走，过去式为flew。jumped、drove、walked分别表示跳、驾驶、步行，与这只鸟逃走的场景不符。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "9",
+        "stem": "选择填入第9空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "show"
+          },
+          {
+            "key": "B",
+            "text": "lend"
+          },
+          {
+            "key": "C",
+            "text": "share"
+          },
+          {
+            "key": "D",
+            "text": "sell"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "9",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "share his sweets with them表示和孩子们分享糖果，与孩子们欢迎这位大玩伴、一起摘苹果的温暖情景一致。show、lend、sell通常不与with组成此处分享某物给某人的搭配。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      },
+      {
+        "label": "10",
+        "stem": "选择填入第10空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "perfect"
+          },
+          {
+            "key": "B",
+            "text": "vital"
+          },
+          {
+            "key": "C",
+            "text": "happy"
+          },
+          {
+            "key": "D",
+            "text": "simple"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 3",
+        "groupId": "cloze",
+        "blankLabel": "10",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "尽管照顾父亲很累，他仍给家人带来很多乐趣，末句也把照顾像孩子一样的父亲视为难得的机会，因此用happy表达这件事令人快乐。perfect意为完美的，vital意为至关重要的，simple意为简单的，均不如happy呼应fun及文章的温情。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          257,
+          258
+        ]
+      }
+    ]
+  },
+  {
+    "id": "builtin-cloze-sync-4",
+    "title": "完形填空同步练 Cloze 4 · 青少年肥胖与生活方式",
+    "topic": "完形填空",
+    "source": "《陕西省职教高考总复习指导与同步练：英语》同步练（用户提供教材照片，第255—259页）",
+    "sourceType": "builtin",
+    "status": "ready",
+    "version": 1,
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "home": "/",
+    "questionOrder": "manual",
+    "notes": [
+      "教材同步练Cloze 4，第258页；完整保留原文和10道选项题。",
+      "原照片未附答案，参考答案与解析依据篇章、选项逐题编写；不采纳学生笔迹。",
+      "第6题if与whether均可成立，保留B为参考写法，暂不唯一计分。",
+      "保留原文a research、you are possible to be fat及sofa potato等表述；后者常见习语为couch potato。本篇为语言练习原文。"
+    ],
+    "reference": [],
+    "materials": [
+      {
+        "id": "cloze",
+        "title": "Cloze 4 · 青少年肥胖与生活方式",
+        "questionLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "context": [
+          {
+            "type": "p",
+            "text": "According to a research from WHO, in both developing countries and developed countries, there are many fat teenagers. Fatness is a kind of ____(1), and it will cause other illnesses. In China, with the development of life, teenagers put ____(2) too much weight every day."
+          },
+          {
+            "type": "p",
+            "text": "What is the reason for teenagers’ fatness?"
+          },
+          {
+            "type": "p",
+            "text": "If your father or your mother is fat, you are possible to be fat. If both your mother and your father are fat, you are more ____(3) to be fat. It is the main reason for teenagers’ fatness."
+          },
+          {
+            "type": "p",
+            "text": "Eating too much junk food is another reason. Even though there is much fat in junk food, it is very popular ____(4) teenagers. Teenagers just like the ____(5) of junk food. They don’t know ____(6) the food is good for their health or not."
+          },
+          {
+            "type": "p",
+            "text": "Unhealthy lifestyle is doing ____(7) to teenagers’ health, too. Sitting on sofa ____(8) a sofa potato, teenagers like eating sweets, chips and drinking Coca Cola while ____(9) TV at home. Nowadays they have to spend much time on study, and almost every one of them has extra classes every week. They have less time to play; they still spend much time on watching TV, ____(10) the Internet and eating junk food. They spend little time outdoors. In a long time, unhealthy lifestyle leads to the fatness."
+          }
+        ]
+      }
+    ],
+    "images": [],
+    "documents": [],
+    "ocrText": "",
+    "questions": [
+      {
+        "label": "1",
+        "stem": "选择填入第1空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "habit"
+          },
+          {
+            "key": "B",
+            "text": "health"
+          },
+          {
+            "key": "C",
+            "text": "illness"
+          },
+          {
+            "key": "D",
+            "text": "sign"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "1",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "后文it will cause other illnesses说明肥胖被本文视为一种疾病，所以填illness，与other illnesses中的other呼应。habit是习惯，health是健康，sign是迹象，都不符合这里疾病与其他疾病的关系。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "2",
+        "stem": "选择填入第2空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "on"
+          },
+          {
+            "key": "B",
+            "text": "off"
+          },
+          {
+            "key": "C",
+            "text": "up"
+          },
+          {
+            "key": "D",
+            "text": "down"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "2",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "put on weight是固定搭配，意为体重增加、发胖。文章讨论青少年肥胖，put on too much weight与主题一致。put off意为推迟，put up意为举起、张贴，put down意为放下，不能在这里表示体重增加。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "3",
+        "stem": "选择填入第3空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "likely"
+          },
+          {
+            "key": "B",
+            "text": "unlikely"
+          },
+          {
+            "key": "C",
+            "text": "sadly"
+          },
+          {
+            "key": "D",
+            "text": "difficult"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "3",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "be likely to do表示可能做某事，more likely to be fat表示更可能肥胖，与父母都肥胖的条件相承接。unlikely表示不可能，含义相反；sadly是副词，difficult也不能构成这里所需的可能性表达。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "4",
+        "stem": "选择填入第4空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "for"
+          },
+          {
+            "key": "B",
+            "text": "with"
+          },
+          {
+            "key": "C",
+            "text": "at"
+          },
+          {
+            "key": "D",
+            "text": "in"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "4",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "be popular with somebody表示受某人欢迎，本文说垃圾食品虽然含很多脂肪，仍受青少年欢迎，所以填with。popular也可与其他介词构成不同用法，但本句空后直接接受众teenagers，with最合适。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "5",
+        "stem": "选择填入第5空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "voice"
+          },
+          {
+            "key": "B",
+            "text": "look"
+          },
+          {
+            "key": "C",
+            "text": "smell"
+          },
+          {
+            "key": "D",
+            "text": "taste"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "5",
+        "context": [],
+        "answer": "D",
+        "accepted": [
+          "D"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "青少年喜欢吃垃圾食品，最直接吸引他们的是味道，taste表示滋味。voice是嗓音，look是外观，smell是气味；结合Eating too much以及后文的健康问题，这里指喜欢食品的口味。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "6",
+        "stem": "选择填入第6空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "if"
+          },
+          {
+            "key": "B",
+            "text": "whether"
+          },
+          {
+            "key": "C",
+            "text": "because"
+          },
+          {
+            "key": "D",
+            "text": "since"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "6",
+        "context": [],
+        "answer": "B",
+        "accepted": [],
+        "invalid": true,
+        "ambiguous": false,
+        "reviewed": false,
+        "reviewStatus": "needs_review",
+        "reason": "参考写法为whether，whether ... or not表示是否。这里or not放在从句末尾，if the food is good for their health or not同样可以成立，因此A、B均为有效表达，不能把A判为语法错误。because和since表示原因，不能表达不知道是否有益健康。",
+        "examNote": "A（if）与B（whether）均可；or not位于从句末尾，本题暂不唯一计分。",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "7",
+        "stem": "选择填入第7空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "good"
+          },
+          {
+            "key": "B",
+            "text": "well"
+          },
+          {
+            "key": "C",
+            "text": "harm"
+          },
+          {
+            "key": "D",
+            "text": "worse"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "7",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "do harm to表示对……有害，主语是Unhealthy lifestyle，且下文描述久坐、吃零食、缺少户外活动，所以应填harm。do good to是对……有益，意思相反；well、worse不能构成这里所需的固定表达。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "8",
+        "stem": "选择填入第8空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "above"
+          },
+          {
+            "key": "B",
+            "text": "under"
+          },
+          {
+            "key": "C",
+            "text": "like"
+          },
+          {
+            "key": "D",
+            "text": "with"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "8",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "like作介词表示像……一样，描述青少年像整天坐在沙发上的人一样久坐。above表示在上方，under在下方，with与……一起，都不符合这个比喻。原卷用sofa potato，常见习语是couch potato，表示长期坐着看电视的人。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "9",
+        "stem": "选择填入第9空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "looking"
+          },
+          {
+            "key": "B",
+            "text": "seeing"
+          },
+          {
+            "key": "C",
+            "text": "hearing"
+          },
+          {
+            "key": "D",
+            "text": "watching"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "9",
+        "context": [],
+        "answer": "D",
+        "accepted": [
+          "D"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "watch TV是固定搭配，表示看电视；while watching TV表示看电视的时候。look若接具体对象通常需要at，see表示看见，hear表示听见，都不是本句与TV构成的惯常搭配。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      },
+      {
+        "label": "10",
+        "stem": "选择填入第10空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "playing"
+          },
+          {
+            "key": "B",
+            "text": "surfing"
+          },
+          {
+            "key": "C",
+            "text": "cooking"
+          },
+          {
+            "key": "D",
+            "text": "dancing"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 4",
+        "groupId": "cloze",
+        "blankLabel": "10",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "surf the Internet表示上网，surfing与前面的watching以及后面的eating并列，共同作spend time on的宾语。play、cook、dance均不能直接与the Internet构成表示上网的搭配。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258
+        ]
+      }
+    ]
+  },
+  {
+    "id": "builtin-cloze-sync-5",
+    "title": "完形填空同步练 Cloze 5 · 学校里的绅士淑女教育",
+    "topic": "完形填空",
+    "source": "《陕西省职教高考总复习指导与同步练：英语》同步练（用户提供教材照片，第255—259页）",
+    "sourceType": "builtin",
+    "status": "ready",
+    "version": 1,
+    "createdAt": "2026-12-02T00:00:00.000Z",
+    "updatedAt": "2026-12-02T00:00:00.000Z",
+    "home": "/",
+    "questionOrder": "manual",
+    "notes": [
+      "教材同步练Cloze 5，第258、259页；完整保留原文和10道选项题。",
+      "原照片未附答案，参考答案与解析依据篇章、选项逐题编写；不采纳学生笔迹。"
+    ],
+    "reference": [],
+    "materials": [
+      {
+        "id": "cloze",
+        "title": "Cloze 5 · 学校里的绅士淑女教育",
+        "questionLabels": [
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10"
+        ],
+        "context": [
+          {
+            "type": "p",
+            "text": "What do you want to be when you grow up? Students have ____(1) views on what their dream jobs could be. Whatever teenagers want to be when they are ____(2), students in No.4 Middle School have to be ladies and gentlemen now. This month, the school started a(n) ____(3) to turn girls into ladies and boys into gentlemen. The words “ladies” and “gentlemen” mean women and men who are ____(4) to other people. Well, can a school turn 3,000 girls and boys into ladies and gentlemen?"
+          },
+          {
+            "type": "p",
+            "text": "Mr. Smith, a teacher at the school, wants his students to learn how to ____(5) well. “We want our students to be kind, polite and decent (得体的),” he said."
+          },
+          {
+            "type": "p",
+            "text": "One important part of the school’s program is polite language. “Language is the first step to be a polite person. Ladies and gentlemen ____(6) say dirty words,” said Mr. Smith. “They should say polite words ____(7) ‘Could you please…?’ ‘Can I ask…?’ or ‘Would you mind…?’.” A study of 100 students at the school found that half of them used ____(8) words sometimes. Now the school chooses two well-behaved students in each class to set a good example."
+          },
+          {
+            "type": "p",
+            "text": "“We also plan to have lessons about ____(9) next term,” said Mr. Smith. Most students say they want to be ladies and gentlemen."
+          },
+          {
+            "type": "p",
+            "text": "“A gentleman should be kind and polite,” said a Junior 2 boy student at the school. Another ____(10) thinks she is just like a lady. “It’s important for a girl to smile at people and say ‘thank you’ with all her heart,” she said."
+          }
+        ]
+      }
+    ],
+    "images": [],
+    "documents": [],
+    "ocrText": "",
+    "questions": [
+      {
+        "label": "1",
+        "stem": "选择填入第1空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "different"
+          },
+          {
+            "key": "B",
+            "text": "common"
+          },
+          {
+            "key": "C",
+            "text": "similar"
+          },
+          {
+            "key": "D",
+            "text": "unusual"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "1",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "开头询问长大后想做什么，学生对梦想职业各有看法，因此填different，意为不同的。随后Whatever又表示无论未来想做什么，进一步呼应职业愿望的多样性；common、similar偏向共同或相似，unusual强调不寻常，均不如different切题。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "2",
+        "stem": "选择填入第2空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "younger"
+          },
+          {
+            "key": "B",
+            "text": "older"
+          },
+          {
+            "key": "C",
+            "text": "stronger"
+          },
+          {
+            "key": "D",
+            "text": "richer"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "2",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "前一句when you grow up谈长大后的职业，此处when they are older表示他们年龄更大时、将来。后面的now与未来形成对比；younger意为更年轻，stronger更强壮，richer更富有，都不是这里的时间关系。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "3",
+        "stem": "选择填入第3空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "activity"
+          },
+          {
+            "key": "B",
+            "text": "organization"
+          },
+          {
+            "key": "C",
+            "text": "group"
+          },
+          {
+            "key": "D",
+            "text": "program"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "3",
+        "context": [],
+        "answer": "D",
+        "accepted": [
+          "D"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "后文One important part of the school’s program直接复现program，说明学校启动的是一项培养礼仪的计划。activity是活动，organization是组织，group是小组；program既符合后文用词，也能涵盖语言教育和下学期课程。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "4",
+        "stem": "选择填入第4空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "polite"
+          },
+          {
+            "key": "B",
+            "text": "useful"
+          },
+          {
+            "key": "C",
+            "text": "careful"
+          },
+          {
+            "key": "D",
+            "text": "rude"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "4",
+        "context": [],
+        "answer": "A",
+        "accepted": [
+          "A"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "下一段明确说希望学生kind, polite and decent，因此ladies and gentlemen在文中指对人有礼貌的女性和男性，填polite。rude表示无礼，与目标相反；useful和careful分别是有用的、仔细的，不能概括文章的礼仪主题。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "5",
+        "stem": "选择填入第5空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "listen"
+          },
+          {
+            "key": "B",
+            "text": "speak"
+          },
+          {
+            "key": "C",
+            "text": "behave"
+          },
+          {
+            "key": "D",
+            "text": "know"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "5",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "behave well表示举止得体、行为良好，能概括善良、有礼貌、得体这些要求。speak well侧重说话，listen侧重听，know表示知道；本段谈的是总体行为表现，下一段才进一步讨论礼貌语言。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "6",
+        "stem": "选择填入第6空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "always"
+          },
+          {
+            "key": "B",
+            "text": "never"
+          },
+          {
+            "key": "C",
+            "text": "often"
+          },
+          {
+            "key": "D",
+            "text": "sometimes"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "6",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "真正有礼貌的人不说脏话，never表示从不，与后文should say polite words构成呼应。always、often和sometimes均表示会说脏话，违背绅士淑女的礼貌要求。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "7",
+        "stem": "选择填入第7空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "instead of"
+          },
+          {
+            "key": "B",
+            "text": "except for"
+          },
+          {
+            "key": "C",
+            "text": "such as"
+          },
+          {
+            "key": "D",
+            "text": "because of"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "7",
+        "context": [],
+        "answer": "C",
+        "accepted": [
+          "C"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "后面列举Could you please、Can I ask、Would you mind等礼貌表达，such as表示例如，用于举例。instead of表示代替，except for表示除……之外，because of表示因为，均不能准确引出这些例子。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "8",
+        "stem": "选择填入第8空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "fresh"
+          },
+          {
+            "key": "B",
+            "text": "dirty"
+          },
+          {
+            "key": "C",
+            "text": "local"
+          },
+          {
+            "key": "D",
+            "text": "trendy"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "8",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "前文讲不说dirty words，接着调查发现一半学生有时使用这类词，才需要树立行为榜样，因此仍填dirty。fresh是新鲜的，local是当地的，trendy是时髦的，均不能呼应学校要纠正的语言问题。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "9",
+        "stem": "选择填入第9空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "structure"
+          },
+          {
+            "key": "B",
+            "text": "use"
+          },
+          {
+            "key": "C",
+            "text": "experience"
+          },
+          {
+            "key": "D",
+            "text": "manners"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "9",
+        "context": [],
+        "answer": "D",
+        "accepted": [
+          "D"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "文章讨论礼貌用语、良好行为和绅士淑女教育，所以下学期计划开设礼仪课程，填manners。structure表示结构，use表示使用，experience表示经历或经验，都不是这里课程内容的核心。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      },
+      {
+        "label": "10",
+        "stem": "选择填入第10空的选项。",
+        "options": [
+          {
+            "key": "A",
+            "text": "boy"
+          },
+          {
+            "key": "B",
+            "text": "girl"
+          },
+          {
+            "key": "C",
+            "text": "teacher"
+          },
+          {
+            "key": "D",
+            "text": "friend"
+          }
+        ],
+        "questionType": "cloze",
+        "mode": "choice",
+        "section": "Cloze 5",
+        "groupId": "cloze",
+        "blankLabel": "10",
+        "context": [],
+        "answer": "B",
+        "accepted": [
+          "B"
+        ],
+        "invalid": false,
+        "ambiguous": false,
+        "reviewed": true,
+        "reviewStatus": "ok",
+        "reason": "后面的she和for a girl都指向一名女生，且与前文a Junior 2 boy student形成男女学生意见的对照，因此填girl。boy与代词she不符，teacher和friend没有相应的身份依据。",
+        "examNote": "",
+        "enrichment": [],
+        "sourceBookPages": [
+          258,
+          259
+        ]
+      }
+    ]
+  }
+]
