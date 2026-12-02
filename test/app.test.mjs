@@ -29,7 +29,7 @@ test('内置原图及副本保留可读取的静态资源地址，不进入上�
 test('选择题必须为一个有效字母，重复题号不通过',()=>{assert.throws(()=>validateLesson({...lesson,questions:[{...lesson.questions[0],answer:'A或B'}]}),/答案必须/);assert.throws(()=>validateLesson({...lesson,questions:[lesson.questions[0],lesson.questions[0]]}),/重复/);});
 test('模型的不确定答案不计分且不自动完成老师校对',()=>{const d=validateLesson({...lesson,questions:[{...lesson.questions[0],reviewStatus:'needs_review',answer:''}]},{fromModel:true});assert.equal(d.questions[0].invalid,true);assert.deepEqual(d.questions[0].accepted,[]);assert.equal(d.questions[0].reviewed,false);});
 test('支持代码围栏JSON，不接受损坏的JSON',()=>{assert.equal(parseModelJSON('```json\n{"title":"a"}\n```').title,'a');assert.throws(()=>parseModelJSON('{"title":'),/完整有效/);});
-test('原51份1570项全部保留，内置题库不可直接覆盖',async()=>{const r=await call('/lessons');assert.equal(r.status,200);const built=r.data.lessons.filter(d=>d.sourceType==='builtin');assert.equal(built.length,183);assert.equal(built.reduce((s,d)=>s+d.count,0),2887);const original=built.filter(d=>!d.id.startsWith('builtin-danzhao2025-')&&!d.id.startsWith('builtin-selected-papers-')&&d.id!=='builtin-25-class-english-monthly-exam'&&d.id!=='builtin-nonfinite-supplement'&&d.id!=='builtin-agreement-supplement'&&d.id!=='builtin-sentence-types-supplement'&&d.id!=='builtin-complex-sentences-supplement');assert.equal(original.length,51);assert.equal(original.reduce((s,d)=>s+d.count,0),1570);const update=await call('/lessons/'+built[0].id,'PUT',{version:1,lesson});assert.equal(update.status,400);});
+test('原51份1570项全部保留，内置题库不可直接覆盖',async()=>{const r=await call('/lessons');assert.equal(r.status,200);const built=r.data.lessons.filter(d=>d.sourceType==='builtin');assert.equal(built.length,184);assert.equal(built.reduce((s,d)=>s+d.count,0),2942);const original=built.filter(d=>!d.id.startsWith('builtin-danzhao2025-')&&!d.id.startsWith('builtin-selected-papers-')&&d.id!=='builtin-25-class-english-monthly-exam'&&d.id!=='builtin-24-class-english-monthly-exam'&&d.id!=='builtin-nonfinite-supplement'&&d.id!=='builtin-agreement-supplement'&&d.id!=='builtin-sentence-types-supplement'&&d.id!=='builtin-complex-sentences-supplement');assert.equal(original.length,51);assert.equal(original.reduce((s,d)=>s+d.count,0),1570);const update=await call('/lessons/'+built[0].id,'PUT',{version:1,lesson});assert.equal(update.status,400);});
 test('非谓语动词同步练习可从内置题库读取，歧义题不计分',async()=>{
  const response=await call('/lessons/builtin-nonfinite-supplement');
  assert.equal(response.status,200);
@@ -90,6 +90,46 @@ test('句子的种类与复合句补充题通过内置接口读取，保留原�
    assert.match(doc.questions.find(q=>q.label==='8').reason,/why.*that/);
   }
  }
+});
+test('2024级月考完整读取55题，语音画线、共享全文、七项对话和一词表格均保留',async()=>{
+ const response=await call('/lessons/builtin-24-class-english-monthly-exam');
+ assert.equal(response.status,200);
+ const doc=response.data.lesson;
+ assert.equal(doc.title,'2024级英语月考（学校模板版）');
+ assert.equal(doc.totalScore,100);
+ assert.equal(doc.questions.reduce((sum,q)=>sum+q.score,0),100);
+ assert.deepEqual(doc.questions.map(q=>q.label),Array.from({length:55},(_,i)=>String(i+1)));
+ const prepared=validateLesson(doc);
+ const question=number=>prepared.questions[number-1];
+ assert.equal(question(1).options[0].text,'th[a]nk');
+ assert.equal(question(5).options[0].text,'com[b]');
+ assert.equal(question(5).answer,'A');
+ assert.equal(question(6).options[3].text,'a; The');
+ for(let n=26;n<=35;n++){
+  assert.equal(question(n).questionType,'cloze');
+  const text=question(n).context.map(b=>b.text).join(' ');
+  assert.ok(text.includes('____('+n+')'));
+  assert.ok(text.includes('Food is important'));
+  assert.ok(text.includes('never too old'));
+ }
+ assert.ok(question(40).context.at(-1).text.includes('make the world'));
+ assert.ok(question(45).context.at(-1).text.includes('first and only time'));
+ for(let n=46;n<=50;n++){
+  assert.equal(question(n).options.length,7);
+  assert.equal(question(n).questionType,'matching');
+  assert.ok(question(n).context.some(b=>b.text.includes('____('+n+')')));
+ }
+ assert.deepEqual(prepared.questions.slice(45,50).map(q=>q.answer),['C','E','B','D','A']);
+ for(let n=51;n<=55;n++){
+  assert.equal(question(n).mode,'input');
+  assert.equal(question(n).options.length,0);
+  assert.ok(question(n).context.some(b=>b.type==='table'&&b.rows.length===5));
+  assert.match(question(n).stem,/4F.*Yoga Clubs/);
+ }
+ assert.equal(question(53).answer,'free / spare / leisure');
+ for(const q of prepared.questions){assert.ok(q.reason.trim(),q.label);assert.equal(q.invalid,false,q.label);}
+ const previous=await call('/lessons/builtin-25-class-english-monthly-exam');
+ assert.equal(previous.data.lesson.questions.length,42);
 });
 test('错误文件类型及跨站写入被拒绝',async()=>{const x=await call('/imports','POST',{images:[{dataUrl:'data:text/html;base64,PHNjcmlwdD4='}]});assert.equal(x.status,400);const r=await fetch(base+'/api/import-json',{method:'POST',headers:{Origin:'https://evil.example','Content-Type':'application/json'},body:JSON.stringify({lesson})});assert.equal(r.status,403);});
 test('上传→真实协议请求到本地mock→校对→保存课堂→重新读取',async()=>{

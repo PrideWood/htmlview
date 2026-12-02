@@ -1,0 +1,2384 @@
+{
+  "id": "builtin-24-class-english-monthly-exam",
+  "title": "2024级英语月考（学校模板版）",
+  "topic": "月考试题",
+  "source": "2024级英语月考_学校模板版.docx",
+  "sourceType": "builtin",
+  "status": "ready",
+  "version": 1,
+  "createdAt": "2026-12-02T00:00:00.000Z",
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "home": "/",
+  "questionOrder": "number",
+  "notes": [
+    "原卷共55题，满分100分，按原题号和六个大题顺序整理。",
+    "原卷未附答案，本题库参考答案与解析为逐题补编。",
+    "语音题以方括号标明原文画线字母。第53题可填free、spare或leisure。",
+    "对话多余选项G按原卷保留How did you went to Qingdao的形式。"
+  ],
+  "reference": [],
+  "materials": [
+    {
+      "id": "cloze",
+      "title": "完形填空",
+      "context": [
+        {
+          "type": "p",
+          "text": "Food is important. Everyone needs to eat ____(26) if he or she wants to have a strong body. Our minds also need a kind of food. This kind of food is ____(27) . We begin to get knowledge even when we are young. Children are interested ____(28) everything around them. They ____(29) something while they are ____(30) and listening. When they are getting older, they begin to read science books, storybooks and anything else they like. When they ____(31) something new, they have to ask some questions and try to find out the answers."
+        },
+        {
+          "type": "p",
+          "text": "What is the best ____(32) to get knowledge? ____(33) we learn by ourselves, we will get the most knowledge. If we always get answers from others and don't ask why, we will never learn more and ____(34) better. So we should believe in the saying that it is never too old ____(35) ."
+        }
+      ],
+      "questionLabels": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35"
+      ]
+    },
+    {
+      "id": "reading-1",
+      "title": "阅读理解 Passage One",
+      "context": [
+        {
+          "type": "p",
+          "text": "Our school is a green school. What makes it green?"
+        },
+        {
+          "type": "p",
+          "text": "First, we have a lot of trees. There are trees in front of and behind every building. Some trees are green only in spring and summer. And some are green all year round. The trees make our school look like a big forest."
+        },
+        {
+          "type": "p",
+          "text": "And our school is a green one also because we \"go green\". How do we go green? We have two green days every month. On green days, no students or teachers go to school by car. And we have Clean-up Day every month. On that day, students go to streets to pick up rubbish（垃圾）. Also, we have Tree-planting Day every spring. We plant young trees on hills. We have three Green Clubs. The members of the clubs look after those trees well, like watering and fertilizing（施肥）them."
+        },
+        {
+          "type": "p",
+          "text": "Green is not only a color, but also about life. Please go green with us and make the world a more beautiful place."
+        }
+      ],
+      "questionLabels": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ]
+    },
+    {
+      "id": "reading-2",
+      "title": "阅读理解 Passage Two",
+      "context": [
+        {
+          "type": "p",
+          "text": "I asked my dad if I had ever made him cry before because I couldn't remember ever seeing him cry. \"There was once,\" he said."
+        },
+        {
+          "type": "p",
+          "text": "He told me that when I was one year old, he put a pen, a piece of paper money and a toy in front of me. He wanted to see which one I would pick. It's a tradition that a lot of Chinese people follow when their kids are one year old. According to this tradition, it shows what the kid will value most when he or she grows up. For example, if the kid takes the pen, it means he or she will be an intelligent person in the future. If the kid takes the money, it means he or she will value money more than others and become rich. If the kid takes the toy, it means he or she will like fun things and play a lot."
+        },
+        {
+          "type": "p",
+          "text": "My father was doing it because he was curious. It was interesting for him to see which one I would pick."
+        },
+        {
+          "type": "p",
+          "text": "He said that I just sat there and stared at the three things. He sat across from me and waited to see the result."
+        },
+        {
+          "type": "p",
+          "text": "According to him, I moved toward him and he held his breath. Then I pushed everything aside and went right into his arms. Tears came to his eyes. He didn't realize that he was one of the choices."
+        },
+        {
+          "type": "p",
+          "text": "And that was the first and only time I made him cry."
+        }
+      ],
+      "questionLabels": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "完成对话",
+      "context": [
+        {
+          "type": "p",
+          "text": "A: Hello, Ken. How was your summer holiday?"
+        },
+        {
+          "type": "p",
+          "text": "B: Too terrible."
+        },
+        {
+          "type": "p",
+          "text": "A: ____(46)"
+        },
+        {
+          "type": "p",
+          "text": "B: I had my leg broken, so I had to stay at home."
+        },
+        {
+          "type": "p",
+          "text": "A: ____(47) Then what did you do at home?"
+        },
+        {
+          "type": "p",
+          "text": "B: I just did my homework every day. ____(48)"
+        },
+        {
+          "type": "p",
+          "text": "A: I went to Qingdao with my parents."
+        },
+        {
+          "type": "p",
+          "text": "B: That sounds good. ____(49)"
+        },
+        {
+          "type": "p",
+          "text": "A: It was hot but sometimes it was cool."
+        },
+        {
+          "type": "p",
+          "text": "B: ____(50)"
+        },
+        {
+          "type": "p",
+          "text": "A: Yes, we had great fun."
+        }
+      ],
+      "questionLabels": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50"
+      ]
+    },
+    {
+      "id": "leisure-table",
+      "title": "休闲中心信息表",
+      "context": [
+        {
+          "type": "p",
+          "text": "你和朋友们计划去休闲中心放松一下。根据表格提示完成句子，每空只填1个单词。"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "Floor",
+              "Leisure Centers"
+            ],
+            [
+              "4F",
+              "Yoga Clubs (3 clubs)"
+            ],
+            [
+              "3F",
+              "Gyms (4 gyms)"
+            ],
+            [
+              "2F",
+              "Swimming Pools (2 pools)"
+            ],
+            [
+              "1F",
+              "Gardens (5 gardens)"
+            ]
+          ]
+        }
+      ],
+      "questionLabels": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ]
+    }
+  ],
+  "images": [],
+  "documents": [],
+  "ocrText": "陕西省电子信息学校 《英语》课程月考试题纸\n题号\n一\n二\n三\n四\n五\n六\n总分\n得分\n\n\n\n\n\n\n\nI．语音题（共5小题，每小题2分，计10分）\n从所给的A、B、C、D四个选项中选出与其他三个画线部分发音不同的选项。\n1. A. thankB. jacketC. mapD. name\n2. A. motherB. theirC. thingD. these\n3. A. heatB. dealC. peaceD. great\n4. A. gloveB. postC. lovelyD. honey\n5. A. combB. bedC. breadD. break\nII．单项选择（共20小题，每小题1分，计20分）\n从每小题所给的A、B、C、D四个选项中选出可以填入空白处的最佳选项。\n6. There is ________ box in the room. ________ box is heavy.\nA. the; AB. a; A\nC. the; TheD. a; The\n7. —How often do you visit ________ grandparents?\n—Every day.\nA. yourB. youC. yoursD. yourself\n8. The writer will ________ to join our party.\nA. be invitingB. be invited\nC. having invitedD. invite\n9. ________ weekends, most students go to gym with their friends.\nA. OnB. InC. FromD. For\n10. I hope to get good ________ this term.\nA. parksB. grades\nC. stagesD. brands\n11. ________ fine day! Let's go climbing together.\nA. What aB. How\nC. What anD. How a\n12. I'm not strong enough, ________ I should have healthy eating habits.\nA. butB. or\nC. soD. for\n13. Most of the students in this class get the good habit of ________ new words in dictionaries.\nA. looking forB. looking up\nC. looking outD. looking after\n14. I think I'm too fat, because I ________ exercise.\nA. hardlyB. usually\nC. oftenD. always\n15. Those ________ are singing are all my classmates.\nA. whatB. who\nC. whoseD. which\n16. You look so tired today. You ________ have a rest.\nA. shouldn'tB. should\nC. daren'tD. dare\n17. Lily doesn't write as ________ as Lucy.\nA. carefullyB. more carefully\nC. more carefulD. careful\n18. —Would you like ________ to eat?\n—Yes, some bread, please.\nA. somethingB. nothing\nC. everythingD. anything\n19. Many people believe ________ robots can do a lot of things for us.\nA. whatB. that\nC. whereD. how\n20. It is important ________ a balanced diet.\nA. haveB. to have\nC. havingD. has\n21. —Excuse me. Can you tell me the way to the post office?—________\nA. Sorry, I don't know. I'm a stranger here\nB. That's fine. I'll take it\nC. That's all right\nD. I'd like to buy the red skirt\n22. The whole family ________ TV now.\nA. watchB. are watching\nC. were watchingD. watches\n23. — ________ is it from your home to the school?\n—About five kilometers.\nA. How farB. How often\nC. How longD. How much\n24. If he ________, we will have a meeting.\nA. comesB. come\nC. cameD. have come\n25. Tom likes playing football, ________?\nA. doesn't heB. don't he\nC. do heD. does he\nIII．完形填空（共10小题，每小题3分，计30分）\n根据短文内容，从A、B、C、D四个选项中选出一个能填入相应空格内的最佳答案。\nFood is important. Everyone needs to eat __26__ if he or she wants to have a strong body. Our minds also need a kind of food. This kind of food is __27__ . We begin to get knowledge even when we are young. Children are interested __28__ everything around them. They __29__ something while they are __30__ and listening. When they are getting older, they begin to read science books, storybooks and anything else they like. When they __31__ something new, they have to ask some questions and try to find out the answers.\nWhat is the best __32__ to get knowledge? __33__ we learn by ourselves, we will get the most knowledge. If we always get answers from others and don't ask why, we will never learn more and __34__ better. So we should believe in the saying that it is never too old __35__ .\n26. A. hardB. wellC. badlyD. terribly\n27. A. sportB. exerciseC. powerD. knowledge\n28. A. inB. withC. ofD. about\n29. A. playB. learnC. forgetD. reject\n30. A. watchB. watchingC. watchesD. watched\n31. A. lendB. findC. rememberD. write\n32. A. wayB. bookC. schoolD. time\n33. A. IfB. UnlessC. ThoughD. Until\n34. A. finishB. understandC. helpD. catch\n35. A. learningB. to learnC. learnedD. learn\nIV．阅读理解（共10小题，每小题2分，计20分）\n阅读下面两篇短文，根据短文内容，从A、B、C、D四个选项中选出一个最佳答案。\nPassage One\nOur school is a green school. What makes it green?\nFirst, we have a lot of trees. There are trees in front of and behind every building. Some trees are green only in spring and summer. And some are green all year round. The trees make our school look like a big forest.\nAnd our school is a green one also because we \"go green\". How do we go green? We have two green days every month. On green days, no students or teachers go to school by car. And we have Clean-up Day every month. On that day, students go to streets to pick up rubbish（垃圾）. Also, we have Tree-planting Day every spring. We plant young trees on hills. We have three Green Clubs. The members of the clubs look after those trees well, like watering and fertilizing（施肥）them.\nGreen is not only a color, but also about life. Please go green with us and make the world a more beautiful place.\n36. How many green days does the writer's school have every month?\nA. One.B. Two.C. Three.D. Four.\n37. Students go to streets to do some cleaning ________\nA. on green daysB. at Green Clubs\nC. on Tree-planting DayD. on Clean-up Day\n38. What does the underlined phrase \"look after\" mean in Chinese?\nA. 照料B. 观看\nC. 喜爱D. 种植\n39. What can't we do for a green life?\nA. Do some cleaning on the street.B. Go to school on foot.\nC. Plant trees on hills.D. Go to school by car.\n40. What is the best title for the passage?\nA. Our Love for SchoolB. Green Days\nC. Going GreenD. A Green Color\nPassage Two\nI asked my dad if I had ever made him cry before because I couldn't remember ever seeing him cry. \"There was once,\" he said.\nHe told me that when I was one year old, he put a pen, a piece of paper money and a toy in front of me. He wanted to see which one I would pick. It's a tradition that a lot of Chinese people follow when their kids are one year old. According to this tradition, it shows what the kid will value most when he or she grows up. For example, if the kid takes the pen, it means he or she will be an intelligent person in the future. If the kid takes the money, it means he or she will value money more than others and become rich. If the kid takes the toy, it means he or she will like fun things and play a lot.\nMy father was doing it because he was curious. It was interesting for him to see which one I would pick.\nHe said that I just sat there and stared at the three things. He sat across from me and waited to see the result.\nAccording to him, I moved toward him and he held his breath. Then I pushed everything aside and went right into his arms. Tears came to his eyes. He didn't realize that he was one of the choices.\nAnd that was the first and only time I made him cry.\n41. How many choices did the father prepare?\nA. One.B. Two.\nC. Three.D. Four.\n42. The purpose of the tradition is to predict the kid's ________\nA. future and interestB. age and birthday\nC. dream and jobD. choice and result\n43. According to the tradition, if the kid takes the pen, it means he or she will be ________\nA. richB. smartC. humorousD. successful\n44. Which one did the writer finally pick?\nA. His father.B. The pen.C. The money.D. The toy.\n45. The father felt ________ after the writer went into his arms.\nA. curiousB. nervousC. relaxedD. moved\nV．完成对话（共5小题，每小题2分，计10分）\n根据对话情景，从方框中选择适当的句子补全对话，每句话只能用一次。\nA: Hello, Ken. How was your summer holiday?\nB: Too terrible.\nA: __46__\nB: I had my leg broken, so I had to stay at home.\nA: __47__ Then what did you do at home?\nB: I just did my homework every day. __48__\nA: I went to Qingdao with my parents.\nB: That sounds good. __49__\nA: It was hot but sometimes it was cool.\nB: __50__\nA: Yes, we had great fun.\nA. Did you have fun?B. What about your holiday, Alice?C. What was wrong?D. What was the weather like in Qingdao?E. What a pity!F. How old is Ken?G. How did you went to Qingdao?\nVI．完成句子（共5小题，每小题2分，计10分）\n你和朋友们计划去休闲中心放松一下。请根据下表提示完成句子，每空只填1个单词。\nFloor\nLeisure Centers\n4F\nYoga Clubs (3 clubs)\n3F\nGyms(4 gyms)\n2F\nSwimming Pools (2 pools)\n1F\nGardens (5 gardens)\n51. If you want to find a gym, go to the ________ floor.\n52. There are ________ swimming pools for you to swim in.\n53. You can go to these leisure centers in your ________ time for enjoyment and relaxation.\n54. For a peaceful walk, you can visit the ________ floor.\n55. If you are on the fourth floor, you may do some ________",
+  "questions": [
+    {
+      "label": "1",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "th[a]nk"
+        },
+        {
+          "key": "B",
+          "text": "j[a]cket"
+        },
+        {
+          "key": "C",
+          "text": "m[a]p"
+        },
+        {
+          "key": "D",
+          "text": "n[a]me"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "I 语音题",
+      "groupId": "",
+      "blankLabel": "1",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。thank、jacket、map中画线a都读/æ/，name中a读/eɪ/。name的a在常见的a加辅音加不发音e的结构中读字母名称音。只比较题目画线的a，不把thank中的th或其他音素纳入比较。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "2",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "mo[th]er"
+        },
+        {
+          "key": "B",
+          "text": "[th]eir"
+        },
+        {
+          "key": "C",
+          "text": "[th]ing"
+        },
+        {
+          "key": "D",
+          "text": "[th]ese"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "I 语音题",
+      "groupId": "",
+      "blankLabel": "2",
+      "context": [],
+      "answer": "C",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选C。mother、their、these中的th读浊辅音/ð/，thing中的th读清辅音/θ/。两种音都可用舌尖靠近上下齿发出，区别在于/ð/发音时声带振动，/θ/不振动。本题比较th整体，不能把两个字母分开读。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "3",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "h[ea]t"
+        },
+        {
+          "key": "B",
+          "text": "d[ea]l"
+        },
+        {
+          "key": "C",
+          "text": "p[ea]ce"
+        },
+        {
+          "key": "D",
+          "text": "gr[ea]t"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "I 语音题",
+      "groupId": "",
+      "blankLabel": "3",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。heat、deal、peace中的ea读/iː/，great中的ea读/eɪ/。相同字母组合在不同单词中可以有不同读音，great与其他三项不同，不能仅根据拼写都含ea就认为发音相同。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "4",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "gl[o]ve"
+        },
+        {
+          "key": "B",
+          "text": "p[o]st"
+        },
+        {
+          "key": "C",
+          "text": "l[o]vely"
+        },
+        {
+          "key": "D",
+          "text": "h[o]ney"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "I 语音题",
+      "groupId": "",
+      "blankLabel": "4",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。glove、lovely、honey中的画线o都读/ʌ/，post中的o在常见英式读音中为/əʊ/，美式常为/oʊ/，两种口音都与另三项不同。lovely的重读音在首音节，比较的是其中的o。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "5",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "com[b]"
+        },
+        {
+          "key": "B",
+          "text": "[b]ed"
+        },
+        {
+          "key": "C",
+          "text": "[b]read"
+        },
+        {
+          "key": "D",
+          "text": "[b]reak"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "I 语音题",
+      "groupId": "",
+      "blankLabel": "5",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。comb词尾的b不发音，常见读音为/kəʊm/或/koʊm/。bed、bread、break词首的b都发/b/。本题画线的是b，不是bread、break中的ea，因此应依据b是否发音判断。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "6",
+      "stem": "There is ____ box in the room. ____ box is heavy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "the; A"
+        },
+        {
+          "key": "B",
+          "text": "a; A"
+        },
+        {
+          "key": "C",
+          "text": "the; The"
+        },
+        {
+          "key": "D",
+          "text": "a; The"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "6",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。第一次介绍房间里有一个箱子，box是以辅音音素开头的单数可数名词，用a box。第二句再次提到同一个箱子，表示特指，用The box。首次泛指与再次特指分别对应a、the，不能两处都用a。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "7",
+      "stem": "— How often do you visit ____ grandparents?\n— Every day.",
+      "options": [
+        {
+          "key": "A",
+          "text": "your"
+        },
+        {
+          "key": "B",
+          "text": "you"
+        },
+        {
+          "key": "C",
+          "text": "yours"
+        },
+        {
+          "key": "D",
+          "text": "yourself"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "7",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。grandparents前要用物主限定词your，表示你的祖父母。you是人称代词主格或宾格，yours通常独立表示你的某物，yourself是反身代词，都不能直接限定这里的grandparents。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "8",
+      "stem": "The writer will ____ to join our party.",
+      "options": [
+        {
+          "key": "A",
+          "text": "be inviting"
+        },
+        {
+          "key": "B",
+          "text": "be invited"
+        },
+        {
+          "key": "C",
+          "text": "having invited"
+        },
+        {
+          "key": "D",
+          "text": "invite"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "8",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。writer是被邀请参加聚会的人，使用将来时被动will be invited，结构为will + be + 过去分词。be inviting表示主动正在邀请，having invited不能直接接在will后构成谓语，invite原形则会把作者变成主动邀请者，且缺少所邀请的对象。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "9",
+      "stem": "____ weekends, most students go to gym with their friends.",
+      "options": [
+        {
+          "key": "A",
+          "text": "On"
+        },
+        {
+          "key": "B",
+          "text": "In"
+        },
+        {
+          "key": "C",
+          "text": "From"
+        },
+        {
+          "key": "D",
+          "text": "For"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "9",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。on weekends是周末的常见表达，表示每逢周末，符合most students日常去健身房的习惯。英式也常用at weekends，但本题未提供at。in、from、for均不构成这里所需的周末时间短语。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "10",
+      "stem": "I hope to get good ____ this term.",
+      "options": [
+        {
+          "key": "A",
+          "text": "parks"
+        },
+        {
+          "key": "B",
+          "text": "grades"
+        },
+        {
+          "key": "C",
+          "text": "stages"
+        },
+        {
+          "key": "D",
+          "text": "brands"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "10",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。get good grades表示取得好成绩，符合this term所指的学期学习目标。parks是公园，stages是阶段或舞台，brands是品牌，都不适合作为这里希望获得的学习成果。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "11",
+      "stem": "____ fine day! Let's go climbing together.",
+      "options": [
+        {
+          "key": "A",
+          "text": "What a"
+        },
+        {
+          "key": "B",
+          "text": "How"
+        },
+        {
+          "key": "C",
+          "text": "What an"
+        },
+        {
+          "key": "D",
+          "text": "How a"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "11",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。fine day的中心词day是可数单数，感叹句应为What a fine day。fine以辅音音素/f/开头，冠词用a。How感叹形容词时应另写How fine the day is，不能直接套进本题已有词序。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "12",
+      "stem": "I'm not strong enough, ____ I should have healthy eating habits.",
+      "options": [
+        {
+          "key": "A",
+          "text": "but"
+        },
+        {
+          "key": "B",
+          "text": "or"
+        },
+        {
+          "key": "C",
+          "text": "so"
+        },
+        {
+          "key": "D",
+          "text": "for"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "12",
+      "context": [],
+      "answer": "C",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选C。前半句说身体不够强壮，后半句提出因此应该养成健康饮食习惯，是前因后果关系，用so。but表示转折，or表示选择或否则，for常补充原因，均不如此处表示结果的so贴切。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "13",
+      "stem": "Most of the students in this class get the good habit of ____ new words in dictionaries.",
+      "options": [
+        {
+          "key": "A",
+          "text": "looking for"
+        },
+        {
+          "key": "B",
+          "text": "looking up"
+        },
+        {
+          "key": "C",
+          "text": "looking out"
+        },
+        {
+          "key": "D",
+          "text": "looking after"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "13",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。look up new words in dictionaries表示在词典里查生词。look for是寻找，强调寻找对象，look out是当心，look after是照顾。dictionaries提供查阅工具，直接支持look up这一搭配。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "14",
+      "stem": "I think I'm too fat, because I ____ exercise.",
+      "options": [
+        {
+          "key": "A",
+          "text": "hardly"
+        },
+        {
+          "key": "B",
+          "text": "usually"
+        },
+        {
+          "key": "C",
+          "text": "often"
+        },
+        {
+          "key": "D",
+          "text": "always"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "14",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。hardly表示几乎不，说明几乎不锻炼，是觉得自己太胖的原因。usually、often、always分别表示通常、经常、总是，都表示较高锻炼频率。hardly与hard含义不同，不能理解成努力锻炼。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "15",
+      "stem": "Those ____ are singing are all my classmates.",
+      "options": [
+        {
+          "key": "A",
+          "text": "what"
+        },
+        {
+          "key": "B",
+          "text": "who"
+        },
+        {
+          "key": "C",
+          "text": "whose"
+        },
+        {
+          "key": "D",
+          "text": "which"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "15",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。Those在这里指人，关系代词who引导定语从句，并作are singing的主语，表示那些正在唱歌的人。whose表示所属，后面通常需接名词，which通常指物，what也不接在已有先行词Those后引导这种定语从句。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "16",
+      "stem": "You look so tired today. You ____ have a rest.",
+      "options": [
+        {
+          "key": "A",
+          "text": "shouldn't"
+        },
+        {
+          "key": "B",
+          "text": "should"
+        },
+        {
+          "key": "C",
+          "text": "daren't"
+        },
+        {
+          "key": "D",
+          "text": "dare"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "16",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。根据对方看上去很累提出建议，should have a rest表示应该休息。shouldn't表示不应该，意义相反。dare表示敢，daren't表示不敢，均不表达这里体贴对方的休息建议。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "17",
+      "stem": "Lily doesn't write as ____ as Lucy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "carefully"
+        },
+        {
+          "key": "B",
+          "text": "more carefully"
+        },
+        {
+          "key": "C",
+          "text": "more careful"
+        },
+        {
+          "key": "D",
+          "text": "careful"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "17",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。as … as中间使用形容词或副词原级，write是动词，应用副词carefully修饰。doesn't write as carefully as Lucy表示Lily写得不如Lucy认真。more carefully是比较级，careful是形容词，均不符合本题两项要求。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "18",
+      "stem": "— Would you like ____ to eat?\n— Yes, some bread, please.",
+      "options": [
+        {
+          "key": "A",
+          "text": "something"
+        },
+        {
+          "key": "B",
+          "text": "nothing"
+        },
+        {
+          "key": "C",
+          "text": "everything"
+        },
+        {
+          "key": "D",
+          "text": "anything"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "18",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。Would you like something to eat?用于主动提供食物并期待对方接受，通常用something。to eat后置修饰something，表示可吃的东西。答句要面包支持提供食物的语境，nothing表示没有东西，everything表示所有东西，均不合本句。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "19",
+      "stem": "Many people believe ____ robots can do a lot of things for us.",
+      "options": [
+        {
+          "key": "A",
+          "text": "what"
+        },
+        {
+          "key": "B",
+          "text": "that"
+        },
+        {
+          "key": "C",
+          "text": "where"
+        },
+        {
+          "key": "D",
+          "text": "how"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "19",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。believe后接宾语从句，robots can do a lot of things for us主语、谓语和宾语都完整，只需that引导陈述内容。what须在从句中充当成分，where、how分别表示地点和方式，均不是这里相信某项事实的意思。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "20",
+      "stem": "It is important ____ a balanced diet.",
+      "options": [
+        {
+          "key": "A",
+          "text": "have"
+        },
+        {
+          "key": "B",
+          "text": "to have"
+        },
+        {
+          "key": "C",
+          "text": "having"
+        },
+        {
+          "key": "D",
+          "text": "has"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "20",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。It is important to do sth表示做某事很重要，it是形式主语，to have a balanced diet是真正的主语。have a balanced diet表示保持均衡饮食。不能在这个句型中直接填have、has或仅填having。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "21",
+      "stem": "— Excuse me. Can you tell me the way to the post office?\n— ____",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sorry, I don't know. I'm a stranger here"
+        },
+        {
+          "key": "B",
+          "text": "That's fine. I'll take it"
+        },
+        {
+          "key": "C",
+          "text": "That's all right"
+        },
+        {
+          "key": "D",
+          "text": "I'd like to buy the red skirt"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "21",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。对方在问邮局怎么走，不知道路线时可礼貌说Sorry, I don't know. I'm a stranger here，说明自己不熟悉此地。B是购物中表示买下物品，C多回应道歉或感谢，D是想买红裙子，均没有回应问路。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "22",
+      "stem": "The whole family ____ TV now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "watch"
+        },
+        {
+          "key": "B",
+          "text": "are watching"
+        },
+        {
+          "key": "C",
+          "text": "were watching"
+        },
+        {
+          "key": "D",
+          "text": "watches"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "22",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。now说明当前正在看电视，用现在进行时。family在这里着眼于全体家庭成员共同进行的动作，按复数意义用are watching。were watching是过去进行时，watch和watches是一般现在时，不体现正在发生。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "23",
+      "stem": "— ____ is it from your home to the school?\n— About five kilometers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "How far"
+        },
+        {
+          "key": "B",
+          "text": "How often"
+        },
+        {
+          "key": "C",
+          "text": "How long"
+        },
+        {
+          "key": "D",
+          "text": "How much"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "23",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。About five kilometers回答距离，用How far提问。How often问频率，How long问时间长短或长度，How much问数量或价格。from your home to the school明确给出两个地点，进一步说明是在问路程远近。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "24",
+      "stem": "If he ____, we will have a meeting.",
+      "options": [
+        {
+          "key": "A",
+          "text": "comes"
+        },
+        {
+          "key": "B",
+          "text": "come"
+        },
+        {
+          "key": "C",
+          "text": "came"
+        },
+        {
+          "key": "D",
+          "text": "have come"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "24",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。if引导将来条件状语从句时，通常用一般现在时表示将来，主句用will have。he是第三人称单数，从句谓语用comes。不能因主句表将来而忽略从句的主谓一致，came是过去式，have come也与he不一致。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "25",
+      "stem": "Tom likes playing football, ____?",
+      "options": [
+        {
+          "key": "A",
+          "text": "doesn't he"
+        },
+        {
+          "key": "B",
+          "text": "don't he"
+        },
+        {
+          "key": "C",
+          "text": "do he"
+        },
+        {
+          "key": "D",
+          "text": "does he"
+        }
+      ],
+      "questionType": "single_choice",
+      "mode": "choice",
+      "section": "II 单项选择",
+      "groupId": "",
+      "blankLabel": "25",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。陈述部分Tom likes是肯定的一般现在时实义动词结构，附加问句用否定助动词doesn't，主语用he。doesn't he与likes的时态、人称相对应，其他三项或主谓形式不符，或没有按常规反转肯定与否定。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 1
+    },
+    {
+      "label": "26",
+      "stem": "选择填入第26空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "hard"
+        },
+        {
+          "key": "B",
+          "text": "well"
+        },
+        {
+          "key": "C",
+          "text": "badly"
+        },
+        {
+          "key": "D",
+          "text": "terribly"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "26",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。后面说想有强壮身体，需吃得好，well是副词，修饰eat。hard表示努力或困难，badly和terribly均带负面意思，不符合获得强壮身体所需的良好饮食。eat well与前文Food is important相呼应。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "27",
+      "stem": "选择填入第27空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "sport"
+        },
+        {
+          "key": "B",
+          "text": "exercise"
+        },
+        {
+          "key": "C",
+          "text": "power"
+        },
+        {
+          "key": "D",
+          "text": "knowledge"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "27",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。后一句立即说明We begin to get knowledge，给出头脑所需食粮是知识。sport、exercise表示体育活动，power表示力量或权力，都不如knowledge对应这一承上启下的信息。这里把知识比喻为精神食粮。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "28",
+      "stem": "选择填入第28空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "in"
+        },
+        {
+          "key": "B",
+          "text": "with"
+        },
+        {
+          "key": "C",
+          "text": "of"
+        },
+        {
+          "key": "D",
+          "text": "about"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "28",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。be interested in sth表示对某事感兴趣，in是固定搭配中的介词。everything around them说明孩子们感兴趣的对象。with、of、about都不能替代这里interested后所需的in。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "29",
+      "stem": "选择填入第29空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "play"
+        },
+        {
+          "key": "B",
+          "text": "learn"
+        },
+        {
+          "key": "C",
+          "text": "forget"
+        },
+        {
+          "key": "D",
+          "text": "reject"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "29",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。前文讨论获取知识，孩子通过看和听学到东西，learn something与主题一致。play是玩，forget是忘记，reject是拒绝，后三项都不能解释观察和倾听如何带来知识。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "30",
+      "stem": "选择填入第30空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "watch"
+        },
+        {
+          "key": "B",
+          "text": "watching"
+        },
+        {
+          "key": "C",
+          "text": "watches"
+        },
+        {
+          "key": "D",
+          "text": "watched"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "30",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。空前已有are，且与后面的listening并列，应为are watching and listening，现在进行时由be加-ing构成。watch、watches、watched均不能与are组成这里的主动进行结构。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "31",
+      "stem": "选择填入第31空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "lend"
+        },
+        {
+          "key": "B",
+          "text": "find"
+        },
+        {
+          "key": "C",
+          "text": "remember"
+        },
+        {
+          "key": "D",
+          "text": "write"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "31",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。发现新事物后提出问题并寻找答案，find something new符合认识发展的顺序。lend是借出，remember是记住，write是写，都不如发现新内容自然引出后面的发问与求解。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "32",
+      "stem": "选择填入第32空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "way"
+        },
+        {
+          "key": "B",
+          "text": "book"
+        },
+        {
+          "key": "C",
+          "text": "school"
+        },
+        {
+          "key": "D",
+          "text": "time"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "32",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。the best way to get knowledge表示获得知识的最佳方法，后文比较自主学习和直接向别人索取答案，讨论的正是方法。book、school、time分别为书、学校、时间，不能涵盖这一比较主题。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "33",
+      "stem": "选择填入第33空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "If"
+        },
+        {
+          "key": "B",
+          "text": "Unless"
+        },
+        {
+          "key": "C",
+          "text": "Though"
+        },
+        {
+          "key": "D",
+          "text": "Until"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "33",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。If we learn by ourselves给出自主学习这一条件，主句说明这样能获得最多知识。Unless表示除非或如果不，会使条件反转。Though表让步，Until表时间终点，都不符合这里自主学习带来收益的条件关系。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "34",
+      "stem": "选择填入第34空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "finish"
+        },
+        {
+          "key": "B",
+          "text": "understand"
+        },
+        {
+          "key": "C",
+          "text": "help"
+        },
+        {
+          "key": "D",
+          "text": "catch"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "34",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。learn more and understand better表示学得更多、理解得更好，两个动作共同说明追问原因的收获。understand与知识学习主题直接对应。finish、help、catch虽为动词，却不能自然概括这里加深认识的结果。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "35",
+      "stem": "选择填入第35空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "learning"
+        },
+        {
+          "key": "B",
+          "text": "to learn"
+        },
+        {
+          "key": "C",
+          "text": "learned"
+        },
+        {
+          "key": "D",
+          "text": "learn"
+        }
+      ],
+      "questionType": "cloze",
+      "mode": "choice",
+      "section": "III 完形填空",
+      "groupId": "cloze",
+      "blankLabel": "35",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。never too old to learn是活到老学到老的常见表达，too + 形容词 + to do用于程度结构，加never后表示永远不会老到不能学习。to learn应使用带to的不定式，不能填learning、learned或裸用learn。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 3
+    },
+    {
+      "label": "36",
+      "stem": "How many green days does the writer's school have every month?",
+      "options": [
+        {
+          "key": "A",
+          "text": "One."
+        },
+        {
+          "key": "B",
+          "text": "Two."
+        },
+        {
+          "key": "C",
+          "text": "Three."
+        },
+        {
+          "key": "D",
+          "text": "Four."
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-1",
+      "blankLabel": "36",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。第三段直接写We have two green days every month，明确每月有两个绿色日。不要把后面的three Green Clubs这个社团数量当成绿色日次数。题目问How many green days，须匹配活动名称和时间范围。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "37",
+      "stem": "Students go to streets to do some cleaning ____",
+      "options": [
+        {
+          "key": "A",
+          "text": "on green days"
+        },
+        {
+          "key": "B",
+          "text": "at Green Clubs"
+        },
+        {
+          "key": "C",
+          "text": "on Tree-planting Day"
+        },
+        {
+          "key": "D",
+          "text": "on Clean-up Day"
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-1",
+      "blankLabel": "37",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。文中说每月有Clean-up Day，并接On that day, students go to streets to pick up rubbish，说明上街清洁发生在清洁日。green days主要强调不用汽车，Tree-planting Day是春季种树，Green Clubs则负责照料树木。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "38",
+      "stem": "What does the underlined phrase \"look after\" mean in Chinese?",
+      "options": [
+        {
+          "key": "A",
+          "text": "照料"
+        },
+        {
+          "key": "B",
+          "text": "观看"
+        },
+        {
+          "key": "C",
+          "text": "喜爱"
+        },
+        {
+          "key": "D",
+          "text": "种植"
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-1",
+      "blankLabel": "38",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。look after后举例watering and fertilizing，即浇水和施肥，可推断意为照料。观看、喜爱、种植都不能完整涵盖这些后续养护行为。本题须结合例子理解短语，不把look单独译为看。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "39",
+      "stem": "What can't we do for a green life?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do some cleaning on the street."
+        },
+        {
+          "key": "B",
+          "text": "Go to school on foot."
+        },
+        {
+          "key": "C",
+          "text": "Plant trees on hills."
+        },
+        {
+          "key": "D",
+          "text": "Go to school by car."
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-1",
+      "blankLabel": "39",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。文中绿色日要求师生不乘汽车上学，所以四项中开车上学不符合本文倡导的绿色生活。上街清洁、步行上学、在山上种树都与减污或环保行动相符。题目含can't，需反向选择不应做的行为。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "40",
+      "stem": "What is the best title for the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Our Love for School"
+        },
+        {
+          "key": "B",
+          "text": "Green Days"
+        },
+        {
+          "key": "C",
+          "text": "Going Green"
+        },
+        {
+          "key": "D",
+          "text": "A Green Color"
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-1",
+      "blankLabel": "40",
+      "context": [],
+      "answer": "C",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选C。全文既介绍校园有很多树，也介绍绿色日、清洁日、植树和社团养护，结尾号召读者一起go green。Going Green能概括这些实践及号召。Green Days只覆盖其中一项，A的爱校和D的颜色都过于片面。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "41",
+      "stem": "How many choices did the father prepare?",
+      "options": [
+        {
+          "key": "A",
+          "text": "One."
+        },
+        {
+          "key": "B",
+          "text": "Two."
+        },
+        {
+          "key": "C",
+          "text": "Three."
+        },
+        {
+          "key": "D",
+          "text": "Four."
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-2",
+      "blankLabel": "41",
+      "context": [],
+      "answer": "C",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选C。父亲事先摆出a pen、a piece of paper money、a toy，共三样物品。虽然孩子后来选择了父亲，但父亲并未事先把自己计入准备好的选项。题目限定did the father prepare，故不选Four。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "42",
+      "stem": "The purpose of the tradition is to predict the kid's ____",
+      "options": [
+        {
+          "key": "A",
+          "text": "future and interest"
+        },
+        {
+          "key": "B",
+          "text": "age and birthday"
+        },
+        {
+          "key": "C",
+          "text": "dream and job"
+        },
+        {
+          "key": "D",
+          "text": "choice and result"
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-2",
+      "blankLabel": "42",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。文章按抓周传统的说法，说明选择某件物品反映孩子长大后重视什么，并举学习、金钱和玩乐为例，因此future and interest最贴切。题目考查文中传统的含义，不是在验证抓周具有科学预测能力。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "43",
+      "stem": "According to the tradition, if the kid takes the pen, it means he or she will be ____",
+      "options": [
+        {
+          "key": "A",
+          "text": "rich"
+        },
+        {
+          "key": "B",
+          "text": "smart"
+        },
+        {
+          "key": "C",
+          "text": "humorous"
+        },
+        {
+          "key": "D",
+          "text": "successful"
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-2",
+      "blankLabel": "43",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。原文说选钢笔意味着将成为an intelligent person，intelligent与smart都表示聪明。rich对应选择纸币，humorous是幽默，successful是成功，后二者也不是文中对选笔的直接解释。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "44",
+      "stem": "Which one did the writer finally pick?",
+      "options": [
+        {
+          "key": "A",
+          "text": "His father."
+        },
+        {
+          "key": "B",
+          "text": "The pen."
+        },
+        {
+          "key": "C",
+          "text": "The money."
+        },
+        {
+          "key": "D",
+          "text": "The toy."
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-2",
+      "blankLabel": "44",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。最后一段动作链是把物品推到旁边，然后went right into his arms，说明孩子最终选择拥抱父亲。笔、纸币、玩具虽为父亲摆出的选项，却都被孩子推开；题目问最终选择，须读到结尾。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "45",
+      "stem": "The father felt ____ after the writer went into his arms.",
+      "options": [
+        {
+          "key": "A",
+          "text": "curious"
+        },
+        {
+          "key": "B",
+          "text": "nervous"
+        },
+        {
+          "key": "C",
+          "text": "relaxed"
+        },
+        {
+          "key": "D",
+          "text": "moved"
+        }
+      ],
+      "questionType": "reading",
+      "mode": "choice",
+      "section": "IV 阅读理解",
+      "groupId": "reading-2",
+      "blankLabel": "45",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。父亲没有想到自己也是孩子的选择，孩子扑进怀里后他热泪盈眶，表现出感动，moved最符合结果。curious是他开始做试验的好奇心，不能把较早的心情当作拥抱后的情绪；nervous和relaxed也无相应情节支持。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "46",
+      "stem": "选择填入第46空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Did you have fun?"
+        },
+        {
+          "key": "B",
+          "text": "What about your holiday, Alice?"
+        },
+        {
+          "key": "C",
+          "text": "What was wrong?"
+        },
+        {
+          "key": "D",
+          "text": "What was the weather like in Qingdao?"
+        },
+        {
+          "key": "E",
+          "text": "What a pity!"
+        },
+        {
+          "key": "F",
+          "text": "How old is Ken?"
+        },
+        {
+          "key": "G",
+          "text": "How did you went to Qingdao?"
+        }
+      ],
+      "questionType": "matching",
+      "mode": "choice",
+      "section": "V 完成对话",
+      "groupId": "dialogue",
+      "blankLabel": "46",
+      "context": [],
+      "answer": "C",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选C。前句说假期太糟糕，后句解释摔断腿而被迫留在家，因此应追问What was wrong，询问出了什么事。补全对话要把问题与紧随其后的受伤解释对应，不能先问天气或年龄。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "47",
+      "stem": "选择填入第47空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Did you have fun?"
+        },
+        {
+          "key": "B",
+          "text": "What about your holiday, Alice?"
+        },
+        {
+          "key": "C",
+          "text": "What was wrong?"
+        },
+        {
+          "key": "D",
+          "text": "What was the weather like in Qingdao?"
+        },
+        {
+          "key": "E",
+          "text": "What a pity!"
+        },
+        {
+          "key": "F",
+          "text": "How old is Ken?"
+        },
+        {
+          "key": "G",
+          "text": "How did you went to Qingdao?"
+        }
+      ],
+      "questionType": "matching",
+      "mode": "choice",
+      "section": "V 完成对话",
+      "groupId": "dialogue",
+      "blankLabel": "47",
+      "context": [],
+      "answer": "E",
+      "accepted": [
+        "E"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选E。得知朋友摔断腿，What a pity表示遗憾和同情，随后再问在家做了什么，衔接自然。询问年龄、交通等句子不能先回应对方的不幸经历，且其他空有各自明确问答线索。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "48",
+      "stem": "选择填入第48空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Did you have fun?"
+        },
+        {
+          "key": "B",
+          "text": "What about your holiday, Alice?"
+        },
+        {
+          "key": "C",
+          "text": "What was wrong?"
+        },
+        {
+          "key": "D",
+          "text": "What was the weather like in Qingdao?"
+        },
+        {
+          "key": "E",
+          "text": "What a pity!"
+        },
+        {
+          "key": "F",
+          "text": "How old is Ken?"
+        },
+        {
+          "key": "G",
+          "text": "How did you went to Qingdao?"
+        }
+      ],
+      "questionType": "matching",
+      "mode": "choice",
+      "section": "V 完成对话",
+      "groupId": "dialogue",
+      "blankLabel": "48",
+      "context": [],
+      "answer": "B",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选B。Ken说完自己每天做作业，接着把话题转给Alice，What about your holiday, Alice正好引出对方去青岛的回答。题目中Alice是被问的假期主人，不能误把后一句理解为仍在介绍Ken的经历。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "49",
+      "stem": "选择填入第49空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Did you have fun?"
+        },
+        {
+          "key": "B",
+          "text": "What about your holiday, Alice?"
+        },
+        {
+          "key": "C",
+          "text": "What was wrong?"
+        },
+        {
+          "key": "D",
+          "text": "What was the weather like in Qingdao?"
+        },
+        {
+          "key": "E",
+          "text": "What a pity!"
+        },
+        {
+          "key": "F",
+          "text": "How old is Ken?"
+        },
+        {
+          "key": "G",
+          "text": "How did you went to Qingdao?"
+        }
+      ],
+      "questionType": "matching",
+      "mode": "choice",
+      "section": "V 完成对话",
+      "groupId": "dialogue",
+      "blankLabel": "49",
+      "context": [],
+      "answer": "D",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选D。后句It was hot but sometimes it was cool介绍天气，须问What was the weather like in Qingdao。That sounds good已经回应旅行本身，此处自然继续询问旅行地的天气，不能用问交通方式的G替换。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "50",
+      "stem": "选择填入第50空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Did you have fun?"
+        },
+        {
+          "key": "B",
+          "text": "What about your holiday, Alice?"
+        },
+        {
+          "key": "C",
+          "text": "What was wrong?"
+        },
+        {
+          "key": "D",
+          "text": "What was the weather like in Qingdao?"
+        },
+        {
+          "key": "E",
+          "text": "What a pity!"
+        },
+        {
+          "key": "F",
+          "text": "How old is Ken?"
+        },
+        {
+          "key": "G",
+          "text": "How did you went to Qingdao?"
+        }
+      ],
+      "questionType": "matching",
+      "mode": "choice",
+      "section": "V 完成对话",
+      "groupId": "dialogue",
+      "blankLabel": "50",
+      "context": [],
+      "answer": "A",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "选A。答句Yes, we had great fun直接肯定玩得开心，因此应问Did you have fun。D问天气，不能用Yes回答天气状况，B问假期如何也不是这里需要的一般疑问句。great fun与have fun构成词义呼应。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "51",
+      "stem": "根据休闲中心表格填入一个单词。\nFloor | Leisure Centers\n4F | Yoga Clubs (3 clubs)\n3F | Gyms (4 gyms)\n2F | Swimming Pools (2 pools)\n1F | Gardens (5 gardens)\n\nIf you want to find a gym, go to the ____ floor.",
+      "options": [],
+      "questionType": "short_answer",
+      "mode": "input",
+      "section": "VI 完成句子",
+      "groupId": "leisure-table",
+      "blankLabel": "51",
+      "context": [],
+      "answer": "third",
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "填third。表格把Gyms安排在3F，即三楼，the后且修饰floor时要用序数词third。three只表示数量，不能直接替代这里表达楼层顺序的third。题目每空一词，不必再写3F或重复floor。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "52",
+      "stem": "根据休闲中心表格填入一个单词。\nFloor | Leisure Centers\n4F | Yoga Clubs (3 clubs)\n3F | Gyms (4 gyms)\n2F | Swimming Pools (2 pools)\n1F | Gardens (5 gardens)\n\nThere are ____ swimming pools for you to swim in.",
+      "options": [],
+      "questionType": "short_answer",
+      "mode": "input",
+      "section": "VI 完成句子",
+      "groupId": "leisure-table",
+      "blankLabel": "52",
+      "context": [],
+      "answer": "two",
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "填two。表格Swimming Pools一栏标明2 pools，句中There are后要表达游泳池数量，用基数词two。second表示第二，不回答有几个游泳池。结合表格的数量标记作答，而非把2F的楼层直接当作唯一判断依据。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "53",
+      "stem": "根据休闲中心表格填入一个单词。\nFloor | Leisure Centers\n4F | Yoga Clubs (3 clubs)\n3F | Gyms (4 gyms)\n2F | Swimming Pools (2 pools)\n1F | Gardens (5 gardens)\n\nYou can go to these leisure centers in your ____ time for enjoyment and relaxation.",
+      "options": [],
+      "questionType": "short_answer",
+      "mode": "input",
+      "section": "VI 完成句子",
+      "groupId": "leisure-table",
+      "blankLabel": "53",
+      "context": [],
+      "answer": "free / spare / leisure",
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "可填free、spare或leisure。in one's free time、in one's spare time和in one's leisure time均可表示在空闲时间，符合for enjoyment and relaxation所说的娱乐放松目的。题目是开放的一词填空，三种常用表达都可准确补全句意。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "54",
+      "stem": "根据休闲中心表格填入一个单词。\nFloor | Leisure Centers\n4F | Yoga Clubs (3 clubs)\n3F | Gyms (4 gyms)\n2F | Swimming Pools (2 pools)\n1F | Gardens (5 gardens)\n\nFor a peaceful walk, you can visit the ____ floor.",
+      "options": [],
+      "questionType": "short_answer",
+      "mode": "input",
+      "section": "VI 完成句子",
+      "groupId": "leisure-table",
+      "blankLabel": "54",
+      "context": [],
+      "answer": "first",
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "填first。想安静散步对应Gardens，表格将花园安排在1F，即一楼。the后修饰floor应用序数词first，不能写数量词one。先定位活动对应设施，再从该行读取楼层，避免误取5 gardens这个数量。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    },
+    {
+      "label": "55",
+      "stem": "根据休闲中心表格填入一个单词。\nFloor | Leisure Centers\n4F | Yoga Clubs (3 clubs)\n3F | Gyms (4 gyms)\n2F | Swimming Pools (2 pools)\n1F | Gardens (5 gardens)\n\nIf you are on the fourth floor, you may do some ____",
+      "options": [],
+      "questionType": "short_answer",
+      "mode": "input",
+      "section": "VI 完成句子",
+      "groupId": "leisure-table",
+      "blankLabel": "55",
+      "context": [],
+      "answer": "yoga",
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "reason": "填yoga。表格4F对应Yoga Clubs，do yoga表示做瑜伽。clubs为场所名称，句中do some后需要活动本身的名称。yoga在此通常为不可数活动名词，每空一词直接填yoga即可。",
+      "examNote": "",
+      "enrichment": [],
+      "score": 2
+    }
+  ],
+  "totalScore": 100
+}

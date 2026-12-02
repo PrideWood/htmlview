@@ -1,6 +1,6 @@
 {
-  "lessons": 183,
-  "questions": 2887,
+  "lessons": 184,
+  "questions": 2942,
   "issues": [],
   "reviewed": [
     {
@@ -13061,6 +13061,281 @@
     {
       "lessonId": "builtin-25-class-english-monthly-exam",
       "label": "42",
+      "classification": "无需填空横线的非选择题"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "1",
+      "classification": "完整语音辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "2",
+      "classification": "完整语音辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "3",
+      "classification": "完整语音辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "4",
+      "classification": "完整语音辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "5",
+      "classification": "完整语音辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "6",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "7",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "8",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "9",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "10",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "11",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "12",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "13",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "14",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "15",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "16",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "17",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "18",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "19",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "20",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "21",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "22",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "23",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "24",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "25",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "26",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "27",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "28",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "29",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "30",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "31",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "32",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "33",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "34",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "35",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "36",
+      "classification": "完整问句或词义辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "37",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "38",
+      "classification": "完整问句或词义辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "39",
+      "classification": "完整问句或词义辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "40",
+      "classification": "完整问句或词义辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "41",
+      "classification": "完整问句或词义辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "42",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "43",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "44",
+      "classification": "完整问句或词义辨析指令"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "45",
+      "classification": "题干含可显示填空横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "46",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "47",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "48",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "49",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "50",
+      "classification": "空号对应共享篇章中的横线"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "51",
+      "classification": "无需填空横线的非选择题"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "52",
+      "classification": "无需填空横线的非选择题"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "53",
+      "classification": "无需填空横线的非选择题"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "54",
+      "classification": "无需填空横线的非选择题"
+    },
+    {
+      "lessonId": "builtin-24-class-english-monthly-exam",
+      "label": "55",
       "classification": "无需填空横线的非选择题"
     },
     {
