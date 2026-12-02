@@ -29,7 +29,7 @@ test('内置原图及副本保留可读取的静态资源地址，不进入上�
 test('选择题必须为一个有效字母，重复题号不通过',()=>{assert.throws(()=>validateLesson({...lesson,questions:[{...lesson.questions[0],answer:'A或B'}]}),/答案必须/);assert.throws(()=>validateLesson({...lesson,questions:[lesson.questions[0],lesson.questions[0]]}),/重复/);});
 test('模型的不确定答案不计分且不自动完成老师校对',()=>{const d=validateLesson({...lesson,questions:[{...lesson.questions[0],reviewStatus:'needs_review',answer:''}]},{fromModel:true});assert.equal(d.questions[0].invalid,true);assert.deepEqual(d.questions[0].accepted,[]);assert.equal(d.questions[0].reviewed,false);});
 test('支持代码围栏JSON，不接受损坏的JSON',()=>{assert.equal(parseModelJSON('```json\n{"title":"a"}\n```').title,'a');assert.throws(()=>parseModelJSON('{"title":'),/完整有效/);});
-test('原51份1570项全部保留，内置题库不可直接覆盖',async()=>{const r=await call('/lessons');assert.equal(r.status,200);const built=r.data.lessons.filter(d=>d.sourceType==='builtin');assert.equal(built.length,184);assert.equal(built.reduce((s,d)=>s+d.count,0),2942);const original=built.filter(d=>!d.id.startsWith('builtin-danzhao2025-')&&!d.id.startsWith('builtin-selected-papers-')&&d.id!=='builtin-25-class-english-monthly-exam'&&d.id!=='builtin-24-class-english-monthly-exam'&&d.id!=='builtin-nonfinite-supplement'&&d.id!=='builtin-agreement-supplement'&&d.id!=='builtin-sentence-types-supplement'&&d.id!=='builtin-complex-sentences-supplement');assert.equal(original.length,51);assert.equal(original.reduce((s,d)=>s+d.count,0),1570);const update=await call('/lessons/'+built[0].id,'PUT',{version:1,lesson});assert.equal(update.status,400);});
+test('原51份1570项全部保留，内置题库不可直接覆盖',async()=>{const r=await call('/lessons');assert.equal(r.status,200);const built=r.data.lessons.filter(d=>d.sourceType==='builtin');assert.equal(built.length,185);assert.equal(built.reduce((s,d)=>s+d.count,0),2992);const original=built.filter(d=>!d.id.startsWith('builtin-danzhao2025-')&&!d.id.startsWith('builtin-selected-papers-')&&d.id!=='builtin-25-class-english-monthly-exam'&&d.id!=='builtin-24-class-english-monthly-exam'&&d.id!=='builtin-mock2027-first-b'&&d.id!=='builtin-nonfinite-supplement'&&d.id!=='builtin-agreement-supplement'&&d.id!=='builtin-sentence-types-supplement'&&d.id!=='builtin-complex-sentences-supplement');assert.equal(original.length,51);assert.equal(original.reduce((s,d)=>s+d.count,0),1570);const update=await call('/lessons/'+built[0].id,'PUT',{version:1,lesson});assert.equal(update.status,400);});
 test('非谓语动词同步练习可从内置题库读取，歧义题不计分',async()=>{
  const response=await call('/lessons/builtin-nonfinite-supplement');
  assert.equal(response.status,200);
@@ -130,6 +130,40 @@ test('2024级月考完整读取55题，语音画线、共享全文、七项对�
  for(const q of prepared.questions){assert.ok(q.reason.trim(),q.label);assert.equal(q.invalid,false,q.label);}
  const previous=await call('/lessons/builtin-25-class-english-monthly-exam');
  assert.equal(previous.data.lesson.questions.length,42);
+});
+test('2027届乙卷按印刷题独立判答，跨页篇章完整，多解题不计分',async()=>{
+ const response=await call('/lessons/builtin-mock2027-first-b');
+ assert.equal(response.status,200);
+ const doc=validateLesson(response.data.lesson);
+ assert.equal(doc.title,'2027届第一次模拟联考英语（乙卷）');
+ assert.equal(doc.questions.length,50);
+ assert.deepEqual(doc.questions.map(q=>q.label),Array.from({length:50},(_,i)=>String(i+1)));
+ assert.equal(doc.questions.reduce((sum,q)=>sum+q.score,0),100);
+ const q=n=>doc.questions[n-1];
+ for(const [number,answer] of [[4,'A'],[7,'C'],[11,'D'],[18,'A'],[21,'B'],[22,'C'],[23,'A'],[26,'D'],[30,'D'],[33,'B'],[39,'C']])assert.equal(q(number).answer,answer,String(number));
+ assert.deepEqual(doc.questions.filter(q=>q.invalid).map(q=>q.label),['27']);
+ assert.deepEqual(q(27).accepted,[]);
+ assert.match(q(27).reason,/not as good as.*not so good as/);
+ for(let n=21;n<=30;n++){
+  const text=q(n).context.map(b=>b.text).join(' ');
+  assert.ok(text.includes('____('+n+')'));
+  assert.ok(text.includes('from now on'));
+ }
+ assert.ok(q(31).context.at(-1).text.includes("Don't keep your worries"));
+ assert.ok(q(40).context.at(-1).text.includes('bright future'));
+ assert.deepEqual(doc.questions.slice(40,45).map(q=>q.answer),['A','B','D','C','F']);
+ for(let n=41;n<=45;n++){
+  assert.equal(q(n).options.length,7);
+  assert.ok(q(n).context.some(b=>b.text.includes('____('+n+')')));
+ }
+ assert.deepEqual(doc.questions.slice(45).map(q=>q.answer),["didn't go",'Who broke','have been','how to','what is']);
+ for(let n=46;n<=50;n++){
+  assert.equal(q(n).mode,'input');
+  assert.equal(q(n).options.length,0);
+  assert.equal((q(n).stem.match(/_+/g)||[]).length,2);
+ }
+ assert.match(q(47).stem,/画线部分 Li Lei/);
+ for(const item of doc.questions)assert.ok(item.reason.trim(),item.label);
 });
 test('错误文件类型及跨站写入被拒绝',async()=>{const x=await call('/imports','POST',{images:[{dataUrl:'data:text/html;base64,PHNjcmlwdD4='}]});assert.equal(x.status,400);const r=await fetch(base+'/api/import-json',{method:'POST',headers:{Origin:'https://evil.example','Content-Type':'application/json'},body:JSON.stringify({lesson})});assert.equal(r.status,403);});
 test('上传→真实协议请求到本地mock→校对→保存课堂→重新读取',async()=>{

@@ -2,6 +2,7 @@ import {access} from 'node:fs/promises';
 await access(new URL('../public/index.html',import.meta.url));
 await access(new URL('../seed/lessons.json',import.meta.url));
 await access(new URL('../seed/english-monthly-exam-2024.json',import.meta.url));
+await access(new URL('../seed/mock2027-first-b.json',import.meta.url));
 await access(new URL('../lib/doc-worker.mjs',import.meta.url));
 console.log('Static frontend and server function are ready.');
 

@@ -1,0 +1,2308 @@
+{
+  "id": "builtin-mock2027-first-b",
+  "title": "2027届第一次模拟联考英语（乙卷）",
+  "topic": "模拟试题",
+  "source": "2027届高职院校分类考试招生文化素质测试复习备考第一次模拟联考（乙卷）·英语（用户提供的三张试卷照片）",
+  "sourceType": "builtin",
+  "status": "ready",
+  "version": 1,
+  "createdAt": "2026-12-02T00:00:00.000Z",
+  "updatedAt": "2026-12-02T00:00:00.000Z",
+  "home": "/",
+  "questionOrder": "number",
+  "totalScore": 100,
+  "notes": [
+    "按印刷试卷第1—6页整理，共50题，满分100分。",
+    "参考答案与解析依据题干、选项和篇章逐题编写，非官方答案。",
+    "第27题A、B都能构成正确的否定比较结构，保留参考写法并暂不计分。",
+    "第47题画线部分为Li Lei，第46—50题均按每空一词保留两个空。"
+  ],
+  "reference": [],
+  "images": [],
+  "documents": [],
+  "ocrText": "",
+  "materials": [
+    {
+      "id": "cloze",
+      "title": "职业技能展览",
+      "context": [
+        {
+          "type": "p",
+          "text": "Last week, our class went to visit a vocational skills exhibition at the city museum. When we ____(21) there, we saw many amazing works made by students from different vocational schools. There ____(22) beautiful clothes designed by fashion design students, and wonderful cakes made by cooking students. The most ____(23) part was a robot show. A group of students from a technical school showed us ____(24) they made a smart robot that could clean rooms and carry things. Our guide told us that these students spent over six months ____(25) the robot and failed many times, but they ____(26) gave up. I was deeply moved. Before that, I thought vocational education was not ____(27) good as regular high school education. But after this visit, I changed my ____(28). I realized that learning a skill also needs hard work and creativity. As a vocational school student, I feel proud ____(29) what we can do in the future. I have decided ____(30) harder at my major from now on."
+        }
+      ],
+      "questionLabels": [
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "30"
+      ]
+    },
+    {
+      "id": "reading-1",
+      "title": "Passage One · 保持健康",
+      "context": [
+        {
+          "type": "p",
+          "text": "Do you know how to keep healthy? Here is some advice for you."
+        },
+        {
+          "type": "p",
+          "text": "First, you should have good eating habits. Breakfast is the most important meal of a day. You should eat something healthy for breakfast, such as eggs, milk and bread. You'd better not eat too much junk food, like hamburgers and chips. They taste good, but they are bad for your health."
+        },
+        {
+          "type": "p",
+          "text": "Second, doing exercise is necessary. You should take exercise at least three times a week. You can walk, run, swim or play ball games. Exercise can make you strong and help you relax after a long day of study."
+        },
+        {
+          "type": "p",
+          "text": "Third, you should get enough sleep. Many students like to stay up late playing with their phones, but it is a very bad habit. As a teenager, you need at least 8 hours of sleep every night. Going to bed early and getting up early will make you feel energetic during the day."
+        },
+        {
+          "type": "p",
+          "text": "Finally, learn to relax. When you feel stressed, you can listen to music, talk with your friends or read a good book. Don't keep your worries to yourself."
+        }
+      ],
+      "questionLabels": [
+        "31",
+        "32",
+        "33",
+        "34",
+        "35"
+      ]
+    },
+    {
+      "id": "reading-2",
+      "title": "Passage Two · Wang Lin的汽修实践",
+      "context": [
+        {
+          "type": "p",
+          "text": "Wang Lin is a 17-year-old student at a vocational school. He studies car repair. He works very hard at his lessons because he wants to open his own car repair shop in the future."
+        },
+        {
+          "type": "p",
+          "text": "Last summer, Wang Lin found a part-time job at a car repair shop near his home. He worked there from Monday to Friday, eight hours a day. At first, he didn't know much about repairing cars, so the boss, Mr. Zhang, taught him carefully. Wang Lin learned very quickly. After two weeks, he could do some simple work, like changing tires and checking engines. He was not afraid of getting tired or dirty. Mr. Zhang liked him very much and said he was a good worker."
+        },
+        {
+          "type": "p",
+          "text": "During his part-time work, Wang Lin made some money, but that was not the most important thing for him. He said, \"I learned a lot of practical skills that I can't learn from books. This experience will help me a lot when I start my own business.\" When the summer holiday ended, Mr. Zhang invited him to come back on weekends. Wang Lin accepted happily."
+        },
+        {
+          "type": "p",
+          "text": "Now Wang Lin is a top student in his class. His teachers all say he will have a bright future."
+        }
+      ],
+      "questionLabels": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "服装店购物",
+      "context": [
+        {
+          "type": "p",
+          "text": "根据对话情景选择句子补全对话，每个句子只能用一次。"
+        },
+        {
+          "type": "p",
+          "text": "(A girl comes into a clothes shop.)"
+        },
+        {
+          "type": "p",
+          "text": "Shop assistant: Good morning! ____(41)"
+        },
+        {
+          "type": "p",
+          "text": "Girl: Yes, please. I'd like to buy a T-shirt."
+        },
+        {
+          "type": "p",
+          "text": "Shop assistant: ____(42)"
+        },
+        {
+          "type": "p",
+          "text": "Girl: Blue is my favorite color."
+        },
+        {
+          "type": "p",
+          "text": "Shop assistant: How about this one? It's very popular this year."
+        },
+        {
+          "type": "p",
+          "text": "Girl: It looks nice. ____(43)"
+        },
+        {
+          "type": "p",
+          "text": "Shop assistant: Sure! The fitting room is over there."
+        },
+        {
+          "type": "p",
+          "text": "(After a while...)"
+        },
+        {
+          "type": "p",
+          "text": "Shop assistant: You look very pretty in this T-shirt."
+        },
+        {
+          "type": "p",
+          "text": "Girl: Thank you. ____(44)"
+        },
+        {
+          "type": "p",
+          "text": "Shop assistant: It's 89 yuan."
+        },
+        {
+          "type": "p",
+          "text": "Girl: OK, I'll take it. ____(45)"
+        },
+        {
+          "type": "p",
+          "text": "Shop assistant: Thank you. Here is your change."
+        }
+      ],
+      "questionLabels": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "label": "1",
+      "stem": "My brother likes playing ____ basketball, but I like playing ____ piano.",
+      "options": [
+        {
+          "key": "A",
+          "text": "/; the"
+        },
+        {
+          "key": "B",
+          "text": "a; the"
+        },
+        {
+          "key": "C",
+          "text": "the; /"
+        },
+        {
+          "key": "D",
+          "text": "the; a"
+        }
+      ],
+      "answer": "A",
+      "reason": "play basketball表示打篮球，球类运动前通常不加冠词。play the piano表示弹钢琴，乐器名前通常用the，因此两空依次不填、填the，选A。选项中的斜线表示不填冠词。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "1",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        1
+      ]
+    },
+    {
+      "label": "2",
+      "stem": "The dentist told me to brush my ____ twice a day to keep them healthy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "tooth"
+        },
+        {
+          "key": "B",
+          "text": "tooths"
+        },
+        {
+          "key": "C",
+          "text": "teeth"
+        },
+        {
+          "key": "D",
+          "text": "teeths"
+        }
+      ],
+      "answer": "C",
+      "reason": "tooth的复数是不规则形式teeth，刷牙涉及多颗牙齿，后面them也回指复数对象，因此选C。tooth为单数，tooths和teeths都不是本题所需的正确复数，不能重复加-s。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "2",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        1
+      ]
+    },
+    {
+      "label": "3",
+      "stem": "— Which subject do you think is ____, English or math?\n— English, I think. I'm not good at numbers.",
+      "options": [
+        {
+          "key": "A",
+          "text": "difficult"
+        },
+        {
+          "key": "B",
+          "text": "more difficult"
+        },
+        {
+          "key": "C",
+          "text": "most difficult"
+        },
+        {
+          "key": "D",
+          "text": "the most difficult"
+        }
+      ],
+      "answer": "B",
+      "reason": "English or math明确在两门学科之间比较，用比较级more difficult，选B。difficult是多音节形容词，比较级在前面加more。most difficult表示最高级，通常用于三者或以上范围中的比较，不合本题的两者选择。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "3",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        1
+      ]
+    },
+    {
+      "label": "4",
+      "stem": "We usually have a sports meeting ____ autumn every year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "in"
+        },
+        {
+          "key": "B",
+          "text": "on"
+        },
+        {
+          "key": "C",
+          "text": "at"
+        },
+        {
+          "key": "D",
+          "text": "for"
+        }
+      ],
+      "answer": "A",
+      "reason": "autumn表示秋季，季节前通常用介词in，in autumn意为在秋天，选A。on用于具体日期或具体某天，at常用于钟点等，for常引出持续时间。本句没有把autumn限定为某一天。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "4",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        1
+      ]
+    },
+    {
+      "label": "5",
+      "stem": "— Is this your pen, Tom?\n— No, it's not ____. It's Mary's.",
+      "options": [
+        {
+          "key": "A",
+          "text": "I"
+        },
+        {
+          "key": "B",
+          "text": "me"
+        },
+        {
+          "key": "C",
+          "text": "my"
+        },
+        {
+          "key": "D",
+          "text": "mine"
+        }
+      ],
+      "answer": "D",
+      "reason": "空后没有名词，用名词性物主代词mine独立表示我的钢笔，相当于my pen，选D。I是主格，me是宾格，my是须接名词的物主限定词，都不能直接表达这里物品的归属。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "5",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        1
+      ]
+    },
+    {
+      "label": "6",
+      "stem": "My father ____ to work by bike every day, because it's good for health.",
+      "options": [
+        {
+          "key": "A",
+          "text": "go"
+        },
+        {
+          "key": "B",
+          "text": "goes"
+        },
+        {
+          "key": "C",
+          "text": "went"
+        },
+        {
+          "key": "D",
+          "text": "will go"
+        }
+      ],
+      "answer": "B",
+      "reason": "every day说明日常习惯，用一般现在时。My father是第三人称单数，go变为goes，选B。went叙述过去，will go表示将来，go原形与本句单数主语不一致。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "6",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        1
+      ]
+    },
+    {
+      "label": "7",
+      "stem": "Listen! Someone ____ in the next room. It must be Li Mei.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sings"
+        },
+        {
+          "key": "B",
+          "text": "sang"
+        },
+        {
+          "key": "C",
+          "text": "is singing"
+        },
+        {
+          "key": "D",
+          "text": "was singing"
+        }
+      ],
+      "answer": "C",
+      "reason": "Listen提示正在听见隔壁唱歌，此刻的动作使用现在进行时。Someone为单数，结构是is singing，选C。sings表通常习惯，sang和was singing都把动作定位到过去，不能准确对应正在听到的声音。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "7",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "8",
+      "stem": "My sister is only five, but she ____ helps her mother do housework.",
+      "options": [
+        {
+          "key": "A",
+          "text": "never"
+        },
+        {
+          "key": "B",
+          "text": "hardly"
+        },
+        {
+          "key": "C",
+          "text": "seldom"
+        },
+        {
+          "key": "D",
+          "text": "always"
+        }
+      ],
+      "answer": "D",
+      "reason": "but提示虽然年纪小，却总会帮妈妈做家务，用always表达积极的反差，选D。never表示从不，hardly表示几乎不，seldom表示很少，都会弱化或消除这里强调懂事爱帮忙的转折意义。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "8",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "9",
+      "stem": "There ____ a class meeting this Friday afternoon.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is going to have"
+        },
+        {
+          "key": "B",
+          "text": "will have"
+        },
+        {
+          "key": "C",
+          "text": "is going to be"
+        },
+        {
+          "key": "D",
+          "text": "was"
+        }
+      ],
+      "answer": "C",
+      "reason": "本句表示这周五下午将有班会，使用There is going to be这一将来存在结构，选C。There be中be须保留，不能写成There will have或There is going to have。was是过去式，也不表达本题的将来安排。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "9",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "10",
+      "stem": "It's important for us ____ English well if we want to find a good job.",
+      "options": [
+        {
+          "key": "A",
+          "text": "to learn"
+        },
+        {
+          "key": "B",
+          "text": "learning"
+        },
+        {
+          "key": "C",
+          "text": "learn"
+        },
+        {
+          "key": "D",
+          "text": "learned"
+        }
+      ],
+      "answer": "A",
+      "reason": "It is important for sb to do sth表示对某人来说做某事很重要。it是形式主语，to learn English well是真正主语，for us说明学英语的人，因此选A。后面的if从句解释重视英语的条件和目的背景。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "10",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "11",
+      "stem": "Have you finished ____ your homework yet? The teacher will check it soon.",
+      "options": [
+        {
+          "key": "A",
+          "text": "do"
+        },
+        {
+          "key": "B",
+          "text": "to do"
+        },
+        {
+          "key": "C",
+          "text": "did"
+        },
+        {
+          "key": "D",
+          "text": "doing"
+        }
+      ],
+      "answer": "D",
+      "reason": "finish后接动名词，finish doing your homework表示做完作业，选D。Have you finished已经构成现在完成时疑问结构，第二个动词仍按finish的搭配用doing，不能改为did或to do。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "11",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "12",
+      "stem": "A new teaching building ____ in our school last year.",
+      "options": [
+        {
+          "key": "A",
+          "text": "built"
+        },
+        {
+          "key": "B",
+          "text": "was built"
+        },
+        {
+          "key": "C",
+          "text": "is built"
+        },
+        {
+          "key": "D",
+          "text": "builds"
+        }
+      ],
+      "answer": "B",
+      "reason": "last year明确指过去，教学楼是被建造的对象，使用一般过去时被动was built，选B。built单独作谓语会成为主动建造，is built时态不合，builds也是现在时主动形式。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "12",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "13",
+      "stem": "You ____ cross the street when the red light is on. It's too dangerous.",
+      "options": [
+        {
+          "key": "A",
+          "text": "needn't"
+        },
+        {
+          "key": "B",
+          "text": "may not"
+        },
+        {
+          "key": "C",
+          "text": "mustn't"
+        },
+        {
+          "key": "D",
+          "text": "couldn't"
+        }
+      ],
+      "answer": "C",
+      "reason": "红灯亮时禁止过街，mustn't表达明确的禁止，选C。needn't表示不必，couldn't常指过去不能，may not可能表示不允许或可能不，但本题道路安全规定与危险警告最直接对应mustn't。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "13",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "14",
+      "stem": "I'll give the book to him ____ he comes back from the library.",
+      "options": [
+        {
+          "key": "A",
+          "text": "since"
+        },
+        {
+          "key": "B",
+          "text": "as soon as"
+        },
+        {
+          "key": "C",
+          "text": "because"
+        },
+        {
+          "key": "D",
+          "text": "though"
+        }
+      ],
+      "answer": "B",
+      "reason": "主句说把书给他，从句给出他从图书馆回来的时间节点。as soon as表示一……就……，选B。since表示自从或因为，because表示原因，though表示让步，都不及B符合约定他一回来就交书的时间关系。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "14",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "15",
+      "stem": "____ he was very tired, he still kept working to finish the task.",
+      "options": [
+        {
+          "key": "A",
+          "text": "If"
+        },
+        {
+          "key": "B",
+          "text": "Because"
+        },
+        {
+          "key": "C",
+          "text": "Although"
+        },
+        {
+          "key": "D",
+          "text": "So"
+        }
+      ],
+      "answer": "C",
+      "reason": "very tired与still kept working形成让步关系，意为虽然很累，仍继续工作，用Although，选C。Because会将疲倦解释成继续工作的原因，If是假设，So是结果，都不合本句的语义衔接。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "15",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "16",
+      "stem": "— Could you tell me ____ tomorrow?\n— At 8:00 in the morning.",
+      "options": [
+        {
+          "key": "A",
+          "text": "when will we start"
+        },
+        {
+          "key": "B",
+          "text": "when we will start"
+        },
+        {
+          "key": "C",
+          "text": "when did we start"
+        },
+        {
+          "key": "D",
+          "text": "when we started"
+        }
+      ],
+      "answer": "B",
+      "reason": "答句给出早上八点，询问出发时间，用when。tell me后的宾语从句使用陈述语序we will start，tomorrow表示将来，故选B。Could you是礼貌请求，不强制从句改过去时，A、C的疑问倒装也不用于此处从句。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "16",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "17",
+      "stem": "About ____ students will take part in the English speech contest next month.",
+      "options": [
+        {
+          "key": "A",
+          "text": "two hundred"
+        },
+        {
+          "key": "B",
+          "text": "two hundreds"
+        },
+        {
+          "key": "C",
+          "text": "two hundred of"
+        },
+        {
+          "key": "D",
+          "text": "hundreds of"
+        }
+      ],
+      "answer": "A",
+      "reason": "本题表示约两百名学生，具体数字two后hundred不加-s，也不接of，选A。hundreds of用于泛指数百，不能直接与这里表示约数的About搭成About hundreds of students来替代具体数量表达。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "17",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "18",
+      "stem": "The old man lives ____ in the countryside, but he never feels ____ because his neighbors often visit him.",
+      "options": [
+        {
+          "key": "A",
+          "text": "alone; lonely"
+        },
+        {
+          "key": "B",
+          "text": "lonely; alone"
+        },
+        {
+          "key": "C",
+          "text": "alone; alone"
+        },
+        {
+          "key": "D",
+          "text": "lonely; lonely"
+        }
+      ],
+      "answer": "A",
+      "reason": "lives后用副词alone表示独自居住，feels后用形容词lonely表示感到孤独，选A。邻居常来看望他，解释了为何虽独居却不孤独。alone描述独处事实，lonely强调内心孤独感，两空须结合词性和语义分别判断。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "18",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "19",
+      "stem": "We should ____ our mothers when they get old. They gave us so much love.",
+      "options": [
+        {
+          "key": "A",
+          "text": "look up"
+        },
+        {
+          "key": "B",
+          "text": "look for"
+        },
+        {
+          "key": "C",
+          "text": "look after"
+        },
+        {
+          "key": "D",
+          "text": "look at"
+        }
+      ],
+      "answer": "C",
+      "reason": "母亲年老后我们应照顾她们，look after意为照顾，选C。look up是查阅或抬头看，look for是寻找，look at是看向，都不如照顾符合回报母爱与关怀年迈家人的语境。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "19",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "20",
+      "stem": "— Would you mind opening the window? It's too hot in here.\n— ____. I'll do it right away.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yes, I mind."
+        },
+        {
+          "key": "B",
+          "text": "Of course not."
+        },
+        {
+          "key": "C",
+          "text": "You'd better not."
+        },
+        {
+          "key": "D",
+          "text": "That's right."
+        }
+      ],
+      "answer": "B",
+      "reason": "I'll do it right away表示马上开窗，说明不介意照办，应答Of course not，选B。Would you mind问是否介意，肯定的Yes, I mind反而表示介意，You'd better not是不建议对方做，That's right也没有直接接受请求。",
+      "section": "I 单项选择",
+      "questionType": "single_choice",
+      "mode": "choice",
+      "score": 1,
+      "groupId": "",
+      "blankLabel": "20",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        2
+      ]
+    },
+    {
+      "label": "21",
+      "stem": "选择填入第21空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "get"
+        },
+        {
+          "key": "B",
+          "text": "got"
+        },
+        {
+          "key": "C",
+          "text": "arrive"
+        },
+        {
+          "key": "D",
+          "text": "reached to"
+        }
+      ],
+      "answer": "B",
+      "reason": "Last week确定过去时间，get there表示到达那里，过去式为got，选B。arrive原形时态不符，get同样缺过去时变化，reach是及物动词，不能写reached to there。there为地点副词，get和arrive在其前也无需再加to。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "21",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "22",
+      "stem": "选择填入第22空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "are"
+        },
+        {
+          "key": "B",
+          "text": "is"
+        },
+        {
+          "key": "C",
+          "text": "were"
+        },
+        {
+          "key": "D",
+          "text": "was"
+        }
+      ],
+      "answer": "C",
+      "reason": "There be的存在主体是beautiful clothes以及后面并列的cakes，均为复数。参观发生在上周，故用过去式were，选C。was虽是过去时却为单数，are和is都是现在时。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "22",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "23",
+      "stem": "选择填入第23空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "exciting"
+        },
+        {
+          "key": "B",
+          "text": "boring"
+        },
+        {
+          "key": "C",
+          "text": "expensive"
+        },
+        {
+          "key": "D",
+          "text": "difficult"
+        }
+      ],
+      "answer": "A",
+      "reason": "后文介绍会清扫房间、搬运物品的机器人，作者又被学生的坚持打动，机器人表演是最令人兴奋的部分，用exciting，选A。expensive是昂贵，文中没有比较费用，boring和difficult也不对应这个积极的展览亮点。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "23",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "24",
+      "stem": "选择填入第24空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "what"
+        },
+        {
+          "key": "B",
+          "text": "how"
+        },
+        {
+          "key": "C",
+          "text": "which"
+        },
+        {
+          "key": "D",
+          "text": "who"
+        }
+      ],
+      "answer": "B",
+      "reason": "showed us后说明学生怎样制作机器人，how引导方式内容，选B。they made a smart robot本身主谓宾齐全，不需要what、which或who再充当宾语，重点是向观众展示制作方法。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "24",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "25",
+      "stem": "选择填入第25空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "build"
+        },
+        {
+          "key": "B",
+          "text": "built"
+        },
+        {
+          "key": "C",
+          "text": "building"
+        },
+        {
+          "key": "D",
+          "text": "to build"
+        }
+      ],
+      "answer": "C",
+      "reason": "spend + 时间 + (in) doing sth表示花时间做某事，in常可省略。over six months是耗费的时间，因此用building the robot，选C。不能把这个结构套成take sb time to do而误用to build。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "25",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "26",
+      "stem": "选择填入第26空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "always"
+        },
+        {
+          "key": "B",
+          "text": "usually"
+        },
+        {
+          "key": "C",
+          "text": "often"
+        },
+        {
+          "key": "D",
+          "text": "never"
+        }
+      ],
+      "answer": "D",
+      "reason": "前半句说失败很多次，but后强调仍坚持，never gave up表示从未放弃，选D。always、usually、often都会表示经常或总是放弃，无法解释作者受到感动以及机器人最终制作成功的结果。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "26",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "27",
+      "stem": "选择填入第27空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "so"
+        },
+        {
+          "key": "B",
+          "text": "as"
+        },
+        {
+          "key": "C",
+          "text": "very"
+        },
+        {
+          "key": "D",
+          "text": "too"
+        }
+      ],
+      "answer": "B",
+      "reason": "A、B均可成立。not as good as与not so good as都表示不如，两者都能比较职业教育与普通高中教育。B是更常见的not as ... as写法，A是有效的not so ... as写法。本题不能据此唯一判分，保留两种用法；very和too都不构成所需的比较结构。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "27",
+      "context": [],
+      "accepted": [],
+      "invalid": true,
+      "ambiguous": false,
+      "reviewed": false,
+      "reviewStatus": "needs_review",
+      "examNote": "so与as都能完成否定同级比较，本题暂不计分。",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "28",
+      "stem": "选择填入第28空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "mind"
+        },
+        {
+          "key": "B",
+          "text": "head"
+        },
+        {
+          "key": "C",
+          "text": "heart"
+        },
+        {
+          "key": "D",
+          "text": "plan"
+        }
+      ],
+      "answer": "A",
+      "reason": "change one's mind表示改变看法。参观前作者低估职业教育，参观后认识到技能学习也需要努力和创造力，正是观点改变，选A。head是头，heart是心，plan是计划，文中改变的是教育观念。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "28",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "29",
+      "stem": "选择填入第29空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "in"
+        },
+        {
+          "key": "B",
+          "text": "at"
+        },
+        {
+          "key": "C",
+          "text": "of"
+        },
+        {
+          "key": "D",
+          "text": "with"
+        }
+      ],
+      "answer": "C",
+      "reason": "feel proud of sth表示为某事感到自豪，of后接what引导的内容，即将来能做出的成绩，选C。proud of是本题固定搭配，不能改为in、at或with来表达同样关系。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "29",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "30",
+      "stem": "选择填入第30空的选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "study"
+        },
+        {
+          "key": "B",
+          "text": "studying"
+        },
+        {
+          "key": "C",
+          "text": "studied"
+        },
+        {
+          "key": "D",
+          "text": "to study"
+        }
+      ],
+      "answer": "D",
+      "reason": "decide to do sth表示决定做某事，have decided后应用to study，选D。现在完成时由have decided表达，后面的动词仍按decide的固定搭配用不定式。harder修饰study，表示今后更努力学习专业。",
+      "section": "II 完形填空",
+      "questionType": "cloze",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "cloze",
+      "blankLabel": "30",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3
+      ]
+    },
+    {
+      "label": "31",
+      "stem": "How many pieces of advice does the writer give us?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Two."
+        },
+        {
+          "key": "B",
+          "text": "Three."
+        },
+        {
+          "key": "C",
+          "text": "Four."
+        },
+        {
+          "key": "D",
+          "text": "Five."
+        }
+      ],
+      "answer": "C",
+      "reason": "文章依次以First、Second、Third、Finally提出饮食、运动、睡眠和放松四方面建议，因此选C。不要只数到Third就漏掉Finally，也不要把每一条中的多个例子分别算成独立建议。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-1",
+      "blankLabel": "31",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "32",
+      "stem": "According to the passage, which of the following is junk food?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Eggs."
+        },
+        {
+          "key": "B",
+          "text": "Milk."
+        },
+        {
+          "key": "C",
+          "text": "Bread."
+        },
+        {
+          "key": "D",
+          "text": "Hamburgers."
+        }
+      ],
+      "answer": "D",
+      "reason": "饮食段用like hamburgers and chips举例说明junk food，Hamburgers直接对应，选D。Eggs、Milk、Bread都被列为健康早餐的例子，不能把同段出现的所有食物混为同一类别。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-1",
+      "blankLabel": "32",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "33",
+      "stem": "How often should we take exercise according to the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Every day."
+        },
+        {
+          "key": "B",
+          "text": "At least three times a week."
+        },
+        {
+          "key": "C",
+          "text": "Once a week."
+        },
+        {
+          "key": "D",
+          "text": "Twice a month."
+        }
+      ],
+      "answer": "B",
+      "reason": "运动段直接写at least three times a week，即每周至少三次，选B。题目问文中建议的频率，须保留at least这一最低次数限定。Every day虽可能是锻炼习惯，却不是文章给出的这项具体频率。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-1",
+      "blankLabel": "33",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "34",
+      "stem": "How long do teenagers need to sleep every night?",
+      "options": [
+        {
+          "key": "A",
+          "text": "At least 6 hours."
+        },
+        {
+          "key": "B",
+          "text": "At least 7 hours."
+        },
+        {
+          "key": "C",
+          "text": "At least 8 hours."
+        },
+        {
+          "key": "D",
+          "text": "At least 10 hours."
+        }
+      ],
+      "answer": "C",
+      "reason": "睡眠段说As a teenager, you need at least 8 hours of sleep every night，明确为每晚至少八小时，选C。at least是至少，不能只比较选项中的数字大小而选十小时，也不能把建议缩短为六或七小时。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-1",
+      "blankLabel": "34",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "35",
+      "stem": "What is the best title for this passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "How to Keep Healthy"
+        },
+        {
+          "key": "B",
+          "text": "How to Eat Well"
+        },
+        {
+          "key": "C",
+          "text": "How to Do Exercise"
+        },
+        {
+          "key": "D",
+          "text": "How to Sleep Well"
+        }
+      ],
+      "answer": "A",
+      "reason": "全文从饮食、运动、睡眠和放松四个方面说明保持健康的方法，A覆盖全部段落。B、C、D分别只概括其中一个方面，无法统摄整篇提出的四项建议。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-1",
+      "blankLabel": "35",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "36",
+      "stem": "What does Wang Lin study at the vocational school?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Car repair."
+        },
+        {
+          "key": "B",
+          "text": "Cooking."
+        },
+        {
+          "key": "C",
+          "text": "Computer science."
+        },
+        {
+          "key": "D",
+          "text": "Fashion design."
+        }
+      ],
+      "answer": "A",
+      "reason": "第一段直接说He studies car repair，所以选A。后文在汽修店换轮胎、检查发动机等经历也与这一专业一致。其他三项是常见专业名称，但文中没有说Wang Lin学习它们。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-2",
+      "blankLabel": "36",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "37",
+      "stem": "Where did Wang Lin work last summer?",
+      "options": [
+        {
+          "key": "A",
+          "text": "At a car factory."
+        },
+        {
+          "key": "B",
+          "text": "At a car repair shop."
+        },
+        {
+          "key": "C",
+          "text": "At a restaurant."
+        },
+        {
+          "key": "D",
+          "text": "At a supermarket."
+        }
+      ],
+      "answer": "B",
+      "reason": "第二段开头说他在家附近的a car repair shop找到兼职，选B。car factory是汽车工厂，与维修店不是同一种场所；餐馆和超市也没有在该工作经历中出现。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-2",
+      "blankLabel": "37",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "38",
+      "stem": "Which of the following is TRUE according to the passage?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Wang Lin worked six days a week last summer."
+        },
+        {
+          "key": "B",
+          "text": "Mr. Zhang didn't like Wang Lin."
+        },
+        {
+          "key": "C",
+          "text": "Wang Lin took the job mainly for money."
+        },
+        {
+          "key": "D",
+          "text": "Wang Lin could change tires after two weeks."
+        }
+      ],
+      "answer": "D",
+      "reason": "第二段After two weeks后举出changing tires等简单工作，因此D正确。Monday to Friday是每周五天，排除A；老板liked him very much，排除B；赚钱并非最重要，排除C。逐项核对人物、时间和动机即可判断。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-2",
+      "blankLabel": "38",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "39",
+      "stem": "The underlined word \"practical\" in Paragraph 3 means \"____\" in Chinese.",
+      "options": [
+        {
+          "key": "A",
+          "text": "理论的"
+        },
+        {
+          "key": "B",
+          "text": "过时的"
+        },
+        {
+          "key": "C",
+          "text": "实用的"
+        },
+        {
+          "key": "D",
+          "text": "困难的"
+        }
+      ],
+      "answer": "C",
+      "reason": "practical修饰在维修店学到、书本中学不到的skills，结合换轮胎、检查发动机及未来创业的用途，可知是实用的，选C。这里强调技能可用于实际工作，与理论的、过时的、困难的意思都不同。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-2",
+      "blankLabel": "39",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "40",
+      "stem": "What can we learn from Wang Lin's story?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Part-time jobs are useless for students."
+        },
+        {
+          "key": "B",
+          "text": "Book knowledge is more important than practice."
+        },
+        {
+          "key": "C",
+          "text": "It's easy to open a car repair shop."
+        },
+        {
+          "key": "D",
+          "text": "Hard work and practical experience lead to success."
+        }
+      ],
+      "answer": "D",
+      "reason": "Wang Lin认真学习、勇于实践，从兼职中获得技能，后来成为优秀学生，故事支持努力与实践经验促进成功，选D。A否定兼职价值，B把书本知识与实践作原文未支持的高低比较，C则忽略创业目标前的学习积累。",
+      "section": "III 阅读理解",
+      "questionType": "reading",
+      "mode": "choice",
+      "score": 3,
+      "groupId": "reading-2",
+      "blankLabel": "40",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "41",
+      "stem": "选择填入第41空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "key": "B",
+          "text": "What color do you like?"
+        },
+        {
+          "key": "C",
+          "text": "How much is it?"
+        },
+        {
+          "key": "D",
+          "text": "Can I try it on?"
+        },
+        {
+          "key": "E",
+          "text": "What size do you wear?"
+        },
+        {
+          "key": "F",
+          "text": "Here is the money."
+        },
+        {
+          "key": "G",
+          "text": "I don't like this color."
+        }
+      ],
+      "answer": "A",
+      "reason": "店员见顾客进店，先问Can I help you表示需要帮忙吗。顾客回答Yes, please并提出想买T恤，恰好接续这一服务用语，选A。询问颜色、尺码和价格都适合后续具体环节，不能代替这里的开场问候。",
+      "section": "IV 完成对话",
+      "questionType": "matching",
+      "mode": "choice",
+      "score": 2,
+      "groupId": "dialogue",
+      "blankLabel": "41",
+      "context": [],
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        5
+      ]
+    },
+    {
+      "label": "42",
+      "stem": "选择填入第42空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "key": "B",
+          "text": "What color do you like?"
+        },
+        {
+          "key": "C",
+          "text": "How much is it?"
+        },
+        {
+          "key": "D",
+          "text": "Can I try it on?"
+        },
+        {
+          "key": "E",
+          "text": "What size do you wear?"
+        },
+        {
+          "key": "F",
+          "text": "Here is the money."
+        },
+        {
+          "key": "G",
+          "text": "I don't like this color."
+        }
+      ],
+      "answer": "B",
+      "reason": "顾客回答Blue is my favorite color，说明前面问的是喜欢什么颜色，因此选B。尺码问题应回答大小号，价格问题应回答金额，二者都不能自然引出blue这一颜色回答。",
+      "section": "IV 完成对话",
+      "questionType": "matching",
+      "mode": "choice",
+      "score": 2,
+      "groupId": "dialogue",
+      "blankLabel": "42",
+      "context": [],
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        5
+      ]
+    },
+    {
+      "label": "43",
+      "stem": "选择填入第43空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "key": "B",
+          "text": "What color do you like?"
+        },
+        {
+          "key": "C",
+          "text": "How much is it?"
+        },
+        {
+          "key": "D",
+          "text": "Can I try it on?"
+        },
+        {
+          "key": "E",
+          "text": "What size do you wear?"
+        },
+        {
+          "key": "F",
+          "text": "Here is the money."
+        },
+        {
+          "key": "G",
+          "text": "I don't like this color."
+        }
+      ],
+      "answer": "D",
+      "reason": "顾客认为衣服好看，店员随后指向fitting room试衣间，说明顾客请求试穿，选D。Can I try it on中的it指T恤。颜色和价格问题不能解释店员为何立刻介绍试衣间的位置。",
+      "section": "IV 完成对话",
+      "questionType": "matching",
+      "mode": "choice",
+      "score": 2,
+      "groupId": "dialogue",
+      "blankLabel": "43",
+      "context": [],
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        5
+      ]
+    },
+    {
+      "label": "44",
+      "stem": "选择填入第44空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "key": "B",
+          "text": "What color do you like?"
+        },
+        {
+          "key": "C",
+          "text": "How much is it?"
+        },
+        {
+          "key": "D",
+          "text": "Can I try it on?"
+        },
+        {
+          "key": "E",
+          "text": "What size do you wear?"
+        },
+        {
+          "key": "F",
+          "text": "Here is the money."
+        },
+        {
+          "key": "G",
+          "text": "I don't like this color."
+        }
+      ],
+      "answer": "C",
+      "reason": "下一句回答It's 89 yuan，给出具体价格，所以应问How much is it，选C。前面的Thank you回应店员对试穿效果的称赞，随后再问价格，符合从选衣、试穿到付款的购物顺序。",
+      "section": "IV 完成对话",
+      "questionType": "matching",
+      "mode": "choice",
+      "score": 2,
+      "groupId": "dialogue",
+      "blankLabel": "44",
+      "context": [],
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        5
+      ]
+    },
+    {
+      "label": "45",
+      "stem": "选择填入第45空的句子。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Can I help you?"
+        },
+        {
+          "key": "B",
+          "text": "What color do you like?"
+        },
+        {
+          "key": "C",
+          "text": "How much is it?"
+        },
+        {
+          "key": "D",
+          "text": "Can I try it on?"
+        },
+        {
+          "key": "E",
+          "text": "What size do you wear?"
+        },
+        {
+          "key": "F",
+          "text": "Here is the money."
+        },
+        {
+          "key": "G",
+          "text": "I don't like this color."
+        }
+      ],
+      "answer": "F",
+      "reason": "I'll take it表示决定购买，店员最后说Here is your change表示找零，因此付款时说Here is the money，选F。E询问尺码、G不喜欢颜色，都与已经确认购买并收到找零的阶段不符。",
+      "section": "IV 完成对话",
+      "questionType": "matching",
+      "mode": "choice",
+      "score": 2,
+      "groupId": "dialogue",
+      "blankLabel": "45",
+      "context": [],
+      "accepted": [
+        "F"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        5
+      ]
+    },
+    {
+      "label": "46",
+      "stem": "She went to the cinema yesterday.（改为否定句，每空一词）\nShe ____ ____ to the cinema yesterday.",
+      "options": [],
+      "answer": "didn't go",
+      "reason": "一般过去时实义动词句变否定，在主语后加didn't，原来的went恢复原形go，两空依次填didn't、go。yesterday的过去时间由did体现，不能在didn't后继续用went，也不能用一般现在时的doesn't。",
+      "section": "V 句型转换",
+      "questionType": "short_answer",
+      "mode": "input",
+      "score": 2,
+      "groupId": "",
+      "blankLabel": "46",
+      "context": [],
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        6
+      ]
+    },
+    {
+      "label": "47",
+      "stem": "Li Lei broke the window yesterday.（对画线部分 Li Lei 提问，每空一词）\n____ ____ the window yesterday?",
+      "options": [],
+      "answer": "Who broke",
+      "reason": "画线部分Li Lei是动作执行者，即原句主语，提问用Who直接替换主语，谓语保留过去式broke。因此为Who broke the window yesterday，两空填Who、broke。主语提问通常不用额外加入did，不能改成Who did broke。",
+      "section": "V 句型转换",
+      "questionType": "short_answer",
+      "mode": "input",
+      "score": 2,
+      "groupId": "",
+      "blankLabel": "47",
+      "context": [],
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        6
+      ]
+    },
+    {
+      "label": "48",
+      "stem": "Someone has taken away the books.（改为被动语态，每空一词）\nThe books ____ ____ taken away.",
+      "options": [],
+      "answer": "have been",
+      "reason": "原句has taken是现在完成时，变被动用have或has + been + 过去分词。新主语The books为复数，需用have been，taken away已在空后给出。不能沿用单数主语Someone对应的has，也不能只用一般过去时were而丢掉完成时。",
+      "section": "V 句型转换",
+      "questionType": "short_answer",
+      "mode": "input",
+      "score": 2,
+      "groupId": "",
+      "blankLabel": "48",
+      "context": [],
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        6
+      ]
+    },
+    {
+      "label": "49",
+      "stem": "How can I get to the post office?（改为同义句，每空一词）\nCould you tell me ____ ____ get to the post office?",
+      "options": [],
+      "answer": "how to",
+      "reason": "将如何到邮局改写为how + to do这一疑问词加不定式结构，填how、to，得到Could you tell me how to get to the post office。若用完整宾语从句则须写how I can get，但题目只有两空且get已给出，how to符合指定句式。",
+      "section": "V 句型转换",
+      "questionType": "short_answer",
+      "mode": "input",
+      "score": 2,
+      "groupId": "",
+      "blankLabel": "49",
+      "context": [],
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        6
+      ]
+    },
+    {
+      "label": "50",
+      "stem": "What is the girl doing? Do you know?（改为宾语从句，每空一词）\nDo you know ____ the girl ____ doing?",
+      "options": [],
+      "answer": "what is",
+      "reason": "合并成Do you know后的宾语从句，保留疑问词what，原问句is the girl改为陈述语序the girl is。因此依次填what、is。doing仍与is构成现在进行时，不能在从句里继续保留is在主语前的倒装。",
+      "section": "V 句型转换",
+      "questionType": "short_answer",
+      "mode": "input",
+      "score": 2,
+      "groupId": "",
+      "blankLabel": "50",
+      "context": [],
+      "accepted": [],
+      "invalid": false,
+      "ambiguous": false,
+      "reviewed": true,
+      "reviewStatus": "ok",
+      "examNote": "",
+      "enrichment": [],
+      "sourcePaperPages": [
+        6
+      ]
+    }
+  ]
+}
