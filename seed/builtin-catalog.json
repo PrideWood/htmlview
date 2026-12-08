@@ -311,7 +311,6 @@
     "topic": "26 历年真题",
     "lessonIds": [
       "builtin-59026736234c6f7c",
-      "builtin-9fbaa83333a55ec7",
       "builtin-ae0e011eba3bb19f"
     ]
   },
@@ -327,6 +326,12 @@
     "lessonIds": [
       "builtin-25-class-english-monthly-exam",
       "builtin-24-class-english-monthly-exam"
+    ]
+  },
+  {
+    "topic": "29 单招真题套题",
+    "lessonIds": [
+      "builtin-9fbaa83333a55ec7"
     ]
   }
 ]

@@ -1,0 +1,2503 @@
+{
+  "title": "2022年单招真题 · 英语完整套题",
+  "topic": "19 历年真题",
+  "source": "用户提供的2022年英语真题照片1—7；英语部分共55题、100分，原综合试卷第10—16页。",
+  "id": "builtin-9fbaa83333a55ec7",
+  "notes": [
+    "按本次7张照片重新校对，作为“单招真题套题”目录下的一条完整试卷展示，保留六大题及1—55原题号；沿用既有资料ID，不重复新增同卷。",
+    "照片未附官方答案。本版保留原题干和选项，答案与解析为依据原题补编的参考解答。语音题用方括号标记画线字母。",
+    "第20题原C选项为My pleasure，第43题原D选项为“轻的”；不把规范表达或释义擅自写进原选项。",
+    "第20、34、43、52题有用语、选项或改写要求问题，保留参考说明并暂不唯一计分。",
+    "第52题原印Either of Tom ____ Judy ____ the book；of有误，且Either ... or不能与both原句等义。第54题原卷只有两个空，答案为Both、and。",
+    "阅读材料按照片保留more frogs、medical purpose等原印表述。over 2 metres是“超过2米”，50乘5.5厘米为2.75米，不与“超过2米”矛盾。"
+  ],
+  "reference": [],
+  "questions": [
+    {
+      "label": "1",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "f[oo]t"
+        },
+        {
+          "key": "B",
+          "text": "w[oo]l"
+        },
+        {
+          "key": "C",
+          "text": "l[oo]k"
+        },
+        {
+          "key": "D",
+          "text": "bl[oo]d"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "D",
+      "reason": "选D。foot、wool、look的画线oo都读/ʊ/，blood的oo读/ʌ/。判断依据是这四个具体单词中的实际读音，不能把相同字母组合都当成同一种发音。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "1",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "2",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "m[i]ss"
+        },
+        {
+          "key": "B",
+          "text": "k[i]ll"
+        },
+        {
+          "key": "C",
+          "text": "h[i]story"
+        },
+        {
+          "key": "D",
+          "text": "ch[i]ld"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "D",
+      "reason": "选D。miss、kill、history中的画线i都读/ɪ/，child中的i读/aɪ/。child虽然不是以不发音e结尾，i仍读双元音，因此应按单词实际读音辨析。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "2",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "3",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "g[a]me"
+        },
+        {
+          "key": "B",
+          "text": "h[a]t"
+        },
+        {
+          "key": "C",
+          "text": "s[a]ve"
+        },
+        {
+          "key": "D",
+          "text": "pl[a]te"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "B",
+      "reason": "选B。game、save、plate中的画线a均读/eɪ/，hat中的a读/æ/。前三词都具有常见的a加辅音加不发音e的拼写结构，hat是闭音节短元音。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "3",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "4",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "c[ar]d"
+        },
+        {
+          "key": "B",
+          "text": "sh[ar]e"
+        },
+        {
+          "key": "C",
+          "text": "b[ar]"
+        },
+        {
+          "key": "D",
+          "text": "st[ar]"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "B",
+      "reason": "选B。card、bar、star的画线ar在常见英式读音中为/ɑː/，share的对应部分读/eə/。采用常见美式读法时也能分出share这一项；不能只看字母ar相同就认为读音相同。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "4",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "5",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "clo[th]es"
+        },
+        {
+          "key": "B",
+          "text": "bro[th]er"
+        },
+        {
+          "key": "C",
+          "text": "[th]at"
+        },
+        {
+          "key": "D",
+          "text": "[th]eory"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "D",
+      "reason": "选D。clothes、brother、that中的画线th通常读浊辅音/ð/，theory中的th读清辅音/θ/。两种音都把舌尖放在上下齿之间，区别在于声带是否振动。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "5",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "6",
+      "stem": "I exercise for about ____ hour every day, so I'm healthy.",
+      "options": [
+        {
+          "key": "A",
+          "text": "a"
+        },
+        {
+          "key": "B",
+          "text": "an"
+        },
+        {
+          "key": "C",
+          "text": "the"
+        },
+        {
+          "key": "D",
+          "text": "/"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。hour的h不发音，开头是元音音素，表示每天大约锻炼一小时应说about an hour。a与an根据后面词的起始音素选择；这里首次泛指一个小时，不用the，也不能省略冠词。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "6",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "7",
+      "stem": "— When is your school trip?\n— It's ____ April 10th.",
+      "options": [
+        {
+          "key": "A",
+          "text": "on"
+        },
+        {
+          "key": "B",
+          "text": "at"
+        },
+        {
+          "key": "C",
+          "text": "in"
+        },
+        {
+          "key": "D",
+          "text": "with"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。April 10th是具体日期，前面用on。at常接具体钟点，in常接月份、年份或季节；虽然April单独表示月份时可用in，本题须把April 10th作为整体日期判断。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "7",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "8",
+      "stem": "Mr Jackson is a popular writer, and we all like reading ____ books.",
+      "options": [
+        {
+          "key": "A",
+          "text": "his"
+        },
+        {
+          "key": "B",
+          "text": "her"
+        },
+        {
+          "key": "C",
+          "text": "their"
+        },
+        {
+          "key": "D",
+          "text": "your"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。Mr Jackson是男性作家，修饰books应用形容词性物主代词his，意为他的书。her指女性的，their指他们的，your指你的或你们的，都与句中明确给出的作者不对应。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "8",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "9",
+      "stem": "The show was so ____ that I couldn't stop laughing.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sad"
+        },
+        {
+          "key": "B",
+          "text": "terrible"
+        },
+        {
+          "key": "C",
+          "text": "funny"
+        },
+        {
+          "key": "D",
+          "text": "serious"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。couldn’t stop laughing表示忍不住一直笑，说明节目很有趣，填funny。so加形容词加that从句表示如此……以至于……。sad、terrible、serious分别偏向悲伤、糟糕、严肃，不符合这一结果。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "9",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "10",
+      "stem": "— What's your favorite ____?\n— Winter. I really like the snow.",
+      "options": [
+        {
+          "key": "A",
+          "text": "sport"
+        },
+        {
+          "key": "B",
+          "text": "color"
+        },
+        {
+          "key": "C",
+          "text": "month"
+        },
+        {
+          "key": "D",
+          "text": "season"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。答语Winter意为冬季，后面喜欢雪的说明也指向季节，因此问的是favorite season。sport表示运动，color表示颜色，month表示月份；冬季不是一个具体月份。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "10",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "11",
+      "stem": "Does the dish taste as ____ as it looks?",
+      "options": [
+        {
+          "key": "A",
+          "text": "well"
+        },
+        {
+          "key": "B",
+          "text": "best"
+        },
+        {
+          "key": "C",
+          "text": "good"
+        },
+        {
+          "key": "D",
+          "text": "better"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。taste在这里是感官系动词，后面接形容词作表语；as ... as结构中用原级，因此填good。well通常作副词，best是最高级，better是比较级，均不符合本句结构。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "11",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "12",
+      "stem": "— Is Mary going to be a teacher in the future?\n— Yes, she ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "is"
+        },
+        {
+          "key": "B",
+          "text": "can"
+        },
+        {
+          "key": "C",
+          "text": "will"
+        },
+        {
+          "key": "D",
+          "text": "does"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。问句使用Is Mary going to ...，简短肯定回答保留be动词：Yes, she is。can、will、does分别对应其他类型问句，不能因为提到in the future就把简短回答直接改为will。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "12",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "13",
+      "stem": "Doctors tell us ____ our hands before and after every meal.",
+      "options": [
+        {
+          "key": "A",
+          "text": "wash"
+        },
+        {
+          "key": "B",
+          "text": "washed"
+        },
+        {
+          "key": "C",
+          "text": "washing"
+        },
+        {
+          "key": "D",
+          "text": "to wash"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。tell somebody to do something表示告诉某人做某事，us后应接不定式to wash。wash是动词原形，washed是过去式或过去分词，washing是动名词或现在分词，均不能替代本句所需的不定式。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "13",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "14",
+      "stem": "There are 15 ____ in the hospital. They are all friendly to the patients.",
+      "options": [
+        {
+          "key": "A",
+          "text": "women doctors"
+        },
+        {
+          "key": "B",
+          "text": "woman doctors"
+        },
+        {
+          "key": "C",
+          "text": "woman doctor"
+        },
+        {
+          "key": "D",
+          "text": "women doctor"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。15后用复数；woman修饰职业名词构成复数时，两部分都变化，woman doctor变为women doctors。woman doctors只把第二部分变复数，women doctor只把第一部分变复数，都不符合常见用法。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "14",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "15",
+      "stem": "Uncle Wu is good at ____ jokes to make fun.",
+      "options": [
+        {
+          "key": "A",
+          "text": "told"
+        },
+        {
+          "key": "B",
+          "text": "tell"
+        },
+        {
+          "key": "C",
+          "text": "telling"
+        },
+        {
+          "key": "D",
+          "text": "to tell"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。be good at后接名词或动名词，tell jokes表示讲笑话，因此填telling。told、tell、to tell分别是过去式、原形、不定式，都不符合介词at后的形式要求。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "15",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "16",
+      "stem": "It rained yesterday, ____ we didn't go swimming.",
+      "options": [
+        {
+          "key": "A",
+          "text": "and"
+        },
+        {
+          "key": "B",
+          "text": "but"
+        },
+        {
+          "key": "C",
+          "text": "or"
+        },
+        {
+          "key": "D",
+          "text": "so"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。昨天下雨是没有去游泳的原因，后半句说明结果，用so表示所以。but表示转折，or表示选择或否则；and只表并列或顺承，不如so直接准确地表达因果关系。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "16",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "17",
+      "stem": "— Do you need an apple or a pear?\n— ____. I really don't mind.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Both"
+        },
+        {
+          "key": "B",
+          "text": "None"
+        },
+        {
+          "key": "C",
+          "text": "Either"
+        },
+        {
+          "key": "D",
+          "text": "Neither"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。对方提供苹果和梨两个选择，I really don’t mind表示两者中哪一个都可以，用Either。Both是两者都要，Neither是两者都不要，None通常指三者或更多中的一个也没有，均不符合这里任选一个的意思。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "17",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "18",
+      "stem": "There are ____ floors in the building and Tom lives on the ____ floor.",
+      "options": [
+        {
+          "key": "A",
+          "text": "nine; five"
+        },
+        {
+          "key": "B",
+          "text": "nine; fifth"
+        },
+        {
+          "key": "C",
+          "text": "ninth; fifth"
+        },
+        {
+          "key": "D",
+          "text": "ninth; five"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。第一空修饰floors，表示楼层总数，用基数词nine；第二空位于the与floor之间，表示第五层，用序数词fifth。不能把楼层总数误写成ninth，也不能用five表示第五层。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "18",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "19",
+      "stem": "He often ____ at six o’clock.",
+      "options": [
+        {
+          "key": "A",
+          "text": "get up"
+        },
+        {
+          "key": "B",
+          "text": "gets up"
+        },
+        {
+          "key": "C",
+          "text": "get on"
+        },
+        {
+          "key": "D",
+          "text": "gets on"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。often说明经常发生的动作，用一般现在时；主语He为第三人称单数，起床用gets up。get up缺少第三人称单数变化，get on或gets on通常指上车等，不符合六点起床的生活情景。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "19",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "20",
+      "stem": "— Could you please help me with my math this Sunday?\n— ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "You’re welcome"
+        },
+        {
+          "key": "B",
+          "text": "Don’t worry"
+        },
+        {
+          "key": "C",
+          "text": "My pleasure"
+        },
+        {
+          "key": "D",
+          "text": "It’s funny"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "原C选项确为My pleasure，不能擅改成With pleasure。My pleasure通常用于回应感谢；接受Could you please ...的帮助请求，规范搭配通常是With pleasure。B Don’t worry也可能用于安慰对方，但并未明确承诺帮忙。缺少官方答案时无法严谨地唯一判答，保留C为参考辨析，本题暂不计分。",
+      "accepted": [],
+      "invalid": true,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": false,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "20",
+      "groupId": "",
+      "reviewStatus": "needs_review",
+      "examNote": "原卷My pleasure与常用请求应答不匹配，暂不唯一计分。",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "21",
+      "stem": "— Where is Lisa? Is she at home?\n— Lisa ____ be at home because she phoned me from the office just now.",
+      "options": [
+        {
+          "key": "A",
+          "text": "must"
+        },
+        {
+          "key": "B",
+          "text": "can"
+        },
+        {
+          "key": "C",
+          "text": "needn't"
+        },
+        {
+          "key": "D",
+          "text": "can't"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。她刚才从办公室打来电话，按题目给定依据推断她不可能在家，用can’t表示否定的较强推测。must表示肯定推测，can不能在此直接表达这种否定判断；needn’t表示不必，不表示不可能。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "21",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2,
+        3
+      ]
+    },
+    {
+      "label": "22",
+      "stem": "— Excuse me, when did you leave Xi’an for Beijing?\n— I ____ three years ago.",
+      "options": [
+        {
+          "key": "A",
+          "text": "have left"
+        },
+        {
+          "key": "B",
+          "text": "left"
+        },
+        {
+          "key": "C",
+          "text": "leave"
+        },
+        {
+          "key": "D",
+          "text": "am leaving"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。three years ago是明确的过去时间，问句也使用did，回答应用一般过去时left。have left是现在完成时，通常不能与这种明确的过去时间状语直接搭配；leave和am leaving的时态也不符合。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "22",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "23",
+      "stem": "— ____ is your hat, Tom?\n— It’s twenty dollars.",
+      "options": [
+        {
+          "key": "A",
+          "text": "How much"
+        },
+        {
+          "key": "B",
+          "text": "How often"
+        },
+        {
+          "key": "C",
+          "text": "How long"
+        },
+        {
+          "key": "D",
+          "text": "How far"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。答语twenty dollars给出价格，应用How much询问帽子多少钱。How often问频率，How long问时长或长度，How far问距离，都不能与价格回答对应。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "23",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "24",
+      "stem": "My friend Joe is the person ____ may help you practice spoken English.",
+      "options": [
+        {
+          "key": "A",
+          "text": "what"
+        },
+        {
+          "key": "B",
+          "text": "which"
+        },
+        {
+          "key": "C",
+          "text": "how"
+        },
+        {
+          "key": "D",
+          "text": "who"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。先行词the person指人，从句may help ...前缺少主语，应用who引导定语从句并作主语。which通常指物，what不能在此修饰已有先行词，how表示方式，也不能充当缺少的人称主语。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "24",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "25",
+      "stem": "— Could you please tell me ____?\n— Sure. On Friday afternoon.",
+      "options": [
+        {
+          "key": "A",
+          "text": "where the book sale is"
+        },
+        {
+          "key": "B",
+          "text": "when the book sale is"
+        },
+        {
+          "key": "C",
+          "text": "where is the book sale"
+        },
+        {
+          "key": "D",
+          "text": "when is the book sale"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。On Friday afternoon回答时间，所以引导词用when；tell me后是宾语从句，采用陈述语序the book sale is。A虽是陈述语序但问地点，C、D使用疑问语序，均不符合。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "25",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "26",
+      "stem": "选择填入第26空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "boring"
+        },
+        {
+          "key": "B",
+          "text": "dirty"
+        },
+        {
+          "key": "C",
+          "text": "exciting"
+        },
+        {
+          "key": "D",
+          "text": "dangerous"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "A",
+      "reason": "选A。叙述者嫌公交车拥挤，不喜欢乘公交上学，boring表示令人生厌、乏味，最贴合这种负面感受。exciting表示令人兴奋，与抱怨相反；原文没有说车内脏或出现危险，不能只凭crowded推定dirty或dangerous。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "26",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "27",
+      "stem": "选择填入第27空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "teacher"
+        },
+        {
+          "key": "B",
+          "text": "father"
+        },
+        {
+          "key": "C",
+          "text": "brother"
+        },
+        {
+          "key": "D",
+          "text": "cousin"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "B",
+      "reason": "选B。后文明确说I heard my father’s story，回指此处讲述自己求学经历的人就是父亲，因此填father。teacher、brother、cousin均与这个后文指代不符，需要跨句核对。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "27",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "28",
+      "stem": "选择填入第28空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "played"
+        },
+        {
+          "key": "B",
+          "text": "worked"
+        },
+        {
+          "key": "C",
+          "text": "walked"
+        },
+        {
+          "key": "D",
+          "text": "lived"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "D",
+      "reason": "选D。后文描述父亲小时候居住地靠近河流、需要乘船出行，lived in the countryside表示住在乡下。played和worked分别表示玩耍、工作，walked表示步行，都不如居住准确概括这里的生活背景。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "28",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "29",
+      "stem": "选择填入第29空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "bank"
+        },
+        {
+          "key": "B",
+          "text": "river"
+        },
+        {
+          "key": "C",
+          "text": "school"
+        },
+        {
+          "key": "D",
+          "text": "mountain"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "B",
+      "reason": "选B。下一句people there had to go out by boat说明当地出行要乘船，因此靠近的是river。bank虽可表示河岸，但本题以river与乘船的关系最直接；school和mountain不能解释该出行方式。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "29",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "30",
+      "stem": "选择填入第30空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "My"
+        },
+        {
+          "key": "B",
+          "text": "Her"
+        },
+        {
+          "key": "C",
+          "text": "His"
+        },
+        {
+          "key": "D",
+          "text": "Their"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "C",
+      "reason": "选C。故事讲的是父亲小时候的经历，前面的he、him都指父亲，所以他的父母应为His parents。My会变成叙述者自己的父母，Her指女性，Their指复数人群，均改变了上下文的人称指向。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "30",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "31",
+      "stem": "选择填入第31空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "late"
+        },
+        {
+          "key": "B",
+          "text": "loudly"
+        },
+        {
+          "key": "C",
+          "text": "early"
+        },
+        {
+          "key": "D",
+          "text": "quietly"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "C",
+      "reason": "选C。后文It was dark以及还要乘船半小时、步行二十分钟，说明父亲必须很早起床，填early。late与天还黑、路程较长的背景不符；loudly和quietly分别表示大声地、安静地，不是在说明起床时间。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "31",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "32",
+      "stem": "选择填入第32空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "bus"
+        },
+        {
+          "key": "B",
+          "text": "train"
+        },
+        {
+          "key": "C",
+          "text": "boat"
+        },
+        {
+          "key": "D",
+          "text": "bike"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "C",
+      "reason": "选C。前文已说当地人必须乘船出行，去上学的第一段路因此是take a boat。半小时以后还要步行二十分钟；不能把叙述者现在乘的bus误用到父亲过去的经历里。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "32",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "33",
+      "stem": "选择填入第33空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "tired"
+        },
+        {
+          "key": "B",
+          "text": "surprised"
+        },
+        {
+          "key": "C",
+          "text": "difficult"
+        },
+        {
+          "key": "D",
+          "text": "happy"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "D",
+      "reason": "选D。because he could have the chance to study说明父亲为有机会学习而高兴，即使冬天寒冷，仍然happy。原卷A、B、C分别是tired、surprised、difficult；tired或surprised不能表达这里珍惜求学机会的心情，difficult也不适合描述人的感受。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "33",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "34",
+      "stem": "选择填入第34空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "After"
+        },
+        {
+          "key": "B",
+          "text": "Before"
+        },
+        {
+          "key": "C",
+          "text": "Until"
+        },
+        {
+          "key": "D",
+          "text": "When"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "A",
+      "reason": "A After与D When均可成立。After明确表示听完故事以后感到惭愧，When表示听到故事时产生这种感受，两者都符合叙事。Before表示听之前，Until通常需要与否定等结构配合才能表达这里的意思。保留A为参考写法，A、D多解，暂不唯一计分。",
+      "accepted": [],
+      "invalid": true,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "examNote": "After与When均成立，暂不唯一计分。",
+      "reviewed": false,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "34",
+      "groupId": "cloze",
+      "reviewStatus": "needs_review",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "35",
+      "stem": "选择填入第35空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "should"
+        },
+        {
+          "key": "B",
+          "text": "shouldn't"
+        },
+        {
+          "key": "C",
+          "text": "could"
+        },
+        {
+          "key": "D",
+          "text": "couldn't"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "B",
+      "reason": "选B。听了父亲艰难求学的经历，叙述者反省自己不应该再嫌弃乘公交，shouldn’t表示不应该。should意思相反，could和couldn’t表示能力或可能性，不能准确表达道德层面的自我反省。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "cloze",
+      "blankLabel": "35",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "36",
+      "stem": "The earliest frogs lived about ____ million years ago.",
+      "options": [
+        {
+          "key": "A",
+          "text": "20"
+        },
+        {
+          "key": "B",
+          "text": "30"
+        },
+        {
+          "key": "C",
+          "text": "50"
+        },
+        {
+          "key": "D",
+          "text": "190"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "D",
+      "reason": "选D。首段直接写The earliest known frogs lived about 190 million years ago，题干只是省略known后的近义重述，因此填190。20、30、50是其他数字干扰项，须注意单位是million years。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "36",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "37",
+      "stem": "The Gold Frog is one of the ____ frogs on the earth.",
+      "options": [
+        {
+          "key": "A",
+          "text": "smallest"
+        },
+        {
+          "key": "B",
+          "text": "biggest"
+        },
+        {
+          "key": "C",
+          "text": "strongest"
+        },
+        {
+          "key": "D",
+          "text": "weakest"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "A",
+      "reason": "选A。The Biggest and the Smallest Frogs一节说The Gold Frog and the Poison Frog are the smallest frogs in the world，因此Gold Frog属于最小的青蛙之一，填smallest。不可把Goliath Frog的最大特点张冠李戴。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "37",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "38",
+      "stem": "____ can jump over 2 metres.",
+      "options": [
+        {
+          "key": "A",
+          "text": "The Goliath Frog"
+        },
+        {
+          "key": "B",
+          "text": "The Common Wood Frog"
+        },
+        {
+          "key": "C",
+          "text": "The Poison Frog"
+        },
+        {
+          "key": "D",
+          "text": "The Australian Rocket Frog"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "D",
+      "reason": "选D。The Best Jumpers一节明确写The Australian Rocket Frog can even jump over 2 metres。题目问能跳过两米的是哪种蛙，直接对应Australian Rocket Frog；其他三种分别在体型、有毒或耐寒能力的说明中出现。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "38",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "39",
+      "stem": "What will happen to a Common Wood Frog at very low temperature?",
+      "options": [
+        {
+          "key": "A",
+          "text": "It will die very soon."
+        },
+        {
+          "key": "B",
+          "text": "It will be an ice frog."
+        },
+        {
+          "key": "C",
+          "text": "It will become dangerous."
+        },
+        {
+          "key": "D",
+          "text": "It will become very small."
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "B",
+      "reason": "选B。耐寒段落说温度降低时Common Wood Frog会become ice frogs，身体部分水分冻结、心跳和呼吸停止，但并非真正死亡。A与原文in fact they are not相反，C、D则混淆了其他蛙的特点。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "39",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "40",
+      "stem": "For what purpose can humans learn the way that the frogs do?",
+      "options": [
+        {
+          "key": "A",
+          "text": "For planting purpose"
+        },
+        {
+          "key": "B",
+          "text": "For living purpose"
+        },
+        {
+          "key": "C",
+          "text": "For medical purpose"
+        },
+        {
+          "key": "D",
+          "text": "For sports purpose"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "C",
+      "reason": "选C。文章最后一句写learn the way that the frogs do for medical purpose，明确表示人类可能为医学目的学习这种能力。planting、living、sports分别指种植、生活和体育，均不对应原文给出的用途。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "40",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "41",
+      "stem": "Americans have breakfast ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "before eight o'clock in the morning"
+        },
+        {
+          "key": "B",
+          "text": "at eight o'clock"
+        },
+        {
+          "key": "C",
+          "text": "after eight o'clock"
+        },
+        {
+          "key": "D",
+          "text": "in the morning"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "A",
+      "reason": "选A。首句之后明确说Breakfast usually comes before eight o’clock in the morning，A完整对应这个时间信息。B变成恰好八点，C变成八点之后；D只说在上午，虽然范围包含原文时间，但不如A具体准确，题目要求最佳选项。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "41",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "42",
+      "stem": "____ is the most important meal in a day.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Breakfast"
+        },
+        {
+          "key": "B",
+          "text": "Lunch"
+        },
+        {
+          "key": "C",
+          "text": "Supper"
+        },
+        {
+          "key": "D",
+          "text": "Meals"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "C",
+      "reason": "选C。原文用Supper, the main meal说明晚餐是文中所述的主餐，题干的most important是对main的近义改写，因此选Supper。此处是按阅读材料回答，不是把现实中的营养建议带入文章替换答案。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "42",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "43",
+      "stem": "What does the underlined word “light” mean in Chinese?",
+      "options": [
+        {
+          "key": "A",
+          "text": "有用的"
+        },
+        {
+          "key": "B",
+          "text": "不太重要的"
+        },
+        {
+          "key": "C",
+          "text": "重的"
+        },
+        {
+          "key": "D",
+          "text": "轻的"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "D",
+      "reason": "原卷D是“轻的”，本版恢复该选项而不把它改成更准确的释义。light meal通常表示分量较少、清淡或简便的一餐；D可以看作字面词义，B“不太重要的”又可能对应文中午餐与main meal的对照。原选项没有准确、完整的搭配释义，保留D供参考并暂不唯一计分；课堂讲解应掌握light meal的语境义。",
+      "accepted": [],
+      "invalid": true,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": false,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "43",
+      "groupId": "reading-2",
+      "reviewStatus": "needs_review",
+      "examNote": "原译义选项不精确，保留原选项并暂不唯一计分。",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "44",
+      "stem": "Americans usually have breakfast and supper at ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "office"
+        },
+        {
+          "key": "B",
+          "text": "work place"
+        },
+        {
+          "key": "C",
+          "text": "home"
+        },
+        {
+          "key": "D",
+          "text": "inn"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "C",
+      "reason": "选C作为语境推断。文中说上班的人须自带午餐或在工作地点附近取得午餐，又说晚餐由人们仔细烹调，因此四个选项中home最符合文意。原文并未逐字写明早餐和晚餐都在家吃，所以本题属于推断，不能把这一地点当成原文直接引句。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "44",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "45",
+      "stem": "When Americans have supper, ____ comes last.",
+      "options": [
+        {
+          "key": "A",
+          "text": "drink"
+        },
+        {
+          "key": "B",
+          "text": "meat"
+        },
+        {
+          "key": "C",
+          "text": "vegetables"
+        },
+        {
+          "key": "D",
+          "text": "dessert"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "D",
+      "reason": "选D。文章最后一句Then comes the dessert表示接下来上甜点，位于肉类、蔬菜和饮品的说明之后，因此晚餐最后是dessert。drink、meat、vegetables都已在前文出现，不能替代最后提到的甜点。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "45",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "46",
+      "stem": "根据对话，选择填入第46空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do you have anything cheaper?"
+        },
+        {
+          "key": "B",
+          "text": "Just for the weekend."
+        },
+        {
+          "key": "C",
+          "text": "That’s right."
+        },
+        {
+          "key": "D",
+          "text": "All right."
+        },
+        {
+          "key": "E",
+          "text": "What’s the price?"
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "B",
+      "reason": "选B。下句接待员复述Friday, Saturday and Sunday nights，说明顾客先提出住周末，Just for the weekend恰好引出这一确认。其余选项分别询问价格、便宜房间或表示同意，不能说明所需住宿时段。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "matching",
+      "blankLabel": "46",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "47",
+      "stem": "根据对话，选择填入第47空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do you have anything cheaper?"
+        },
+        {
+          "key": "B",
+          "text": "Just for the weekend."
+        },
+        {
+          "key": "C",
+          "text": "That’s right."
+        },
+        {
+          "key": "D",
+          "text": "All right."
+        },
+        {
+          "key": "E",
+          "text": "What’s the price?"
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "C",
+      "reason": "选C。接待员确认周五、周六和周日三晚，顾客接着说周一一早离开，因此用That’s right确认对方所说的住宿时间。All right偏向接受提议，That’s right更直接表示对方陈述正确，且D另用于最后决定订房。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "matching",
+      "blankLabel": "47",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "48",
+      "stem": "根据对话，选择填入第48空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do you have anything cheaper?"
+        },
+        {
+          "key": "B",
+          "text": "Just for the weekend."
+        },
+        {
+          "key": "C",
+          "text": "That’s right."
+        },
+        {
+          "key": "D",
+          "text": "All right."
+        },
+        {
+          "key": "E",
+          "text": "What’s the price?"
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "E",
+      "reason": "选E。下一句Thirty dollars a day给出每天房价，因此此处应问What’s the price。A询问有没有更便宜的房间，需要是否定或肯定回答，而不能只接一个价格数字。",
+      "accepted": [
+        "E"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "matching",
+      "blankLabel": "48",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "49",
+      "stem": "根据对话，选择填入第49空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do you have anything cheaper?"
+        },
+        {
+          "key": "B",
+          "text": "Just for the weekend."
+        },
+        {
+          "key": "C",
+          "text": "That’s right."
+        },
+        {
+          "key": "D",
+          "text": "All right."
+        },
+        {
+          "key": "E",
+          "text": "What’s the price?"
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "A",
+      "reason": "选A。顾客听到房价后询问Do you have anything cheaper，接待员回答No, we don’t并补充房间设施舒适，衔接完整。E已经用于询问具体价格，其他选项都不能引出这里的否定回答。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "matching",
+      "blankLabel": "49",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "50",
+      "stem": "根据对话，选择填入第50空的最佳选项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Do you have anything cheaper?"
+        },
+        {
+          "key": "B",
+          "text": "Just for the weekend."
+        },
+        {
+          "key": "C",
+          "text": "That’s right."
+        },
+        {
+          "key": "D",
+          "text": "All right."
+        },
+        {
+          "key": "E",
+          "text": "What’s the price?"
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "D",
+      "reason": "选D。顾客听完房间设施介绍，表示接受并决定订房，All right与I’ll take it连用自然。That’s right用于上一处确认住宿时间；按各句只能使用一次的要求，D在此表示同意接受。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "matching",
+      "blankLabel": "50",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "51",
+      "stem": "Yesterday, Jim went to the library to read English books.（改为一般疑问句）\n____ Jim ____ to the library to read English books yesterday?",
+      "options": [],
+      "context": [],
+      "section": "VI 句型转换",
+      "answer": "Did go",
+      "reason": "两空依次填Did、go。原句went是一般过去时，变一般疑问句时由Did置于主语Jim之前，went恢复原形go。原卷把yesterday放到句末，转换时保持这一位置即可，不能写Did Jim went。",
+      "accepted": [
+        "Did go"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 4,
+      "questionType": "fill_blank",
+      "blankLabel": "51",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "52",
+      "stem": "Tom and Judy both like the book.（同义句改写）\nEither of Tom ____ Judy ____ the book.",
+      "options": [],
+      "context": [],
+      "section": "VI 句型转换",
+      "answer": "原题有误；保义改写：Both Tom and Judy like the book.",
+      "reason": "原题无法同时满足原印框架与同义改写。Either of Tom or Judy likes the book中的of不能这样保留；删去of后Either Tom or Judy likes the book虽可成句，但表示二者中的任意一人，与原句both所表达的两人都喜欢不等义。保义写法可用Both Tom and Judy like the book或Tom likes the book, and so does Judy。本题保留原印题干并暂不计分，不把or、likes当作合格的同义改写答案。",
+      "accepted": [],
+      "invalid": true,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": false,
+      "score": 4,
+      "questionType": "fill_blank",
+      "blankLabel": "52",
+      "groupId": "",
+      "reviewStatus": "needs_review",
+      "examNote": "原框架含of，且either ... or不保留both原意；本题暂不计分。",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "53",
+      "stem": "My brother likes to cook dinner for us.（改为否定句）\nMy brother ____ ____ to cook dinner for us.",
+      "options": [],
+      "context": [],
+      "section": "VI 句型转换",
+      "answer": "doesn't like",
+      "reason": "两空依次填doesn’t、like。主语My brother为第三人称单数，原句是一般现在时；否定句用doesn’t加动词原形like。原来的likes必须去掉s，likes to cook中的不定式部分则保留。",
+      "accepted": [
+        "doesn't like"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 4,
+      "questionType": "fill_blank",
+      "blankLabel": "53",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "54",
+      "stem": "I’m a teacher. He is a teacher, too.（合并为一句）\n____ he ____ I are teachers.",
+      "options": [],
+      "context": [],
+      "section": "VI 句型转换",
+      "answer": "Both and",
+      "reason": "两空依次填Both、and，完整句为Both he and I are teachers。both ... and表示两者都，连接两个主语时谓语用复数are。原卷框架已经给出he和I，不能再额外补I或he，也不能把本题录成三个空。",
+      "accepted": [
+        "Both and"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 4,
+      "questionType": "fill_blank",
+      "blankLabel": "54",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "55",
+      "stem": "Tom’s mother could not stay at home yesterday night.（改为反意疑问句）\nTom’s mother could not stay at home yesterday night, ____ ____?",
+      "options": [],
+      "context": [],
+      "section": "VI 句型转换",
+      "answer": "could she",
+      "reason": "两空依次填could、she。主句could not含否定，反意疑问部分用肯定could；Tom’s mother由she指代。过去时间由could和句中时间状语对应，不需要另换成did；原卷yesterday night按照片保留。",
+      "accepted": [
+        "could she"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 4,
+      "questionType": "fill_blank",
+      "blankLabel": "55",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    }
+  ],
+  "home": "/",
+  "originalId": "19 历年真题/02_2022英语真题.docx",
+  "sourceType": "builtin",
+  "status": "ready",
+  "createdAt": "2026-10-31T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "images": [],
+  "ocrText": "",
+  "version": 2,
+  "sourceRevision": "2022-photos-2026-12-08",
+  "supersedesLegacyTextRepairs": true,
+  "totalScore": 100,
+  "questionOrder": "manual",
+  "documents": [],
+  "materials": [
+    {
+      "id": "cloze",
+      "title": "完形填空 · 父亲的求学路",
+      "questionLabels": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "I go to school by bus every day. It is always very crowded on the bus. It is so ____(26). One day I told my parents that I didn't like taking the bus to school. Then my ____(27) told me about his story. When he was young, he ____(28) in the countryside. It was near a ____(29). So people there had to go out by boat. ____(30) parents didn't have much money, but they let him go to school. Every morning he got up very ____(31). It was dark (黑的). Then he went to take a ____(32). It took him about thirty minutes. Then he had to walk for another twenty minutes. He was always ____(33) because he could have the chance to study, although it was very cold in winter. ____(34) I heard my father's story, I felt very sorry. I ____(35) think like that. From then on I go to school by bus every day happily."
+        }
+      ]
+    },
+    {
+      "id": "reading-1",
+      "title": "Passage 1 · Frogs",
+      "questionLabels": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "Frogs are animals that can live both in water and on land. There are more than 5,000 kinds of frogs on the earth. The earliest known frogs lived about 190 million years ago and the frogs today still look the same."
+        },
+        {
+          "type": "p",
+          "text": "Here are some fun things that you might not know about frogs. Enjoy!"
+        },
+        {
+          "type": "p",
+          "text": "The Biggest and the Smallest Frogs"
+        },
+        {
+          "type": "p",
+          "text": "Some frogs can be very big. The biggest kind of frog is the Goliath Frog in West Africa. Its body can be nearly 30 centimetres long, about the size of a large cat. The Gold Frog and the Poison Frog are the smallest frogs in the world. They are less than 1 centimetre long. Though the Poison Frog is very small, it is not weak at all. It is dangerous. Any animal that eats it will die very soon."
+        },
+        {
+          "type": "p",
+          "text": "The Best Jumpers"
+        },
+        {
+          "type": "p",
+          "text": "Frogs are very good at jumping. They developed jumping legs so that they would not be eaten by other large animals. Using their big strong legs, more frogs can jump over 20 times their own length. It is like a person jumping over about 30.48 metres. The Australian Rocket Frog can even jump over 2 metres, which is 50 times its body length (5.5 centimetres). That might be the reason why frogs are called the best jumpers on the earth."
+        },
+        {
+          "type": "p",
+          "text": "The Cryogenic Animal"
+        },
+        {
+          "type": "p",
+          "text": "Some frogs like the Common Wood Frog have a special ability to live in very cold places. When the temperature goes down, they become ice frogs. Two thirds of their body water freezes. Their hearts stop, and their breathing stops too. You may think they are dead, but in fact they are not. Maybe we humans can learn the way that the frogs do for medical purpose."
+        }
+      ]
+    },
+    {
+      "id": "reading-2",
+      "title": "Passage 2 · Americans’ Meals",
+      "questionLabels": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "Americans usually eat three meals a day. Breakfast usually comes before eight o'clock in the morning. They usually have eggs, some meat, bread, fruit juice and coffee. Lunch is between twelve and one o'clock. It is like a light meal and working people must take lunch with them or get it near workplace."
+        },
+        {
+          "type": "p",
+          "text": "Children in school take sandwiches, fruit, and cookies with them or eat in school. Supper, the main meal, is between six and eight in the evening. People cook it carefully. They may have meat or chicken, turkey and duck. They may all have potatoes or rice, vegetables or salad. The drink is coffee, tea or milk."
+        },
+        {
+          "type": "p",
+          "text": "Then comes the dessert."
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "完成对话 · 预订客房",
+      "questionLabels": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "Customer: I'd like to get a room, please. ____(46)"
+        },
+        {
+          "type": "p",
+          "text": "Receptionist: Friday, Saturday and Sunday nights?"
+        },
+        {
+          "type": "p",
+          "text": "Customer: ____(47) I'll be leaving early Monday morning."
+        },
+        {
+          "type": "p",
+          "text": "Receptionist: We have some single rooms with bath. They're on the third floor, facing the sea."
+        },
+        {
+          "type": "p",
+          "text": "Customer: ____(48)"
+        },
+        {
+          "type": "p",
+          "text": "Receptionist: Thirty dollars a day."
+        },
+        {
+          "type": "p",
+          "text": "Customer: ____(49)"
+        },
+        {
+          "type": "p",
+          "text": "Receptionist: No, we don't, but you will find these rooms comfortable. Every room has a telephone and a TV set."
+        },
+        {
+          "type": "p",
+          "text": "Customer: ____(50) I'll take it."
+        },
+        {
+          "type": "p",
+          "text": "Receptionist: Will you fill in this card here, please?"
+        },
+        {
+          "type": "p",
+          "text": "Customer: Here you are. Do I pay you now?"
+        },
+        {
+          "type": "p",
+          "text": "Receptionist: No. Pay when it is check-out time."
+        }
+      ]
+    }
+  ]
+}

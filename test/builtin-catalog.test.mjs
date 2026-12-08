@@ -8,8 +8,8 @@ import {filterLibrary,libraryGroups} from '../public/library-model.js';
 import {phoneLibraryRowsHTML} from '../public/phone-library.js';
 const catalog=JSON.parse(fs.readFileSync(new URL('../seed/builtin-catalog.json',import.meta.url)));
 const originals=readAllBuiltinSources();
-test('190份3042题唯一归入28个专题，题目、材料、原资料ID及来源完整保留',()=>{
- assert.equal(catalog.length,28);
+test('190份3042题唯一归入29个专题，题目、材料、原资料ID及来源完整保留',()=>{
+ assert.equal(catalog.length,29);
  const organized=applyBuiltinCatalog(structuredClone(originals),catalog);
  assert.equal(organized.length,190);
  assert.equal(organized.reduce((n,d)=>n+d.questions.length,0),3042);
@@ -23,7 +23,7 @@ test('190份3042题唯一归入28个专题，题目、材料、原资料ID及来
 });
 test('同类跨批次资料同目录，阅读、完形与模拟卷归并，旧目录仍能检索',()=>{
  const list=originals.map(d=>metadata(builtins.get(d.id)));
- const groups=libraryGroups(list);assert.equal(groups.length,28);
+ const groups=libraryGroups(list);assert.equal(groups.length,29);
  for(const [topic,count,questions] of [['03 名词',5,152],['16 复合句',4,118],['20 完形填空',9,140],['21 阅读理解',58,290],['27 模拟试卷',2,126]]){
   assert.deepEqual(groups.find(g=>g.topic===topic),{topic,count,questions});
  }
