@@ -19,3 +19,4 @@ await access(new URL('../seed/cloze-sync-supplement.json',import.meta.url));
 await access(new URL('../seed/builtin-catalog.json',import.meta.url));
 
 await access(new URL('../seed/exam-2022-reviewed.json',import.meta.url));
+await access(new URL('../seed/exam-2023-reviewed.json',import.meta.url));

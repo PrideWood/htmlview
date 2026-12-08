@@ -1,0 +1,2556 @@
+{
+  "title": "2023年单招真题 · 英语完整套题",
+  "topic": "19 历年真题",
+  "source": "用户提供的2023年英语真题照片1—7；英语部分共55题、100分，原综合试卷第10—16页。",
+  "id": "builtin-ae0e011eba3bb19f",
+  "notes": [
+    "按7张照片重新校对，保留六大题及1—55原题号，作为一条完整套题展示；沿用既有资料ID。",
+    "照片未附官方答案。答案与中文解析为依据原题补编的参考解答；语音题用方括号标记画线字母。",
+    "第20题保留原C选项My pleasure，不擅自改为With pleasure；原题回应不够规范，暂不唯一计分。",
+    "完形、两篇阅读和完成对话均合并跨页材料；第43题另标明原文画线词cotton，第51—55题保留FOOD CITY表格。"
+  ],
+  "reference": [],
+  "questions": [
+    {
+      "label": "1",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "[h]ire"
+        },
+        {
+          "key": "B",
+          "text": "[h]onest"
+        },
+        {
+          "key": "C",
+          "text": "[h]appen"
+        },
+        {
+          "key": "D",
+          "text": "[h]ere"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "B",
+      "reason": "选B。honest开头的h不发音，单词由元音音素开始；hire、happen、here中画线的h都读/h/。本题比较的是画线字母的实际发音，不比较整个单词的音节或词义。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "single_choice",
+      "blankLabel": "1",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "2",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "m[i]ss"
+        },
+        {
+          "key": "B",
+          "text": "f[i]t"
+        },
+        {
+          "key": "C",
+          "text": "ch[i]ld"
+        },
+        {
+          "key": "D",
+          "text": "h[i]story"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "C",
+      "reason": "选C。child中画线i读/aɪ/，miss、fit和history中的画线i都读/ɪ/。相同元音字母在不同单词中读音可能不同，须比较题目具体标出的部分，不能只看拼写。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "single_choice",
+      "blankLabel": "2",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "3",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "c[ar]d"
+        },
+        {
+          "key": "B",
+          "text": "b[ar]"
+        },
+        {
+          "key": "C",
+          "text": "st[ar]"
+        },
+        {
+          "key": "D",
+          "text": "sh[ar]e"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "D",
+      "reason": "选D。按常见英式读音，card、bar、star中的ar读/ɑː/，share中画线部分读/eə/。share的整体拼写结构与前三词不同；本题按这些具体词的常见读音辨析。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "single_choice",
+      "blankLabel": "3",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "4",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "clo[th]es"
+        },
+        {
+          "key": "B",
+          "text": "bro[th]er"
+        },
+        {
+          "key": "C",
+          "text": "[th]ese"
+        },
+        {
+          "key": "D",
+          "text": "[th]eory"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "D",
+      "reason": "选D。theory中的th读清辅音/θ/，clothes、brother、these中的th通常读浊辅音/ð/。区别在于声带是否振动，不能根据相同的th拼写就判断四词发音一致。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "single_choice",
+      "blankLabel": "4",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "5",
+      "stem": "选出画线字母或字母组合读音与其他三项不同的一项。",
+      "options": [
+        {
+          "key": "A",
+          "text": "bl[oo]d"
+        },
+        {
+          "key": "B",
+          "text": "g[oo]d"
+        },
+        {
+          "key": "C",
+          "text": "l[oo]k"
+        },
+        {
+          "key": "D",
+          "text": "f[oo]t"
+        }
+      ],
+      "context": [],
+      "section": "I 语音题",
+      "answer": "A",
+      "reason": "选A。blood中的oo读/ʌ/，good、look、foot中的oo都读/ʊ/。oo并非只有一种读音，应结合单词记忆；本题不涉及读/uː/的其他oo单词。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "single_choice",
+      "blankLabel": "5",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "6",
+      "stem": "— Let’s go shopping for some orange juice.\n— ____. And we can also buy some coffee for mum.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Excuse me."
+        },
+        {
+          "key": "B",
+          "text": "Never mind."
+        },
+        {
+          "key": "C",
+          "text": "Good idea."
+        },
+        {
+          "key": "D",
+          "text": "I’m sorry."
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。Let’s ...是在提出购物建议，后句又补充可以给妈妈买咖啡，说明说话者赞同这项提议。Good idea意为“好主意”，符合语境；其余分别用于打扰、宽慰或道歉。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "6",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "7",
+      "stem": "Tom, carrots are good for ____ eyes. Please eat some.",
+      "options": [
+        {
+          "key": "A",
+          "text": "my"
+        },
+        {
+          "key": "B",
+          "text": "their"
+        },
+        {
+          "key": "C",
+          "text": "her"
+        },
+        {
+          "key": "D",
+          "text": "your"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。Tom是句首称呼，后面的Please eat some直接向Tom说话，所以eyes前应填第二人称物主限定词your，表示“你的眼睛”。my、their、her与这一直接对话的人称不符。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "7",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        1
+      ]
+    },
+    {
+      "label": "8",
+      "stem": "In a restaurant, people usually choose food and drink from the ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "menu"
+        },
+        {
+          "key": "B",
+          "text": "book"
+        },
+        {
+          "key": "C",
+          "text": "newspaper"
+        },
+        {
+          "key": "D",
+          "text": "magazine"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。句意是在餐馆里，人们通常从菜单上挑选食物和饮料。menu意为“菜单”，与restaurant、food and drink构成明确的场景联系；书、报纸和杂志都不是这里点餐的依据。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "8",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "9",
+      "stem": "That machine is broken. It will ____ tomorrow.",
+      "options": [
+        {
+          "key": "A",
+          "text": "repaired"
+        },
+        {
+          "key": "B",
+          "text": "be repaired"
+        },
+        {
+          "key": "C",
+          "text": "is repaired"
+        },
+        {
+          "key": "D",
+          "text": "was repaired"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。机器是被修理的对象，需要被动语态；will后接动词原形，因此一般将来时的被动结构为will be＋过去分词，填be repaired。A缺少be，C、D中的is和was不能直接接在will后。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "9",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "10",
+      "stem": "It is going to rain. Take an umbrella ____ you.",
+      "options": [
+        {
+          "key": "A",
+          "text": "with"
+        },
+        {
+          "key": "B",
+          "text": "at"
+        },
+        {
+          "key": "C",
+          "text": "in"
+        },
+        {
+          "key": "D",
+          "text": "from"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。take something with somebody表示“某人随身带上某物”，所以这里是Take an umbrella with you，意思是随身带把伞。at、in、from均不能表达题中随身携带的关系。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "10",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "11",
+      "stem": "This street is much ____ than that one.",
+      "options": [
+        {
+          "key": "A",
+          "text": "wide"
+        },
+        {
+          "key": "B",
+          "text": "widely"
+        },
+        {
+          "key": "C",
+          "text": "wider"
+        },
+        {
+          "key": "D",
+          "text": "widest"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。than提示两条街道之间的比较，应使用形容词wide的比较级wider；much可以放在比较级前加强程度，表示“宽得多”。widely是副词，widest是最高级，均不合此结构。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "11",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "12",
+      "stem": "— Wang Yaping is the first woman ____ taught lessons in space.\n— It’s amazing.",
+      "options": [
+        {
+          "key": "A",
+          "text": "what"
+        },
+        {
+          "key": "B",
+          "text": "that"
+        },
+        {
+          "key": "C",
+          "text": "where"
+        },
+        {
+          "key": "D",
+          "text": "when"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。空后是修饰woman的定语从句，缺少taught的主语，需要指代人的关系代词；先行词又受the first修饰，所给选项中用that。where、when作状语，what不能作这里的关系代词。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "12",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "13",
+      "stem": "There ____ some good advice on how to reduce air pollution on the Internet.",
+      "options": [
+        {
+          "key": "A",
+          "text": "has"
+        },
+        {
+          "key": "B",
+          "text": "are"
+        },
+        {
+          "key": "C",
+          "text": "have"
+        },
+        {
+          "key": "D",
+          "text": "is"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。本句使用there be结构表示“有”。advice是不可数名词，即使前面有some，be动词仍用单数is。has和have不用于这一there be句式，are则与不可数名词advice不一致。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "13",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "14",
+      "stem": "— You play the piano so well. ____ do you take piano lessons?\n— Twice a week.",
+      "options": [
+        {
+          "key": "A",
+          "text": "How long"
+        },
+        {
+          "key": "B",
+          "text": "How many"
+        },
+        {
+          "key": "C",
+          "text": "How often"
+        },
+        {
+          "key": "D",
+          "text": "How much"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。Twice a week意为“每周两次”，说明动作发生的频率，应使用How often提问。How long询问时间长短，How many询问可数数量，How much询问金额或不可数数量，均与回答不符。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "14",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "15",
+      "stem": "Uncle Liao does well in ____ jokes to make fun.",
+      "options": [
+        {
+          "key": "A",
+          "text": "telling"
+        },
+        {
+          "key": "B",
+          "text": "tell"
+        },
+        {
+          "key": "C",
+          "text": "told"
+        },
+        {
+          "key": "D",
+          "text": "to tell"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。do well in表示“在……方面做得好”，其中in是介词，后面接动词时要用动名词telling；tell jokes是“讲笑话”。原题的to make fun照录，判断空格的关键仍是介词in后的形式。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "15",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "16",
+      "stem": "Mr Smith didn’t give us a lecture ____ he was ill in bed.",
+      "options": [
+        {
+          "key": "A",
+          "text": "but"
+        },
+        {
+          "key": "B",
+          "text": "and"
+        },
+        {
+          "key": "C",
+          "text": "so"
+        },
+        {
+          "key": "D",
+          "text": "because"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。前半句说史密斯先生没有给我们作讲座，后半句说他卧病在床，后者解释前者的原因，因此用because引导原因状语从句。so引出结果，其连接方向与原句不符；but表示转折，and表示并列。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "16",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "17",
+      "stem": "My mom wants ____ me to Shanghai Disney when the National Day comes.",
+      "options": [
+        {
+          "key": "A",
+          "text": "take"
+        },
+        {
+          "key": "B",
+          "text": "to take"
+        },
+        {
+          "key": "C",
+          "text": "took"
+        },
+        {
+          "key": "D",
+          "text": "takes"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。want to do something意为“想要做某事”，所以wants后接不定式to take；后面的me是take的宾语。句意是妈妈想在国庆节到来时带我去上海迪士尼，不能把take写成过去式或第三人称单数。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "17",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "18",
+      "stem": "There is more space in the high-speed train (高铁) and the travel becomes more ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "serious"
+        },
+        {
+          "key": "B",
+          "text": "boring"
+        },
+        {
+          "key": "C",
+          "text": "dangerous"
+        },
+        {
+          "key": "D",
+          "text": "comfortable"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。前句说高铁上空间更大，后句顺承表达旅行变得更加舒适，因此选comfortable。becomes后可接形容词作表语，more comfortable是比较级；其他三个形容词在此因果语境下不合适。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "18",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        2
+      ]
+    },
+    {
+      "label": "19",
+      "stem": "— Could you tell me ____ we can start a conversation with a stranger?\n— Talking about weather is a good choice.",
+      "options": [
+        {
+          "key": "A",
+          "text": "how"
+        },
+        {
+          "key": "B",
+          "text": "why"
+        },
+        {
+          "key": "C",
+          "text": "what"
+        },
+        {
+          "key": "D",
+          "text": "who"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。回答“谈论天气是不错的选择”提供的是开启谈话的方法，所以宾语从句用how，意为“怎样”。从句we can start a conversation已经有完整的主谓宾结构，无需what或who补作成分。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "19",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "20",
+      "stem": "— Could you please help me with my Chinese this Sunday?\n— ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "You’re fool."
+        },
+        {
+          "key": "B",
+          "text": "Don’t worry."
+        },
+        {
+          "key": "C",
+          "text": "My pleasure."
+        },
+        {
+          "key": "D",
+          "text": "It’s wrong."
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "参考C，但本题暂不唯一计分。对方尚在请求帮助，规范答应通常说With pleasure；原C是My pleasure，通常用来回应感谢。B可表达安慰，却未清楚答应帮助；A、D不合适。保留原选项，等待官方答案或命题说明。",
+      "accepted": [],
+      "invalid": true,
+      "ambiguous": true,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": false,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "20",
+      "groupId": "",
+      "reviewStatus": "pending",
+      "examNote": "原C为My pleasure，规范答应请求通常用With pleasure。缺少官方答案说明，参考C并暂不唯一计分。",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "21",
+      "stem": "Some students are going to ____ the central park. Let’s join them.",
+      "options": [
+        {
+          "key": "A",
+          "text": "cut up"
+        },
+        {
+          "key": "B",
+          "text": "clean up"
+        },
+        {
+          "key": "C",
+          "text": "look up"
+        },
+        {
+          "key": "D",
+          "text": "give up"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。clean up意为“清理、打扫干净”，可接the central park作宾语，符合学生参与公园清洁的语境。cut up是切碎，look up是查阅或抬头看，give up是放弃，均不符合这里的活动内容。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "21",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "22",
+      "stem": "— Excuse me, when did you leave Shaanxi province?\n— I ____ two years ago.",
+      "options": [
+        {
+          "key": "A",
+          "text": "left"
+        },
+        {
+          "key": "B",
+          "text": "has left"
+        },
+        {
+          "key": "C",
+          "text": "leave"
+        },
+        {
+          "key": "D",
+          "text": "is left"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "A",
+      "reason": "选A。two years ago是明确的过去时间状语，应使用一般过去时，leave的过去式为left。has left是现在完成时且与I人称也不一致；leave为原形，is left为被动形式，都不符合此处叙述。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "22",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "23",
+      "stem": "The question is ____ difficult ____ few students can answer it.",
+      "options": [
+        {
+          "key": "A",
+          "text": "such; that"
+        },
+        {
+          "key": "B",
+          "text": "too; to"
+        },
+        {
+          "key": "C",
+          "text": "so; that"
+        },
+        {
+          "key": "D",
+          "text": "very; to"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "C",
+      "reason": "选C。so＋形容词＋that从句表示“如此……以至于……”，这里是题目如此难，以至于很少有学生能回答。too ... to后需接动词原形，不能接few students can answer it这一完整句子；such不能直接修饰difficult。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "23",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "24",
+      "stem": "Yesterday, the old man ____ ill and was sent to see a doctor.",
+      "options": [
+        {
+          "key": "A",
+          "text": "were"
+        },
+        {
+          "key": "B",
+          "text": "was"
+        },
+        {
+          "key": "C",
+          "text": "is"
+        },
+        {
+          "key": "D",
+          "text": "are"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "B",
+      "reason": "选B。Yesterday表明事情发生在过去，主语the old man为第三人称单数，因此be动词用was；后面的was sent也与过去时间一致。were和are在人称数上不符，is则时态不符。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "24",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "25",
+      "stem": "— Could you please tell me ____?\n— At the supermarket across from our school.",
+      "options": [
+        {
+          "key": "A",
+          "text": "where can I buy some masks"
+        },
+        {
+          "key": "B",
+          "text": "while I can buy some masks"
+        },
+        {
+          "key": "C",
+          "text": "while can I buy some masks"
+        },
+        {
+          "key": "D",
+          "text": "where I can buy some masks"
+        }
+      ],
+      "context": [],
+      "section": "II 基础选择",
+      "answer": "D",
+      "reason": "选D。回答给出购买地点，连接词应为where；tell me后接宾语从句，语序应为“主语＋谓语”，即where I can buy some masks。A使用疑问倒装语序，B、C的while也不能询问地点。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 1,
+      "questionType": "single_choice",
+      "blankLabel": "25",
+      "groupId": "",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3
+      ]
+    },
+    {
+      "label": "26",
+      "stem": "根据短文内容，选出能填入第26空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "have"
+        },
+        {
+          "key": "B",
+          "text": "celebrate"
+        },
+        {
+          "key": "C",
+          "text": "attend"
+        },
+        {
+          "key": "D",
+          "text": "know"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "B",
+      "reason": "选B。前文主题是工作场所的庆祝活动，special moments表示人生中的特殊时刻，celebrate special moments意为“庆祝特殊时刻”。have、attend、know都不能像celebrate这样准确表达聚会的目的。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "26",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "27",
+      "stem": "根据短文内容，选出能填入第27空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "farewell"
+        },
+        {
+          "key": "B",
+          "text": "banquet"
+        },
+        {
+          "key": "C",
+          "text": "welcome"
+        },
+        {
+          "key": "D",
+          "text": "birthday"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "C",
+      "reason": "选C。空后说明聚会是为new employees举办，以帮助他们更好地了解同事，因此是welcome parties，即迎新聚会。farewell是告别，birthday是生日；banquet本身指宴会，不符合这里的迎新目的。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "27",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "28",
+      "stem": "根据短文内容，选出能填入第28空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "monthly"
+        },
+        {
+          "key": "B",
+          "text": "daily"
+        },
+        {
+          "key": "C",
+          "text": "weekend"
+        },
+        {
+          "key": "D",
+          "text": "yearly"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "A",
+      "reason": "选A。句末born in that month说明聚会面向当月出生的员工，因此公司按月举行生日聚会，monthly意为“每月的”。daily、weekend、yearly与that month提供的时间范围不匹配。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "28",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "29",
+      "stem": "根据短文内容，选出能填入第29空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "informal"
+        },
+        {
+          "key": "B",
+          "text": "unusual"
+        },
+        {
+          "key": "C",
+          "text": "special"
+        },
+        {
+          "key": "D",
+          "text": "common"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "D",
+      "reason": "选D。后文介绍公司在新年前后举行年会的一般安排，所以It is common for companies to ...表示“公司这样做很常见”。unusual表示不常见，informal表示不正式，special表示特别，均不符合本段的概括语气。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "29",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "30",
+      "stem": "根据短文内容，选出能填入第30空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "succeed"
+        },
+        {
+          "key": "B",
+          "text": "successful"
+        },
+        {
+          "key": "C",
+          "text": "success"
+        },
+        {
+          "key": "D",
+          "text": "successfully"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "C",
+      "reason": "选C。the past year’s是所有格结构，后面应接名词；success表示“成功、成就”，与庆祝过去一年的成绩相符。succeed是动词，successful是形容词，successfully是副词，均不适合此处词性要求。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "30",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "31",
+      "stem": "根据短文内容，选出能填入第31空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "make"
+        },
+        {
+          "key": "B",
+          "text": "have made"
+        },
+        {
+          "key": "C",
+          "text": "making"
+        },
+        {
+          "key": "D",
+          "text": "are made"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "D",
+      "reason": "选D。Speeches是被发表的对象，应使用被动语态；一般现在时复数主语对应are made。make a speech意为“发表演讲”，变为被动后是speeches are made，其后不定式说明演讲的目的。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "31",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "32",
+      "stem": "根据短文内容，选出能填入第32空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "all"
+        },
+        {
+          "key": "B",
+          "text": "outstanding"
+        },
+        {
+          "key": "C",
+          "text": "lucky"
+        },
+        {
+          "key": "D",
+          "text": "new"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "B",
+      "reason": "选B。前句提到总结公司的重大成就，接着说表扬员工，outstanding employees意为“优秀员工”，符合年会表彰的语境。lucky、new分别强调幸运和新入职；all没有表现表彰优秀贡献的重点。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "32",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "33",
+      "stem": "根据短文内容，选出能填入第33空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "other"
+        },
+        {
+          "key": "B",
+          "text": "another"
+        },
+        {
+          "key": "C",
+          "text": "the other"
+        },
+        {
+          "key": "D",
+          "text": "others"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "A",
+      "reason": "选A。空格后activities是复数名词，other activities表示除跳舞、唱歌以外的其他活动。another通常修饰单数可数名词，others本身是代词不再接名词，the other则含特定剩余范围，原文没有这样的限定。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "33",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "34",
+      "stem": "根据短文内容，选出能填入第34空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "company"
+        },
+        {
+          "key": "B",
+          "text": "party"
+        },
+        {
+          "key": "C",
+          "text": "opportunity"
+        },
+        {
+          "key": "D",
+          "text": "room"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "C",
+      "reason": "选C。provide a good opportunity for somebody to do something表示“为某人做某事提供好机会”。活动使员工有机会更好地了解彼此，符合opportunity的含义；其他名词无法准确表达这种交流机会。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "34",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "35",
+      "stem": "根据短文内容，选出能填入第35空的最佳答案。",
+      "options": [
+        {
+          "key": "A",
+          "text": "make"
+        },
+        {
+          "key": "B",
+          "text": "improve"
+        },
+        {
+          "key": "C",
+          "text": "reduce"
+        },
+        {
+          "key": "D",
+          "text": "handle"
+        }
+      ],
+      "context": [],
+      "section": "III 完形填空",
+      "answer": "B",
+      "reason": "选B。working efficiency表示“工作效率”，良好的员工关系能提高工作效率，所以用improve。reduce表示降低，与本段强调庆祝活动益处的方向相反；make、handle不能表达这里的提升含义。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 3,
+      "questionType": "cloze",
+      "blankLabel": "35",
+      "groupId": "cloze",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        3,
+        4
+      ]
+    },
+    {
+      "label": "36",
+      "stem": "According to the passage, a friend having a white day may feel ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "happy"
+        },
+        {
+          "key": "B",
+          "text": "sad"
+        },
+        {
+          "key": "C",
+          "text": "confused"
+        },
+        {
+          "key": "D",
+          "text": "angry"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "A",
+      "reason": "选A。原文把a white day解释为a lucky day，并说明白色与pure and happy相关，所以有这种一天的朋友会感到开心。文中的confused指听到这个说法而不懂其含义的听者，并不是朋友本人的感受。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "36",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "37",
+      "stem": "You are a ____ in the company, so you are inexperienced and have a lot to learn.",
+      "options": [
+        {
+          "key": "A",
+          "text": "green thumb"
+        },
+        {
+          "key": "B",
+          "text": "green finger"
+        },
+        {
+          "key": "C",
+          "text": "green hand"
+        },
+        {
+          "key": "D",
+          "text": "a green arm"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "C",
+      "reason": "选C。文章直接解释a green hand为an inexperienced person，即没有经验的新手，与题干inexperienced and have a lot to learn对应。green thumb是园艺方面的天赋，不能替代表示新人的green hand。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "37",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "38",
+      "stem": "According to the idioms, a healthy person should look ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "white"
+        },
+        {
+          "key": "B",
+          "text": "pink"
+        },
+        {
+          "key": "C",
+          "text": "yellow"
+        },
+        {
+          "key": "D",
+          "text": "orange"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "B",
+      "reason": "选B。原文明确说in the pink means very healthy，因此本题按文章所讲的习语选pink。这是对固定表达含义的考查，不能据此把实际肤色当作判断一个人健康状况的标准。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "38",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "39",
+      "stem": "In European countries, the color of ____ has the meaning of “happy and lucky”.",
+      "options": [
+        {
+          "key": "A",
+          "text": "white"
+        },
+        {
+          "key": "B",
+          "text": "blue"
+        },
+        {
+          "key": "C",
+          "text": "red"
+        },
+        {
+          "key": "D",
+          "text": "green"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "A",
+      "reason": "选A。文中先说white被视为pure and happy，接着把a white day解释为a lucky day，所以题目中的happy and lucky对应white。判断依据是本文对习语的解释，其他颜色没有相应信息。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "39",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "40",
+      "stem": "____ means “a talent for gardening”.",
+      "options": [
+        {
+          "key": "A",
+          "text": "“A red hand”"
+        },
+        {
+          "key": "B",
+          "text": "“A green hand”"
+        },
+        {
+          "key": "C",
+          "text": "“A white hand”"
+        },
+        {
+          "key": "D",
+          "text": "“A green thumb”"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 1",
+      "answer": "D",
+      "reason": "选D。原文直接给出a green thumb means a talent for gardening，即具有园艺天赋。a green hand表示缺乏经验的人，虽然同样含green，意思却不同；其余选项也不是文中对应园艺才能的表达。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "40",
+      "groupId": "reading-1",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        4,
+        5
+      ]
+    },
+    {
+      "label": "41",
+      "stem": "The thief was trying to get ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "his neighbor"
+        },
+        {
+          "key": "B",
+          "text": "his neighbor’s doorbell"
+        },
+        {
+          "key": "C",
+          "text": "some cotton"
+        },
+        {
+          "key": "D",
+          "text": "a door with a bell on it"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "B",
+      "reason": "选B。首段交代小偷想steal the bell on his neighbor’s door，即偷邻居门上的铃，所以目标是his neighbor’s doorbell。棉花只是他后来塞耳朵的工具，他也并不想偷走邻居本人或整扇门。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "41",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "42",
+      "stem": "The thief put some cotton in his ears. He thought it would be ____ for him to steal the doorbell.",
+      "options": [
+        {
+          "key": "A",
+          "text": "safe"
+        },
+        {
+          "key": "B",
+          "text": "difficult"
+        },
+        {
+          "key": "C",
+          "text": "dangerous"
+        },
+        {
+          "key": "D",
+          "text": "uneasy"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "A",
+      "reason": "选A。小偷塞住自己的耳朵后，以为听不见铃声就不会被发现，因此他主观上认为偷铃会安全，选safe。题干He thought问的是小偷的错误想法，并不是说这种做法实际上安全。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "42",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "43",
+      "stem": "What’s the meaning of the underlined word in paragraph 2?\n（原文画线词：cotton）",
+      "options": [
+        {
+          "key": "A",
+          "text": "咖啡"
+        },
+        {
+          "key": "B",
+          "text": "想法"
+        },
+        {
+          "key": "C",
+          "text": "声音"
+        },
+        {
+          "key": "D",
+          "text": "棉花"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "D",
+      "reason": "选D。画线词是cotton，所在句是I’ll put some cotton in my ears，意为“我要在耳朵里塞些棉花”。结合后句听不见声音可知是用来堵耳的棉花，而不是coffee、idea或noise。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "43",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "44",
+      "stem": "The neighbor hit the thief to ____.",
+      "options": [
+        {
+          "key": "A",
+          "text": "be his teacher"
+        },
+        {
+          "key": "B",
+          "text": "praise him for stealing"
+        },
+        {
+          "key": "C",
+          "text": "help him with the bell"
+        },
+        {
+          "key": "D",
+          "text": "give him lessons"
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "D",
+      "reason": "选D。邻居喊I’ll teach you a lesson，意思是“我要给你个教训”，然后打了小偷的鼻子。原D选项give him lessons用语不如teach him a lesson贴切，但在所给选项中最接近惩戒之意，并非真的担任老师。",
+      "accepted": [
+        "D"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "44",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "45",
+      "stem": "Which of the following is TRUE?",
+      "options": [
+        {
+          "key": "A",
+          "text": "The thief understood why he was hit on the nose by the neighbor."
+        },
+        {
+          "key": "B",
+          "text": "The thief knew the reasons why the neighbor came out."
+        },
+        {
+          "key": "C",
+          "text": "The thief thought the neighbor couldn’t hear the noise the bell made."
+        },
+        {
+          "key": "D",
+          "text": "The thief didn’t want to know why the neighbor ran out."
+        }
+      ],
+      "context": [],
+      "section": "IV 阅读理解 · Passage 2",
+      "answer": "C",
+      "reason": "选C。小偷把自己的耳朵堵住，就误以为邻居也听不到铃声；这是“掩耳盗铃”的错误推理。末段说他不知道邻居如何发现，还在疑惑对方为何出来，排除A、B、D，因此C符合故事情节。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "reading",
+      "blankLabel": "45",
+      "groupId": "reading-2",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        5,
+        6
+      ]
+    },
+    {
+      "label": "46",
+      "stem": "根据对话情景，选择能填入第46空的句子；每句话只能用一次。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn left again at the first turning."
+        },
+        {
+          "key": "B",
+          "text": "Why don’t we go there together?"
+        },
+        {
+          "key": "C",
+          "text": "I’m Lin Yang from IT Class, Grade 1."
+        },
+        {
+          "key": "D",
+          "text": "How long do you plan to work there?"
+        },
+        {
+          "key": "E",
+          "text": "That’s very kind of you!"
+        },
+        {
+          "key": "F",
+          "text": "Can you tell me where it is?"
+        },
+        {
+          "key": "G",
+          "text": "I have learned a lot."
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "C",
+      "reason": "选C。Ella刚介绍了自己的姓名及新生身份，Lin Yang应先作自我介绍，I’m Lin Yang from IT Class, Grade 1符合见面问候的衔接。其他选项都不能介绍回应者身份，放在这里也与后续问路情景不相接。",
+      "accepted": [
+        "C"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "matching",
+      "blankLabel": "46",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "47",
+      "stem": "根据对话情景，选择能填入第47空的句子；每句话只能用一次。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn left again at the first turning."
+        },
+        {
+          "key": "B",
+          "text": "Why don’t we go there together?"
+        },
+        {
+          "key": "C",
+          "text": "I’m Lin Yang from IT Class, Grade 1."
+        },
+        {
+          "key": "D",
+          "text": "How long do you plan to work there?"
+        },
+        {
+          "key": "E",
+          "text": "That’s very kind of you!"
+        },
+        {
+          "key": "F",
+          "text": "Can you tell me where it is?"
+        },
+        {
+          "key": "G",
+          "text": "I have learned a lot."
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "F",
+      "reason": "选F。Ella说自己需要去图书馆，下一句Lin Yang以Of course开头并详细指路，因此这里应提出询问图书馆位置的请求。Can you tell me where it is中的it指前句提到的library。",
+      "accepted": [
+        "F"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "matching",
+      "blankLabel": "47",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "48",
+      "stem": "根据对话情景，选择能填入第48空的句子；每句话只能用一次。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn left again at the first turning."
+        },
+        {
+          "key": "B",
+          "text": "Why don’t we go there together?"
+        },
+        {
+          "key": "C",
+          "text": "I’m Lin Yang from IT Class, Grade 1."
+        },
+        {
+          "key": "D",
+          "text": "How long do you plan to work there?"
+        },
+        {
+          "key": "E",
+          "text": "That’s very kind of you!"
+        },
+        {
+          "key": "F",
+          "text": "Can you tell me where it is?"
+        },
+        {
+          "key": "G",
+          "text": "I have learned a lot."
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "A",
+      "reason": "选A。这里位于连续指路说明中，前面已经说沿路走并右转，后面说图书馆在左边，所以应再补充一次转向。Turn left again at the first turning表示在第一个拐弯处再次左转，与整个路线说明连贯。",
+      "accepted": [
+        "A"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "matching",
+      "blankLabel": "48",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "49",
+      "stem": "根据对话情景，选择能填入第49空的句子；每句话只能用一次。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn left again at the first turning."
+        },
+        {
+          "key": "B",
+          "text": "Why don’t we go there together?"
+        },
+        {
+          "key": "C",
+          "text": "I’m Lin Yang from IT Class, Grade 1."
+        },
+        {
+          "key": "D",
+          "text": "How long do you plan to work there?"
+        },
+        {
+          "key": "E",
+          "text": "That’s very kind of you!"
+        },
+        {
+          "key": "F",
+          "text": "Can you tell me where it is?"
+        },
+        {
+          "key": "G",
+          "text": "I have learned a lot."
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "B",
+      "reason": "选B。Ella说you lost me there，表示自己没跟上复杂的指路说明。Lin Yang提出Why don’t we go there together，建议一起过去，可以解决她不清楚路线的问题，也能引出下一句Really的惊喜反应。",
+      "accepted": [
+        "B"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "matching",
+      "blankLabel": "49",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "50",
+      "stem": "根据对话情景，选择能填入第50空的句子；每句话只能用一次。",
+      "options": [
+        {
+          "key": "A",
+          "text": "Turn left again at the first turning."
+        },
+        {
+          "key": "B",
+          "text": "Why don’t we go there together?"
+        },
+        {
+          "key": "C",
+          "text": "I’m Lin Yang from IT Class, Grade 1."
+        },
+        {
+          "key": "D",
+          "text": "How long do you plan to work there?"
+        },
+        {
+          "key": "E",
+          "text": "That’s very kind of you!"
+        },
+        {
+          "key": "F",
+          "text": "Can you tell me where it is?"
+        },
+        {
+          "key": "G",
+          "text": "I have learned a lot."
+        }
+      ],
+      "context": [],
+      "section": "V 完成对话",
+      "answer": "E",
+      "reason": "选E。Lin Yang主动提出一起去图书馆，Ella先说Really表示惊喜，再用That’s very kind of you表达感谢，符合对帮助的自然回应。其余选项或提供路线、或介绍身份，都不适合作为这段对话的结束。",
+      "accepted": [
+        "E"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "choice",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "matching",
+      "blankLabel": "50",
+      "groupId": "dialogue",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        6,
+        7
+      ]
+    },
+    {
+      "label": "51",
+      "stem": "根据 FOOD CITY 表格完成句子，每空只填1个单词。\nFLOOR | FOOD\n4F | Japanese Restaurants. (3 restaurants)\n3F | Chinese Restaurants. (Sichuan cuisine, Shaanxi cuisine)\n2F | Italian Restaurants. (4 restaurants)\n1F | Fast Food Restaurants. (6 restaurants)\n\nIf your friends want to try Shaanxi cuisine, you should go to the ____ floor.",
+      "options": [],
+      "context": [],
+      "section": "VI 完成句子",
+      "answer": "third",
+      "reason": "填third。表格中Shaanxi cuisine在Chinese Restaurants一行，对应楼层为3F；句中空后有floor，应填序数词third，表示“三楼”。不能直接填基数词three，也不应把整段the third floor填进一个空。",
+      "accepted": [
+        "third"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "short_answer",
+      "blankLabel": "51",
+      "groupId": "food-city",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "52",
+      "stem": "根据 FOOD CITY 表格完成句子，每空只填1个单词。\nFLOOR | FOOD\n4F | Japanese Restaurants. (3 restaurants)\n3F | Chinese Restaurants. (Sichuan cuisine, Shaanxi cuisine)\n2F | Italian Restaurants. (4 restaurants)\n1F | Fast Food Restaurants. (6 restaurants)\n\nIf your friends want to have fast food, you have ____ restaurants to choose from.",
+      "options": [],
+      "context": [],
+      "section": "VI 完成句子",
+      "answer": "six",
+      "reason": "填six。表格显示1F是Fast Food Restaurants，括号内写6 restaurants，因此有六家餐厅可选。空格修饰复数名词restaurants，用表示数量的基数词six，而不是表示顺序的sixth。",
+      "accepted": [
+        "six",
+        "6"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "short_answer",
+      "blankLabel": "52",
+      "groupId": "food-city",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "53",
+      "stem": "根据 FOOD CITY 表格完成句子，每空只填1个单词。\nFLOOR | FOOD\n4F | Japanese Restaurants. (3 restaurants)\n3F | Chinese Restaurants. (Sichuan cuisine, Shaanxi cuisine)\n2F | Italian Restaurants. (4 restaurants)\n1F | Fast Food Restaurants. (6 restaurants)\n\nThe word “cuisine” in Chinese means ____.",
+      "options": [],
+      "context": [],
+      "section": "VI 完成句子",
+      "answer": "菜系",
+      "reason": "填“菜系”。表中把Sichuan cuisine和Shaanxi cuisine列在Chinese Restaurants下，分别指四川菜系和陕西菜系。cuisine在这里指某一地区特色的烹饪或菜肴风格，结合表格译为“菜系”最贴切。",
+      "accepted": [
+        "菜系",
+        "菜肴",
+        "烹饪风格"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "short_answer",
+      "blankLabel": "53",
+      "groupId": "food-city",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "54",
+      "stem": "根据 FOOD CITY 表格完成句子，每空只填1个单词。\nFLOOR | FOOD\n4F | Japanese Restaurants. (3 restaurants)\n3F | Chinese Restaurants. (Sichuan cuisine, Shaanxi cuisine)\n2F | Italian Restaurants. (4 restaurants)\n1F | Fast Food Restaurants. (6 restaurants)\n\nIf you like ____ food, you may go to the second floor.",
+      "options": [],
+      "context": [],
+      "section": "VI 完成句子",
+      "answer": "Italian",
+      "reason": "填Italian。表格第二层2F对应Italian Restaurants，所以想吃意大利食物可以去二楼。Italian在这里是修饰food的形容词，首字母应大写；Italy是国家名，不能直接替代此处的国籍形容词。",
+      "accepted": [
+        "Italian"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "short_answer",
+      "blankLabel": "54",
+      "groupId": "food-city",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    },
+    {
+      "label": "55",
+      "stem": "根据 FOOD CITY 表格完成句子，每空只填1个单词。\nFLOOR | FOOD\n4F | Japanese Restaurants. (3 restaurants)\n3F | Chinese Restaurants. (Sichuan cuisine, Shaanxi cuisine)\n2F | Italian Restaurants. (4 restaurants)\n1F | Fast Food Restaurants. (6 restaurants)\n\nIf your friends are on the fourth floor, they may want to try ____ food.",
+      "options": [],
+      "context": [],
+      "section": "VI 完成句子",
+      "answer": "Japanese",
+      "reason": "填Japanese。表格4F对应Japanese Restaurants，说明四楼供应日本料理，所以空格应填形容词Japanese来修饰food。注意Japanese首字母大写；Japan是国家名，不是本题所需的形容词形式。",
+      "accepted": [
+        "Japanese"
+      ],
+      "invalid": false,
+      "ambiguous": false,
+      "mode": "input",
+      "enrichment": [],
+      "reviewed": true,
+      "score": 2,
+      "questionType": "short_answer",
+      "blankLabel": "55",
+      "groupId": "food-city",
+      "reviewStatus": "ok",
+      "examNote": "",
+      "sourcePhotoNumbers": [
+        7
+      ]
+    }
+  ],
+  "home": "/",
+  "originalId": "19 历年真题/03_2023英语真题.docx",
+  "sourceType": "builtin",
+  "status": "ready",
+  "createdAt": "2026-10-31T00:00:00.000Z",
+  "updatedAt": "2026-12-08T00:00:00.000Z",
+  "images": [],
+  "ocrText": "",
+  "version": 2,
+  "sourceRevision": "2023-photos-2026-12-08",
+  "supersedesLegacyTextRepairs": true,
+  "totalScore": 100,
+  "questionOrder": "manual",
+  "documents": [],
+  "materials": [
+    {
+      "id": "cloze",
+      "title": "完形填空 · Workplace Celebrations",
+      "questionLabels": [
+        "26",
+        "27",
+        "28",
+        "29",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "Workplace celebrations of any type are a good way of creating good working environment. People enjoy parties as a way to ____(26) special moments in their lives. Some companies hold ____(27) parties for new employees to help them know their co-workers better. Some companies hold ____(28) office birthday parties for all the employees born in that month."
+        },
+        {
+          "type": "p",
+          "text": "It is ____(29) for companies to hold an annual meeting around the New Year. The purpose is to celebrate the past year’s ____(30), and to look forward to the next year. Speeches ____(31) to summarize the company’s big achievements. And it is to praise ____(32) employees as well. There might also be a lucky draw, and very often there will be dancing, singing and ____(33) activities. These activities provide a good ____(34) for the employees to know each other better. Good relationships between employees in return can ____(35) working efficiency. Workplace celebrations have become an essential part of company culture nowadays."
+        }
+      ]
+    },
+    {
+      "id": "reading-1",
+      "title": "Passage 1 · Color Idioms",
+      "questionLabels": [
+        "36",
+        "37",
+        "38",
+        "39",
+        "40"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "Different colors have different meanings in English. If a friend tells you that today is his white day, you may get confused. In European countries, white is regarded as pure and happy, so “a white day” is actually “a lucky day”. “Days marked with a white stone” simply refers to “happy days”. While “a green thumb” means “a talent for gardening”, “a green hand” has nothing to do with plants, but means “an inexperienced person”. Besides, “a yellow look” is “a suspicious look” and “in the pink” means “very healthy”."
+        }
+      ]
+    },
+    {
+      "id": "reading-2",
+      "title": "Passage 2 · The Foolish Thief",
+      "questionLabels": [
+        "41",
+        "42",
+        "43",
+        "44",
+        "45"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "Long long ago, there was a very foolish thief. Do you know what he did one day? When he wanted to steal the bell on his neighbor’s door, he walked up to the door, took hold of the bell and pulled hard. The bell made a very loud noise. The thief was afraid and went home."
+        },
+        {
+          "type": "p",
+          "text": "Then he sat down to think, “I must do something about the noise,” he said. He thought and thought. At last he had an idea. “Ah, I’ll put some cotton in my ears. Then I won’t be able to hear the noise.” The next day he went to the door of his neighbor, and took hold of the bell. This time he pulled even harder. The bell rang loudly, but the thief did not hear anything. With another hard pull he got the bell out. Just then the neighbor came running out."
+        },
+        {
+          "type": "p",
+          "text": "“Steal my bell? I’ll teach you a lesson,” the angry man shouted. And he hit the thief on the nose."
+        },
+        {
+          "type": "p",
+          "text": "The foolish thief did not know how the neighbor found out he was stealing the bell. “Why did he come out just then?” he wondered."
+        }
+      ]
+    },
+    {
+      "id": "dialogue",
+      "title": "完成对话 · Asking the Way",
+      "questionLabels": [
+        "46",
+        "47",
+        "48",
+        "49",
+        "50"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "Ella Baker: Good morning! I’m Ella Baker, a new student here."
+        },
+        {
+          "type": "p",
+          "text": "Lin Yang: Good morning! ____(46)"
+        },
+        {
+          "type": "p",
+          "text": "Ella Baker: I need to go to the library. ____(47)"
+        },
+        {
+          "type": "p",
+          "text": "Lin Yang: Of course. Keep going in this direction and turn left at Teaching Building 1. Then go along the road and turn right. ____(48) Then you will see the library on your left."
+        },
+        {
+          "type": "p",
+          "text": "Ella Baker: Keep going and turn left at...you lost me there."
+        },
+        {
+          "type": "p",
+          "text": "Lin Yang: ____(49)"
+        },
+        {
+          "type": "p",
+          "text": "Ella Baker: Really? ____(50)"
+        }
+      ]
+    },
+    {
+      "id": "food-city",
+      "title": "FOOD CITY",
+      "questionLabels": [
+        "51",
+        "52",
+        "53",
+        "54",
+        "55"
+      ],
+      "context": [
+        {
+          "type": "p",
+          "text": "你的好友们寒假来西安，你请他们到美食城用餐。请根据下表提示完成句子，每空只填1个单词。"
+        },
+        {
+          "type": "p",
+          "text": "FOOD CITY"
+        },
+        {
+          "type": "table",
+          "rows": [
+            [
+              "FLOOR",
+              "FOOD"
+            ],
+            [
+              "4F",
+              "Japanese Restaurants. (3 restaurants)"
+            ],
+            [
+              "3F",
+              "Chinese Restaurants. (Sichuan cuisine, Shaanxi cuisine)"
+            ],
+            [
+              "2F",
+              "Italian Restaurants. (4 restaurants)"
+            ],
+            [
+              "1F",
+              "Fast Food Restaurants. (6 restaurants)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

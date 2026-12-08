@@ -4,8 +4,10 @@ import {hydrateMaterials} from '../public/lesson-materials.js';
 import {repairQuestionBankLesson,questionTextRepairLedger} from '../lib/question-text-repairs.mjs';
 export function readAllBuiltinSources(){
  const docs=['lessons','english-monthly-exam','english-monthly-exam-2024','selected-papers','nonfinite-supplement','agreement-supplement','sentence-types-supplement','complex-sentences-supplement','mock2027-first-b','cloze-sync-supplement'].flatMap(name=>{const value=JSON.parse(fs.readFileSync(new URL('../seed/'+name+'.json',import.meta.url),'utf8'));return Array.isArray(value)?value:[value];});
- const reviewed=JSON.parse(fs.readFileSync(new URL('../seed/exam-2022-reviewed.json',import.meta.url),'utf8'));
- const index=docs.findIndex(d=>d.id===reviewed.id);if(index<0)throw new Error('2022年照片校对卷缺少原条目');docs.splice(index,1,reviewed);
+ for(const year of [2022,2023]){
+  const reviewed=JSON.parse(fs.readFileSync(new URL(`../seed/exam-${year}-reviewed.json`,import.meta.url),'utf8'));
+  const index=docs.findIndex(d=>d.id===reviewed.id);if(index<0)throw new Error(`${year}年照片校对卷缺少原条目`);docs.splice(index,1,reviewed);
+ }
  return docs;
 }
 export function auditQuestionBank(docs){
